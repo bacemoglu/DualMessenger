@@ -37,8 +37,17 @@
     "lede": "Een slot op je chats en een paar handige tools voor elke dag, ingebouwd in dezelfde app.",
     "items": [
       {
-        "img": "funny",
+        "img": "direct",
         "badge": "Nieuw",
+        "wide": true,
+        "title": "Chat met elk nummer zonder het op te slaan",
+        "text": "Typ een nummer, voeg als je wilt een bericht toe en open de chat in Dual Messenger+ of in WhatsApp. Het nummer wordt niet in je contacten opgeslagen.",
+        "alt": "Het scherm Directe chat met een telefoonnummer, een optioneel bericht en de keuze om de chat in Messenger+ of WhatsApp te openen"
+      },
+      {
+        "img": "funny",
+        "wide": true,
+        "flip": true,
         "title": "Maak van je stem 10 grappige stemmen",
         "text": "Neem tot 30 seconden op en hoor jezelf daarna als robot, eekhoorn, spook en meer. Deel de versie die je leuk vindt als audiobestand.",
         "alt": "Het scherm Grappige stemmen met een opname en stemknoppen zoals Eekhoorn, Monster, Robot en Alien"

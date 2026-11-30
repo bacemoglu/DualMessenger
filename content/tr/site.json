@@ -37,8 +37,17 @@
     "lede": "Sohbetleriniz için bir kilit ve her gün işinize yarayacak birkaç araç, hepsi aynı uygulamada.",
     "items": [
       {
-        "img": "funny",
+        "img": "direct",
         "badge": "Yeni",
+        "wide": true,
+        "title": "Numarayı kaydetmeden mesaj gönderin",
+        "text": "Numarayı yazın, isterseniz bir mesaj ekleyin ve sohbeti Dual Messenger+ ya da WhatsApp üzerinden açın. Numara rehberinize kaydedilmez.",
+        "alt": "Telefon numarası, isteğe bağlı bir mesaj ve sohbeti Messenger+ ya da WhatsApp üzerinden açma seçeneğinin göründüğü Doğrudan Sohbet ekranı"
+      },
+      {
+        "img": "funny",
+        "wide": true,
+        "flip": true,
         "title": "Sesinizi 10 komik sese dönüştürün",
         "text": "30 saniyeye kadar kayıt yapın, sonra sesinizi robot, sincap, hayalet ve daha fazlası olarak dinleyin. Beğendiğinizi ses dosyası olarak paylaşın.",
         "alt": "Bir kaydın ve Sincap, Canavar, Robot, Uzaylı gibi ses düğmelerinin göründüğü Komik Sesler ekranı"

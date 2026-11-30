@@ -37,8 +37,17 @@
     "lede": "Un blocco per le tue chat e qualche strumento per tutti i giorni, nella stessa app.",
     "items": [
       {
-        "img": "funny",
+        "img": "direct",
         "badge": "Novità",
+        "wide": true,
+        "title": "Scrivi a un numero senza salvarlo",
+        "text": "Inserisci un numero, aggiungi un messaggio se vuoi e apri la chat in Dual Messenger+ o in WhatsApp. Il numero non viene salvato nei tuoi contatti.",
+        "alt": "Schermata Chat diretta con un numero di telefono, un messaggio facoltativo e la scelta di aprire la chat in Messenger+ o WhatsApp"
+      },
+      {
+        "img": "funny",
+        "wide": true,
+        "flip": true,
         "title": "Trasforma la tua voce in 10 voci divertenti",
         "text": "Registra fino a 30 secondi, poi riascoltati come robot, scoiattolo, fantasma e altro ancora. Condividi quella che preferisci come file audio.",
         "alt": "Schermata Voci divertenti con una registrazione e pulsanti delle voci come Scoiattolo, Mostro, Robot e Alieno"

@@ -37,8 +37,17 @@
     "lede": "Um bloqueio para as suas conversas e algumas ferramentas para o dia a dia, tudo na mesma app.",
     "items": [
       {
-        "img": "funny",
+        "img": "direct",
         "badge": "Novo",
+        "wide": true,
+        "title": "Escreva a um número sem o guardar",
+        "text": "Introduza um número, adicione uma mensagem se quiser e abra a conversa no Dual Messenger+ ou no WhatsApp. O número não é guardado nos seus contactos.",
+        "alt": "Ecrã Conversa direta com um número de telefone, uma mensagem opcional e a escolha de abrir a conversa no Messenger+ ou no WhatsApp"
+      },
+      {
+        "img": "funny",
+        "wide": true,
+        "flip": true,
         "title": "Transforme a sua voz em 10 vozes divertidas",
         "text": "Grave até 30 segundos e ouça-se como robô, esquilo, fantasma e muito mais. Partilhe a que mais gostar como ficheiro de áudio.",
         "alt": "Ecrã Vozes divertidas com uma gravação e botões de vozes como Esquilo, Monstro, Robô e Extraterrestre"

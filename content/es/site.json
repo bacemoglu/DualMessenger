@@ -37,8 +37,17 @@
     "lede": "Un bloqueo para tus chats y unas cuantas herramientas para el día a día, todo en la misma app.",
     "items": [
       {
-        "img": "funny",
+        "img": "direct",
         "badge": "Nuevo",
+        "wide": true,
+        "title": "Chatea con un número sin guardarlo",
+        "text": "Escribe un número, añade un mensaje si quieres y abre el chat en Dual Messenger+ o en WhatsApp. El número no se guarda en tus contactos.",
+        "alt": "Pantalla Chat directo con un número de teléfono, un mensaje opcional y la opción de abrir el chat en Messenger+ o WhatsApp"
+      },
+      {
+        "img": "funny",
+        "wide": true,
+        "flip": true,
         "title": "Convierte tu voz en 10 voces divertidas",
         "text": "Graba hasta 30 segundos y escúchate como un robot, una ardilla, un fantasma y más. Comparte la que más te guste como archivo de audio.",
         "alt": "Pantalla Voces divertidas con una grabación y botones de voz como Ardilla, Monstruo, Robot y Alienígena"

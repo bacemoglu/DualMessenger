@@ -78,7 +78,7 @@
     </div>
     <div class="feature-grid">
       {%- for f in t.features['items'] %}
-      <article class="feature{% if f.badge is defined %} feature-new{% endif %}">
+      <article class="feature{% if f.wide is defined or f.badge is defined %} feature-new{% endif %}{% if f.flip is defined %} feature-flip{% endif %}">
         {{ phone(u, f.img, f.alt) }}
         <div>
           {%- if f.badge is defined %}

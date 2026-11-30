@@ -37,8 +37,17 @@
     "lede": "Un verrou pour vos conversations et quelques outils du quotidien, réunis dans la même app.",
     "items": [
       {
-        "img": "funny",
+        "img": "direct",
         "badge": "Nouveau",
+        "wide": true,
+        "title": "Écrivez à un numéro sans l’enregistrer",
+        "text": "Saisissez un numéro, ajoutez un message si vous le souhaitez, puis ouvrez la discussion dans Dual Messenger+ ou dans WhatsApp. Le numéro n’est pas enregistré dans vos contacts.",
+        "alt": "Écran Discussion directe avec un numéro de téléphone, un message facultatif et le choix d’ouvrir la discussion dans Messenger+ ou WhatsApp"
+      },
+      {
+        "img": "funny",
+        "wide": true,
+        "flip": true,
         "title": "Transformez votre voix en 10 voix amusantes",
         "text": "Enregistrez jusqu’à 30 secondes, puis écoutez-vous en robot, en écureuil, en fantôme et plus encore. Partagez celle qui vous plaît sous forme de fichier audio.",
         "alt": "Écran Voix amusantes avec un enregistrement et des boutons de voix comme Écureuil, Monstre, Robot et Extraterrestre"

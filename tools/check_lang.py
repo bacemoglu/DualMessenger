@@ -32,6 +32,8 @@ def walk(en, tr, path, errors, same):
         if not isinstance(tr, list) or len(tr) != len(en):
             errors.append(f'{path}: expected a list of {len(en)} items'); return
         for i, (a, b) in enumerate(zip(en, tr)): walk(a, b, f'{path}[{i}]', errors, same)
+    elif isinstance(en, bool):              # layout switches (a feature card's "wide", "flip") stay as in English
+        if tr is not en: errors.append(f'{path}: must be {json.dumps(en)}, as in English')
     else:
         if not isinstance(tr, str) or not tr.strip():
             errors.append(f'{path}: empty or not a string'); return

@@ -181,6 +181,8 @@ h3 { font: 600 1.25rem var(--font-body); line-height: var(--lh-h3); letter-spaci
 .feature .tag { display: inline-block; margin: 0 0 10px; padding: 2px 10px; border-radius: 999px; background: var(--orange-soft); color: var(--ink); font-size: 0.8125rem; font-weight: 600; letter-spacing: var(--track-ui); }
 /* the newest feature sits on a mint card; on phones the card reaches into the gutter so its content lines up with the rest */
 .feature-new { margin-inline: -12px; padding: 20px 12px; border-radius: 24px; background: var(--mint); }
+/* a second wide card (the previous newest feature) sits on a light peach card, mirrored on wider screens */
+.feature-flip { background: #FFF4EA; }
 
 .also { margin-top: clamp(48px, 7vw, 80px); padding-top: 28px; border-top: 1px solid var(--line); }
 .also-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 24px 40px; margin-top: 20px; }
@@ -277,6 +279,8 @@ h3 { font: 600 1.25rem var(--font-body); line-height: var(--lh-h3); letter-spaci
   .feature-new > div { grid-column: 1; grid-row: 1; max-width: 26rem; }
   .feature-new h3 { font-size: clamp(1.5rem, 2.6vw, 1.875rem); }
   .feature-new p { font-size: 1.0625rem; }
+  .feature-flip .phone { grid-column: 1; }
+  .feature-flip > div { grid-column: 2; }
   .facts { grid-template-columns: repeat(3, 1fr); }
   .steps { grid-template-columns: repeat(3, 1fr); }
   .steps li { grid-template-columns: minmax(0, 1fr); }

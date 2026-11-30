@@ -37,8 +37,17 @@
     "lede": "A lock for your chats and a few everyday tools, built into the same app.",
     "items": [
       {
-        "img": "funny",
+        "img": "direct",
         "badge": "New",
+        "wide": true,
+        "title": "Message any number without saving it",
+        "text": "Type a number, add a message if you like, and open the chat in Dual Messenger+ or in WhatsApp. The number isn’t saved to your contacts.",
+        "alt": "Direct Chat screen with a phone number, an optional message and a choice to open the chat in Messenger+ or WhatsApp"
+      },
+      {
+        "img": "funny",
+        "wide": true,
+        "flip": true,
         "title": "Turn your voice into 10 funny voices",
         "text": "Record up to 30 seconds, then hear it as a robot, a chipmunk, a ghost and more. Share the one you like as an audio file.",
         "alt": "Funny Voices screen with a recording and voice buttons such as Chipmunk, Monster, Robot and Alien"

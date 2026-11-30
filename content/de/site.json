@@ -37,8 +37,17 @@
     "lede": "Eine Sperre für deine Chats und ein paar praktische Helfer für den Alltag, direkt in derselben App.",
     "items": [
       {
-        "img": "funny",
+        "img": "direct",
         "badge": "Neu",
+        "wide": true,
+        "title": "Chatte mit jeder Nummer, ohne sie zu speichern",
+        "text": "Gib eine Nummer ein, füge bei Bedarf eine Nachricht hinzu und öffne den Chat in Dual Messenger+ oder in WhatsApp. Die Nummer wird nicht in deinen Kontakten gespeichert.",
+        "alt": "Bildschirm „Direktchat“ mit einer Telefonnummer, einer optionalen Nachricht und der Wahl, den Chat in Messenger+ oder WhatsApp zu öffnen"
+      },
+      {
+        "img": "funny",
+        "wide": true,
+        "flip": true,
         "title": "Mach aus deiner Stimme 10 lustige Stimmen",
         "text": "Nimm bis zu 30 Sekunden auf und hör dich dann als Roboter, Streifenhörnchen, Geist und mehr. Teile die Stimme, die dir gefällt, als Audiodatei.",
         "alt": "Bildschirm „Lustige Stimmen“ mit einer Aufnahme und Tasten für Stimmen wie Streifenhörnchen, Monster, Roboter und Alien"
