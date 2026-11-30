@@ -262,6 +262,9 @@ h3 { font: 600 1.25rem var(--font-body); line-height: var(--lh-h3); letter-spaci
    The one long word in the features that needs a break carries a soft hyphen in its text; only the titles of the
    legal pages, single long words in some languages, may still break at syllables. ---------- */
 @media (max-width: 719px) {
+  /* the home headline in Inter: sized so that each of its two lines fits the column, as the other scripts are
+     sized above, instead of the first line breaking into two (never larger than before) */
+  .hero h1 { font-size: clamp(1.625rem, calc(100cqi / var(--fit, 12)), 2.625rem); }
   .legal h1 { hyphens: auto; -webkit-hyphens: auto; hyphenate-limit-chars: 12 5 5; -webkit-hyphenate-limit-before: 5; -webkit-hyphenate-limit-after: 5; }
 }
 
