@@ -120,11 +120,23 @@ def em_width(s):
 
 FIT_MARGIN = {'ja': 0.9, 'zh-Hans': 0.9, 'ar': 1.0, 'he': 0.6, 'hi': 0.8}
 
+# Inter Display Bold advance widths in em (tools/glyph_widths.js measures them from the site's own font files)
+INTER_EM = json.load(open(os.path.join(ROOT, 'tools', 'inter-display-700-em.json'), encoding='utf-8'))
+TRACK_H1 = -0.035    # --track-h1 in site.css
+
+
+def inter_em_width(s):
+    """Width of a headline line in em, set in Inter Display Bold with the h1's letter spacing."""
+    return sum(INTER_EM.get(ch, 0.6) for ch in s) + TRACK_H1 * len(s)
+
 
 def headline_fit(code, t):
+    """--fit: the headline's longer line in em, plus a little room. Languages set in Inter use it on phones only,
+    the others (their own system typeface) at every width."""
+    lines = t['hero']['title_1'], t['hero']['title_2']
     if code not in FIT_MARGIN:
-        return None
-    return round(max(em_width(t['hero']['title_1']), em_width(t['hero']['title_2'])) + FIT_MARGIN[code], 2)
+        return round(max(inter_em_width(x) for x in lines) + 0.3, 2)
+    return round(max(em_width(x) for x in lines) + FIT_MARGIN[code], 2)
 
 
 def badge(slug):
