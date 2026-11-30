@@ -258,9 +258,11 @@ h3 { font: 600 1.25rem var(--font-body); line-height: var(--lh-h3); letter-spaci
 .notfound p { margin-top: 16px; color: var(--moss); font-size: 1.125rem; }
 .notfound .btn { margin-top: 28px; }
 
-/* ---------- small screens: let long words break at syllables instead of overflowing ---------- */
+/* ---------- small screens: no automatic hyphenation, as Safari splits even short words ("num-ber", "Whats-App").
+   The one long word in the features that needs a break carries a soft hyphen in its text; only the titles of the
+   legal pages, single long words in some languages, may still break at syllables. ---------- */
 @media (max-width: 719px) {
-  h1, h2, h3, p, li, dt, dd { hyphens: auto; -webkit-hyphens: auto; hyphenate-limit-chars: 12 5 5; }
+  .legal h1 { hyphens: auto; -webkit-hyphens: auto; hyphenate-limit-chars: 12 5 5; -webkit-hyphenate-limit-before: 5; -webkit-hyphenate-limit-after: 5; }
 }
 
 /* ---------- wider screens ---------- */
