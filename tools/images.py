@@ -67,11 +67,13 @@ def source(code, name):
     """Phone screens of version 1.5.0: the Messenger+ page and Notes come from the 1.4.1 captures,
     Voice To Text and Chat Bot from the 1.4.0 sets (same tab bar), and the lock screen is the new 1.5.0 one
     (English: the real capture; other languages built from it, see /home/claude/lock02).
-    Direct Chat (1.5.1) comes from the raw captures made for the 1.5.1 store screenshots (/home/claude/dc_shots/raw)."""
+    Direct Chat (1.5.1) comes from the raw captures made for the 1.5.1 store screenshots (/home/claude/dc_shots/raw);
+    Voice To Text (1.5.1) is the screen cut from the 1.5.1 store screenshot, with the drawn island painted over
+    (/home/claude/vtt_shots/site_raw)."""
     if name == 'direct': return f'/home/claude/dc_shots/raw/iphone_{code}.png'
     if name == 'main': return S + f'iphone_v3_{code}/01.png'
     if name == 'notes': return S + f'iphone_v3_{code}/05.png'
-    if name == 'voice': return S + f'iphone_v2_{code}/03.png'
+    if name == 'voice': return f'/home/claude/vtt_shots/site_raw/iphone_{code}.png'   # the redesigned page (1.5.1)
     if name == 'bot': return S + f'iphone_v2_{code}/04.png'
     if name == 'funny': return S + f'voices_{code}/06.png'
     return S + f'lock2_iphone/{code}.png'                           # lock (1.5.0)
