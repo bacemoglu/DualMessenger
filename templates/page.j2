@@ -33,7 +33,7 @@
 {% for f in preload -%}
 <link rel="preload" as="font" type="font/woff2" href="{{ u.assets }}fonts/{{ f }}" crossorigin>
 {% endfor -%}
-<link rel="stylesheet" href="{{ u.assets }}site.css">
+<link rel="stylesheet" href="{{ u.assets }}site.css?v={{ css_v }}">
 </head>
 <body>
 <a class="skip" href="#main">{{ t.nav.skip }}</a>

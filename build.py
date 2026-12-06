@@ -42,6 +42,10 @@ KINDS = ('home', 'privacy', 'terms')
 
 env = Environment(loader=FileSystemLoader(os.path.join(ROOT, 'templates')), autoescape=True, undefined=StrictUndefined)
 env.globals.update(email=EMAIL, app_id=APP_ID, site=SITE)
+# The stylesheet link carries a hash of site.css, so a browser or the CDN never pairs a new page with an older
+# stylesheet it still has cached (right after an update that shows as unstyled iPad pictures).
+import hashlib
+env.globals['css_v'] = hashlib.sha1(open(os.path.join(ROOT, 'static', 'site.css'), 'rb').read()).hexdigest()[:10]
 
 
 def read(*parts):
