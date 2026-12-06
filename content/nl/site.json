@@ -45,6 +45,23 @@
         "alt": "Het scherm Directe chat met een telefoonnummer, een bericht en de optie Later met een datum en tijd"
       },
       {
+        "img": "sticker",
+        "badge": "Nieuw",
+        "wide": true,
+        "flip": true,
+        "title": "Maak stickers van je foto’s",
+        "text": "Kies een foto en de achtergrond wordt voor je verwijderd. Voeg als je wilt tekst toe en gebruik je stickers in WhatsApp. Kant-en-klare pakketten zijn er ook.",
+        "alt": "Het scherm Nieuwe sticker met een foto van een hond die een sticker met tekst is geworden"
+      },
+      {
+        "img": "funny",
+        "badge": "Nieuw",
+        "wide": true,
+        "title": "Maak van je stem 10 grappige stemmen",
+        "text": "Neem tot 30 seconden op en hoor jezelf daarna als robot, eekhoorn, spook en meer. Deel de versie die je leuk vindt als audiobestand.",
+        "alt": "Het scherm Grappige stemmen met een opname en stemknoppen zoals Eekhoorn, Monster, Robot en Alien"
+      },
+      {
         "img": "translate",
         "badge": "Nieuw",
         "wide": true,
@@ -52,22 +69,6 @@
         "title": "Lees in je eigen taal, antwoord in die van hen",
         "text": "Plak een bericht om het in je eigen taal te lezen, schrijf dan je antwoord en kopieer het in hun taal. Alles wordt op je apparaat vertaald.",
         "alt": "Het scherm Vertalen met een bericht en een antwoord, elk met de vertaling erbij"
-      },
-      {
-        "img": "sticker",
-        "badge": "Nieuw",
-        "wide": true,
-        "title": "Maak stickers van je foto’s",
-        "text": "Kies een foto en de achtergrond wordt voor je verwijderd. Voeg als je wilt tekst toe en gebruik je stickers in WhatsApp. Kant-en-klare pakketten zijn er ook.",
-        "alt": "Het scherm Nieuwe sticker met een foto van een hond die een sticker met tekst is geworden"
-      },
-      {
-        "img": "funny",
-        "wide": true,
-        "flip": true,
-        "title": "Maak van je stem 10 grappige stemmen",
-        "text": "Neem tot 30 seconden op en hoor jezelf daarna als robot, eekhoorn, spook en meer. Deel de versie die je leuk vindt als audiobestand.",
-        "alt": "Het scherm Grappige stemmen met een opname en stemknoppen zoals Eekhoorn, Monster, Robot en Alien"
       },
       {
         "img": "lock",

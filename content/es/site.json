@@ -45,6 +45,23 @@
         "alt": "Pantalla Chat directo con un número de teléfono, un mensaje y la opción Más tarde con fecha y hora"
       },
       {
+        "img": "sticker",
+        "badge": "Nuevo",
+        "wide": true,
+        "flip": true,
+        "title": "Convierte tus fotos en stickers",
+        "text": "Elige una foto y el fondo se elimina solo. Añade texto si quieres y usa tus stickers en WhatsApp. También hay paquetes ya preparados.",
+        "alt": "Pantalla Nueva pegatina con la foto de un perro convertida en un sticker con texto"
+      },
+      {
+        "img": "funny",
+        "badge": "Nuevo",
+        "wide": true,
+        "title": "Convierte tu voz en 10 voces divertidas",
+        "text": "Graba hasta 30 segundos y escúchate como un robot, una ardilla, un fantasma y más. Comparte la que más te guste como archivo de audio.",
+        "alt": "Pantalla Voces divertidas con una grabación y botones de voz como Ardilla, Monstruo, Robot y Alienígena"
+      },
+      {
         "img": "translate",
         "badge": "Nuevo",
         "wide": true,
@@ -52,22 +69,6 @@
         "title": "Lee en tu idioma, responde en el suyo",
         "text": "Pega un mensaje para leerlo en tu idioma; luego escribe tu respuesta y cópiala en el suyo. Todo se traduce en tu dispositivo.",
         "alt": "Pantalla Traducir con un mensaje y una respuesta, cada uno con su traducción"
-      },
-      {
-        "img": "sticker",
-        "badge": "Nuevo",
-        "wide": true,
-        "title": "Convierte tus fotos en stickers",
-        "text": "Elige una foto y el fondo se elimina solo. Añade texto si quieres y usa tus stickers en WhatsApp. También hay paquetes ya preparados.",
-        "alt": "Pantalla Nueva pegatina con la foto de un perro convertida en un sticker con texto"
-      },
-      {
-        "img": "funny",
-        "wide": true,
-        "flip": true,
-        "title": "Convierte tu voz en 10 voces divertidas",
-        "text": "Graba hasta 30 segundos y escúchate como un robot, una ardilla, un fantasma y más. Comparte la que más te guste como archivo de audio.",
-        "alt": "Pantalla Voces divertidas con una grabación y botones de voz como Ardilla, Monstruo, Robot y Alienígena"
       },
       {
         "img": "lock",

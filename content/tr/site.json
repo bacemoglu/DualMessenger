@@ -45,6 +45,23 @@
         "alt": "Telefon numarası, bir mesaj ve tarihle saati seçilmiş Sonra seçeneğinin göründüğü Doğrudan Sohbet ekranı"
       },
       {
+        "img": "sticker",
+        "badge": "Yeni",
+        "wide": true,
+        "flip": true,
+        "title": "Fotoğraflarınızı çıkartmaya dönüştürün",
+        "text": "Bir fotoğraf seçin, arka planı sizin için kaldıralım. İsterseniz yazı ekleyin ve çıkartmalarınızı WhatsApp’ta kullanın. Hazır paketler de burada.",
+        "alt": "Bir köpek fotoğrafının yazılı bir çıkartmaya dönüştürüldüğü Yeni Çıkartma ekranı"
+      },
+      {
+        "img": "funny",
+        "badge": "Yeni",
+        "wide": true,
+        "title": "Sesinizi 10 komik sese dönüştürün",
+        "text": "30 saniyeye kadar kayıt yapın, sonra sesinizi robot, sincap, hayalet ve daha fazlası olarak dinleyin. Beğendiğinizi ses dosyası olarak paylaşın.",
+        "alt": "Bir kaydın ve Sincap, Canavar, Robot, Uzaylı gibi ses düğmelerinin göründüğü Komik Sesler ekranı"
+      },
+      {
         "img": "translate",
         "badge": "Yeni",
         "wide": true,
@@ -52,22 +69,6 @@
         "title": "Kendi dilinizde okuyun, onların dilinde yazın",
         "text": "Gelen mesajı yapıştırıp kendi dilinizde okuyun, sonra yanıtınızı yazıp onların dilinde kopyalayın. Çevirinin tamamı cihazınızda yapılır.",
         "alt": "Gelen mesajın ve yanıtınızın çevirileriyle birlikte göründüğü Çeviri ekranı"
-      },
-      {
-        "img": "sticker",
-        "badge": "Yeni",
-        "wide": true,
-        "title": "Fotoğraflarınızı çıkartmaya dönüştürün",
-        "text": "Bir fotoğraf seçin, arka planı sizin için kaldıralım. İsterseniz yazı ekleyin ve çıkartmalarınızı WhatsApp’ta kullanın. Hazır paketler de burada.",
-        "alt": "Bir köpek fotoğrafının yazılı bir çıkartmaya dönüştürüldüğü Yeni Çıkartma ekranı"
-      },
-      {
-        "img": "funny",
-        "wide": true,
-        "flip": true,
-        "title": "Sesinizi 10 komik sese dönüştürün",
-        "text": "30 saniyeye kadar kayıt yapın, sonra sesinizi robot, sincap, hayalet ve daha fazlası olarak dinleyin. Beğendiğinizi ses dosyası olarak paylaşın.",
-        "alt": "Bir kaydın ve Sincap, Canavar, Robot, Uzaylı gibi ses düğmelerinin göründüğü Komik Sesler ekranı"
       },
       {
         "img": "lock",
