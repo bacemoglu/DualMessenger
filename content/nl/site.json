@@ -26,6 +26,7 @@
   "hero": {
     "title_1": "Twee WhatsApp-accounts,",
     "title_2": "één iPhone",
+    "title_2_ipad": "één iPad",
     "lede": "Voeg je tweede account in seconden toe en houd werk en privé gescheiden.",
     "cta": "Download in de App Store",
     "how": "Bekijk hoe het werkt",
@@ -91,7 +92,7 @@
       {
         "img": "bot",
         "title": "Een AI-bot die op je toestel draait",
-        "text": "Stel snelle vragen, ook offline. Je gesprekken met de bot verlaten je telefoon nooit.",
+        "text": "Stel snelle vragen, ook offline. Je gesprekken met de bot verlaten je toestel nooit.",
         "alt": "Het scherm Chatbot met een gesprek over het plannen van de dag"
       }
     ],

@@ -26,6 +26,7 @@
   "hero": {
     "title_1": "Zwei WhatsApp-Konten,",
     "title_2": "ein iPhone",
+    "title_2_ipad": "ein iPad",
     "lede": "Füge dein zweites Konto in Sekunden hinzu und halte Arbeit und Privates getrennt.",
     "cta": "Laden im App Store",
     "how": "So funktioniert’s",
@@ -91,7 +92,7 @@
       {
         "img": "bot",
         "title": "Ein KI-Bot, der auf deinem Gerät läuft",
-        "text": "Stelle schnelle Fragen, auch offline. Deine Unterhaltungen mit dem Bot verlassen dein Handy nie.",
+        "text": "Stelle schnelle Fragen, auch offline. Deine Unterhaltungen mit dem Bot verlassen dein Gerät nie.",
         "alt": "Bildschirm „Chat-Bot“ mit einer Unterhaltung über die Tagesplanung"
       }
     ],

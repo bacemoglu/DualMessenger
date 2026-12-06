@@ -170,6 +170,12 @@ def copy_assets(dest, langs):
     shutil.copytree(os.path.join(ROOT, 'static', 'fonts'), os.path.join(dest, 'fonts'))
 
 
+def ipad_imgs(code):
+    """Names of the iPad screens (static/img/<code>/ipad-<name>.webp) a language has; iPad visitors see these."""
+    d = os.path.join(ROOT, 'static', 'img', code)
+    return sorted(f[5:-5] for f in os.listdir(d) if f.startswith('ipad-') and f.endswith('.webp')) if os.path.isdir(d) else []
+
+
 def build_dist():
     langs = available()
     T = {code: strings(code) for code, *_ in langs}
@@ -191,7 +197,7 @@ def build_dist():
             home = rel(here, page_path(slug, 'home'))
             anchors = '' if kind == 'home' else home
             og_file = 'assets/img/%s/og.png' % code
-            u = dict(root=rel(here, '') if here else '', assets=rel(here, 'assets/'), img=rel(here, 'assets/img/%s/' % code), home=home,
+            u = dict(root=rel(here, '') if here else '', assets=rel(here, 'assets/'), img=rel(here, 'assets/img/%s/' % code), home=home, ipad=ipad_imgs(code),
                      features=anchors + '#features', how=anchors + '#how-it-works', contact=anchors + '#contact',
                      privacy=rel(here, page_path(slug, 'privacy')), terms=rel(here, page_path(slug, 'terms')),
                      languages='#languages', store=STORE,
@@ -220,7 +226,7 @@ def build_dist():
             urls.append(SITE + here)
 
     t = T['en']
-    u = dict(root='/', assets='/assets/', img='/assets/img/en/', home='/', features='/#features', how='/#how-it-works', contact='/#contact',
+    u = dict(root='/', assets='/assets/', img='/assets/img/en/', home='/', ipad=[], features='/#features', how='/#how-it-works', contact='/#contact',
              privacy='/privacy/', terms='/terms/', languages='#languages', store=STORE, english='')
     menu = [dict(name=n, hreflang=h, href='/' + page_path(s, 'home'), current=(c == 'en'), home_key='') for c, s, h, n in langs]
     write(os.path.join(out, '404.html'), page.render(
@@ -257,7 +263,7 @@ def build_preview(title='Dual Messenger+'):
         t = T[code]; pre = (slug + '-') if slug else ''
         ids = dict(home=home_key(slug), privacy=pre + 'privacy', terms=pre + 'terms', features=pre + 'features', how=pre + 'how-it-works',
                    contact=pre + 'contact', questions=pre + 'questions', languages=pre + 'languages')
-        u = dict(root='', assets='assets/', img='assets/img/%s/' % code, home='#' + ids['home'], features='#' + ids['features'],
+        u = dict(root='', assets='assets/', img='assets/img/%s/' % code, home='#' + ids['home'], ipad=[], features='#' + ids['features'],
                  how='#' + ids['how'], contact='#' + ids['contact'], privacy='#' + ids['privacy'], terms='#' + ids['terms'],
                  languages='#' + ids['languages'], store=STORE,
                  english_privacy='#privacy' if code != 'en' else '', english_terms='#terms' if code != 'en' else '')

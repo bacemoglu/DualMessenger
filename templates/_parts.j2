@@ -1,5 +1,8 @@
 {% macro phone(u, img, alt, eager=false) -%}
 <div class="phone"><div class="screen"><img src="{{ u.img }}screen-{{ img }}.webp" alt="{{ alt }}" width="640" height="1391"{% if eager %} fetchpriority="high"{% else %} loading="lazy" decoding="async"{% endif %}><span class="island" aria-hidden="true"></span></div></div>
+{%- if u.ipad and img in u.ipad %}
+<div class="tablet"><div class="screen"><img src="{{ u.img }}ipad-{{ img }}.webp" alt="{{ alt }}" width="840" height="1219" loading="lazy" decoding="async"></div><span class="cam" aria-hidden="true"></span></div>
+{%- endif %}
 {%- endmacro %}
 
 {% macro header(t, u, current, badge) -%}
@@ -52,7 +55,7 @@
 <section class="hero">
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <h1{% if fit %} style="--fit: {{ fit }}"{% endif %}>{{ t.hero.title_1 }}<br>{{ t.hero.title_2 }}</h1>
+      <h1{% if fit %} style="--fit: {{ fit }}"{% endif %}>{{ t.hero.title_1 }}<br>{% if u.ipad and t.hero.title_2_ipad is defined %}<span class="only-phone">{{ t.hero.title_2 }}</span><span class="only-ipad">{{ t.hero.title_2_ipad }}</span>{% else %}{{ t.hero.title_2 }}{% endif %}</h1>
       <p class="lede">{{ t.hero.lede }}</p>
       <div class="hero-actions">
         <a class="btn" href="{{ u.store }}">{{ t.hero.cta }}</a>
@@ -77,8 +80,14 @@
       <p>{{ t.features.lede }}</p>
     </div>
     <div class="feature-grid">
+      {%- set ns = namespace(k=0) %}
       {%- for f in t.features['items'] %}
-      <article class="feature{% if f.wide is defined or f.badge is defined %} feature-new{% endif %}{% if f.flip is defined %} feature-flip{% endif %}">
+      {#- iPad visitors: cards without an iPad screen are hidden, and the wide cards that remain keep alternating #}
+      {%- set wide = f.wide is defined or f.badge is defined %}
+      {%- set ipcls = '' %}
+      {%- if u.ipad and f.img not in u.ipad %}{% set ipcls = ' no-ipad' %}
+      {%- elif u.ipad and wide %}{% set ipcls = ' ipad-b' if ns.k % 2 else ' ipad-a' %}{% set ns.k = ns.k + 1 %}{% endif %}
+      <article class="feature{% if wide %} feature-new{% endif %}{% if f.flip is defined %} feature-flip{% endif %}{{ ipcls }}">
         {{ phone(u, f.img, f.alt) }}
         <div>
           {%- if f.badge is defined %}

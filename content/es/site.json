@@ -26,6 +26,7 @@
   "hero": {
     "title_1": "Dos cuentas de WhatsApp,",
     "title_2": "un solo iPhone",
+    "title_2_ipad": "un solo iPad",
     "lede": "Añade tu segunda cuenta en segundos y mantén separados los chats del trabajo y los personales.",
     "cta": "Descargar en el App Store",
     "how": "Ver cómo funciona",
@@ -91,7 +92,7 @@
       {
         "img": "bot",
         "title": "Un bot de IA que funciona en tu dispositivo",
-        "text": "Haz preguntas rápidas, incluso sin internet. Tus conversaciones con el bot nunca salen de tu teléfono.",
+        "text": "Haz preguntas rápidas, incluso sin internet. Tus conversaciones con el bot nunca salen de tu dispositivo.",
         "alt": "Pantalla Chat Bot con una conversación sobre cómo organizar el día"
       }
     ],

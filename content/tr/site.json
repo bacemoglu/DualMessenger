@@ -26,6 +26,7 @@
   "hero": {
     "title_1": "İki WhatsApp hesabı,",
     "title_2": "tek iPhone",
+    "title_2_ipad": "tek iPad",
     "lede": "İkinci hesabınızı saniyeler içinde ekleyin; iş ve özel sohbetlerinizi ayrı tutun.",
     "cta": "App Store’dan indirin",
     "how": "Nasıl çalıştığını görün",
@@ -91,7 +92,7 @@
       {
         "img": "bot",
         "title": "Cihazınızda çalışan bir yapay zekâ botu",
-        "text": "Hızlı sorular sorun, internet olmadan bile. Botla yaptığınız sohbetler telefonunuzdan çıkmaz.",
+        "text": "Hızlı sorular sorun, internet olmadan bile. Botla yaptığınız sohbetler cihazınızdan çıkmaz.",
         "alt": "Günü planlamakla ilgili bir sohbetin göründüğü Sohbet Botu ekranı"
       }
     ],

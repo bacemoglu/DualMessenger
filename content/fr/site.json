@@ -26,6 +26,7 @@
   "hero": {
     "title_1": "Deux comptes WhatsApp,",
     "title_2": "un seul iPhone",
+    "title_2_ipad": "un seul iPad",
     "lede": "Ajoutez votre second compte en quelques secondes et séparez vos conversations pro et perso.",
     "cta": "Télécharger dans l’App Store",
     "how": "Voir comment ça marche",
@@ -91,7 +92,7 @@
       {
         "img": "bot",
         "title": "Un bot IA qui fonctionne sur votre appareil",
-        "text": "Posez des questions rapides, même hors ligne. Vos échanges avec le bot ne quittent jamais votre téléphone.",
+        "text": "Posez des questions rapides, même hors ligne. Vos échanges avec le bot ne quittent jamais votre appareil.",
         "alt": "Écran Bot de discussion avec une conversation sur l’organisation de la journée"
       }
     ],

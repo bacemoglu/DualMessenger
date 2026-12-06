@@ -26,6 +26,7 @@
   "hero": {
     "title_1": "Two WhatsApp accounts,",
     "title_2": "one iPhone",
+    "title_2_ipad": "one iPad",
     "lede": "Add your second account in seconds and keep work and personal chats separate.",
     "cta": "Download on the App Store",
     "how": "See how it works",
@@ -91,7 +92,7 @@
       {
         "img": "bot",
         "title": "An AI bot that runs on your device",
-        "text": "Ask quick questions, even offline. Your conversations with the bot never leave your phone.",
+        "text": "Ask quick questions, even offline. Your conversations with the bot never leave your device.",
         "alt": "Chat Bot screen with a conversation about planning the day"
       }
     ],
