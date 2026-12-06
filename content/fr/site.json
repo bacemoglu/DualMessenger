@@ -82,16 +82,16 @@
         "alt": "Écran Notes avec une liste de notes comme une liste de courses, une réunion et des idées cadeaux"
       },
       {
-        "img": "bot",
-        "title": "Un bot IA qui fonctionne sur votre appareil",
-        "text": "Posez des questions rapides, même hors ligne. Vos échanges avec le bot ne quittent jamais votre téléphone.",
-        "alt": "Écran Bot de discussion avec une conversation sur l’organisation de la journée"
-      },
-      {
         "img": "voice",
         "title": "Les messages vocaux deviennent du texte",
         "text": "Transcrivez vos messages vocaux et fichiers audio dans votre langue et copiez le texte où vous voulez.",
         "alt": "Écran Voix en texte avec trois notes vocales et leur transcription"
+      },
+      {
+        "img": "bot",
+        "title": "Un bot IA qui fonctionne sur votre appareil",
+        "text": "Posez des questions rapides, même hors ligne. Vos échanges avec le bot ne quittent jamais votre téléphone.",
+        "alt": "Écran Bot de discussion avec une conversation sur l’organisation de la journée"
       }
     ],
     "also_title": "Également dans l’app",

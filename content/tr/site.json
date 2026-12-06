@@ -82,16 +82,16 @@
         "alt": "Alışveriş listesi, Toplantı notları ve Hediye fikirleri gibi notların listelendiği Notlar ekranı"
       },
       {
-        "img": "bot",
-        "title": "Cihazınızda çalışan bir yapay zekâ botu",
-        "text": "Hızlı sorular sorun, internet olmadan bile. Botla yaptığınız sohbetler telefonunuzdan çıkmaz.",
-        "alt": "Günü planlamakla ilgili bir sohbetin göründüğü Sohbet Botu ekranı"
-      },
-      {
         "img": "voice",
         "title": "Sesli mesajlar metne dönüşsün",
         "text": "Sesli mesajları ve ses dosyalarını kendi dilinizde yazıya dökün, metni istediğiniz yere kopyalayın.",
         "alt": "Üç sesli not ve yazıya dökülmüş metinleriyle Sesten Metne ekranı"
+      },
+      {
+        "img": "bot",
+        "title": "Cihazınızda çalışan bir yapay zekâ botu",
+        "text": "Hızlı sorular sorun, internet olmadan bile. Botla yaptığınız sohbetler telefonunuzdan çıkmaz.",
+        "alt": "Günü planlamakla ilgili bir sohbetin göründüğü Sohbet Botu ekranı"
       }
     ],
     "also_title": "Uygulamada ayrıca",

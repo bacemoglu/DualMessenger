@@ -82,16 +82,16 @@
         "alt": "Notes screen with a list of notes such as a grocery list, meeting notes and gift ideas"
       },
       {
-        "img": "bot",
-        "title": "An AI bot that runs on your device",
-        "text": "Ask quick questions, even offline. Your conversations with the bot never leave your phone.",
-        "alt": "Chat Bot screen with a conversation about planning the day"
-      },
-      {
         "img": "voice",
         "title": "Voice messages, turned into text",
         "text": "Transcribe voice messages and audio files in your language, then copy the text anywhere.",
         "alt": "Voice To Text screen with three voice notes and their transcriptions"
+      },
+      {
+        "img": "bot",
+        "title": "An AI bot that runs on your device",
+        "text": "Ask quick questions, even offline. Your conversations with the bot never leave your phone.",
+        "alt": "Chat Bot screen with a conversation about planning the day"
       }
     ],
     "also_title": "Also in the app",

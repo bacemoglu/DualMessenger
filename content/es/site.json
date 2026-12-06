@@ -82,16 +82,16 @@
         "alt": "Pantalla Notas con una lista de notas como la lista de la compra, una reunión e ideas de regalo"
       },
       {
-        "img": "bot",
-        "title": "Un bot de IA que funciona en tu dispositivo",
-        "text": "Haz preguntas rápidas, incluso sin internet. Tus conversaciones con el bot nunca salen de tu teléfono.",
-        "alt": "Pantalla Chat Bot con una conversación sobre cómo organizar el día"
-      },
-      {
         "img": "voice",
         "title": "Los mensajes de voz se convierten en texto",
         "text": "Transcribe mensajes de voz y archivos de audio en tu idioma y copia el texto donde quieras.",
         "alt": "Pantalla Voz a texto con tres notas de voz y sus transcripciones"
+      },
+      {
+        "img": "bot",
+        "title": "Un bot de IA que funciona en tu dispositivo",
+        "text": "Haz preguntas rápidas, incluso sin internet. Tus conversaciones con el bot nunca salen de tu teléfono.",
+        "alt": "Pantalla Chat Bot con una conversación sobre cómo organizar el día"
       }
     ],
     "also_title": "También en la app",

@@ -82,16 +82,16 @@
         "alt": "Schermata Note con un elenco di note come la lista della spesa, una riunione e idee regalo"
       },
       {
-        "img": "bot",
-        "title": "Un bot IA che funziona sul tuo dispositivo",
-        "text": "Fai domande veloci, anche offline. Le tue conversazioni con il bot non lasciano mai il telefono.",
-        "alt": "Schermata Chat Bot con una conversazione su come organizzare la giornata"
-      },
-      {
         "img": "voice",
         "title": "I messaggi vocali diventano testo",
         "text": "Trascrivi messaggi vocali e file audio nella tua lingua e copia il testo dove vuoi.",
         "alt": "Schermata Da Voce a Testo con tre note vocali e le relative trascrizioni"
+      },
+      {
+        "img": "bot",
+        "title": "Un bot IA che funziona sul tuo dispositivo",
+        "text": "Fai domande veloci, anche offline. Le tue conversazioni con il bot non lasciano mai il telefono.",
+        "alt": "Schermata Chat Bot con una conversazione su come organizzare la giornata"
       }
     ],
     "also_title": "Nell’app trovi anche",

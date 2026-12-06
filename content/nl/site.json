@@ -82,16 +82,16 @@
         "alt": "Het scherm Notities met een lijst notities zoals een boodschappenlijst, een vergadering en cadeau-ideeën"
       },
       {
-        "img": "bot",
-        "title": "Een AI-bot die op je toestel draait",
-        "text": "Stel snelle vragen, ook offline. Je gesprekken met de bot verlaten je telefoon nooit.",
-        "alt": "Het scherm Chatbot met een gesprek over het plannen van de dag"
-      },
-      {
         "img": "voice",
         "title": "Spraakberichten omgezet in tekst",
         "text": "Transcribeer spraakberichten en audiobestanden in je eigen taal en kopieer de tekst waar je maar wilt.",
         "alt": "Het scherm Transcriptie met drie spraakopnames en hun transcripties"
+      },
+      {
+        "img": "bot",
+        "title": "Een AI-bot die op je toestel draait",
+        "text": "Stel snelle vragen, ook offline. Je gesprekken met de bot verlaten je telefoon nooit.",
+        "alt": "Het scherm Chatbot met een gesprek over het plannen van de dag"
       }
     ],
     "also_title": "Ook in de app",

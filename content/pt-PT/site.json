@@ -82,16 +82,16 @@
         "alt": "Ecrã Notas com uma lista de notas como a lista de compras, uma reunião e ideias de presentes"
       },
       {
-        "img": "bot",
-        "title": "Um bot de IA que funciona no seu dispositivo",
-        "text": "Faça perguntas rápidas, mesmo sem internet. As suas conversas com o bot nunca saem do telemóvel.",
-        "alt": "Ecrã Chat Bot com uma conversa sobre como organizar o dia"
-      },
-      {
         "img": "voice",
         "title": "Mensagens de voz transformadas em texto",
         "text": "Transcreva mensagens de voz e ficheiros de áudio no seu idioma e copie o texto para onde quiser.",
         "alt": "Ecrã Voz para texto com três notas de voz e as respetivas transcrições"
+      },
+      {
+        "img": "bot",
+        "title": "Um bot de IA que funciona no seu dispositivo",
+        "text": "Faça perguntas rápidas, mesmo sem internet. As suas conversas com o bot nunca saem do telemóvel.",
+        "alt": "Ecrã Chat Bot com uma conversa sobre como organizar o dia"
       }
     ],
     "also_title": "Também na app",

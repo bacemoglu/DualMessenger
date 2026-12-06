@@ -82,16 +82,16 @@
         "alt": "Bildschirm „Notizen“ mit einer Liste von Notizen wie Einkaufsliste, Besprechung und Geschenkideen"
       },
       {
-        "img": "bot",
-        "title": "Ein KI-Bot, der auf deinem Gerät läuft",
-        "text": "Stelle schnelle Fragen, auch offline. Deine Unterhaltungen mit dem Bot verlassen dein Handy nie.",
-        "alt": "Bildschirm „Chat-Bot“ mit einer Unterhaltung über die Tagesplanung"
-      },
-      {
         "img": "voice",
         "title": "Sprach­nachrichten werden zu Text",
         "text": "Transkribiere Sprachnachrichten und Audiodateien in deiner Sprache und kopiere den Text überallhin.",
         "alt": "Bildschirm „Sprache in Text“ mit drei Sprachnotizen und ihren Transkripten"
+      },
+      {
+        "img": "bot",
+        "title": "Ein KI-Bot, der auf deinem Gerät läuft",
+        "text": "Stelle schnelle Fragen, auch offline. Deine Unterhaltungen mit dem Bot verlassen dein Handy nie.",
+        "alt": "Bildschirm „Chat-Bot“ mit einer Unterhaltung über die Tagesplanung"
       }
     ],
     "also_title": "Außerdem in der App",
