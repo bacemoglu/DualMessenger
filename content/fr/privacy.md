@@ -26,9 +26,15 @@ L’essentiel de ce que l’app traite ne quitte jamais votre iPhone ou iPad.
 
 **Notes et rappels.** Ils sont enregistrés dans l’espace de stockage de l’app, sur votre appareil. Les notifications de rappel sont programmées par l’appareil lui-même.
 
+**Messages programmés.** Un message que vous programmez dans Discussion directe est enregistré sur votre appareil jusqu’à l’heure choisie, et son rappel est programmé par l’appareil lui-même. Le message n’est envoyé que lorsque vous l’envoyez vous-même dans la discussion.
+
 **Enregistrements vocaux et transcriptions.** L’audio que vous enregistrez ou importez, ainsi que le texte qui en est tiré, sont enregistrés sur votre appareil.
 
 **Voix amusantes.** Votre enregistrement est transformé sur votre appareil dans la voix que vous choisissez. Il ne nous est pas envoyé et ne quitte votre appareil que si vous le partagez.
+
+**Traduire.** Le texte que vous collez ou écrivez dans Traduire est traduit sur votre appareil par la traduction intégrée à iOS. La première fois que vous utilisez une langue, iOS peut vous demander de la télécharger. Le texte n’est envoyé ni à nous ni à Apple.
+
+**Stickers.** Lorsque vous transformez une photo en sticker, l’arrière-plan est retiré sur votre appareil. Vos stickers sont enregistrés dans l’app et ne sont envoyés à WhatsApp que lorsque vous y ajoutez un pack de stickers.
 
 **Bot de discussion IA.** Le bot utilise un modèle de langage stocké sur votre appareil. Vos questions et ses réponses sont traitées sur l’appareil et ne sont envoyées ni à nous ni à qui que ce soit.
 

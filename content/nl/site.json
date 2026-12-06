@@ -40,9 +40,26 @@
         "img": "direct",
         "badge": "Nieuw",
         "wide": true,
-        "title": "Chat met elk nummer zonder het op te slaan",
-        "text": "Typ een nummer, voeg als je wilt een bericht toe en open de chat in Dual Messenger+ of in WhatsApp. Het nummer wordt niet in je contacten opgeslagen.",
-        "alt": "Het scherm Directe chat met een telefoonnummer, een optioneel bericht en de keuze om de chat in Messenger+ of WhatsApp te openen"
+        "title": "Chat met elk nummer, nu of later",
+        "text": "Typ een nummer en een bericht. Het nummer wordt niet in je contacten opgeslagen. Open de chat meteen, of kies een tijdstip en krijg een herinnering die de chat opent met je bericht al klaar.",
+        "alt": "Het scherm Directe chat met een telefoonnummer, een bericht en de optie Later met een datum en tijd"
+      },
+      {
+        "img": "translate",
+        "badge": "Nieuw",
+        "wide": true,
+        "flip": true,
+        "title": "Lees in je eigen taal, antwoord in die van hen",
+        "text": "Plak een bericht om het in je eigen taal te lezen, schrijf dan je antwoord en kopieer het in hun taal. Alles wordt op je apparaat vertaald.",
+        "alt": "Het scherm Vertalen met een bericht en een antwoord, elk met de vertaling erbij"
+      },
+      {
+        "img": "sticker",
+        "badge": "Nieuw",
+        "wide": true,
+        "title": "Maak stickers van je foto’s",
+        "text": "Kies een foto en de achtergrond wordt voor je verwijderd. Voeg als je wilt tekst toe en gebruik je stickers in WhatsApp. Kant-en-klare pakketten zijn er ook.",
+        "alt": "Het scherm Nieuwe sticker met een foto van een hond die een sticker met tekst is geworden"
       },
       {
         "img": "funny",
@@ -79,10 +96,6 @@
     ],
     "also_title": "Ook in de app",
     "also": [
-      {
-        "title": "Stickerpakketten",
-        "text": "Voeg kant-en-klare stickerpakketten toe aan WhatsApp en gebruik ze in elke chat."
-      },
       {
         "title": "Speciale lettertypen",
         "text": "Typ je tekst, kies een van de 8 stijlen en kopieer hem naar een bericht."
@@ -152,7 +165,7 @@
       },
       {
         "q": "Op welke apparaten werkt de app?",
-        "a": "Op iPhone, iPad en iPhone Duo met iOS 16 of nieuwer. Om twee accounts in de app te gebruiken, heb je iOS 17 of nieuwer nodig."
+        "a": "Op iPhone, iPad en iPhone Duo met iOS 16 of nieuwer. Om twee accounts in de app te gebruiken, heb je iOS 17 of nieuwer nodig. Voor Vertalen heb je iOS 18 of nieuwer nodig."
       },
       {
         "q": "Hoe log ik uit?",
@@ -184,7 +197,7 @@
   "legal": {
     "updated_label": "Laatst bijgewerkt",
     "updated": "9 november 2026",
-    "updated_privacy": "23 november 2026",
+    "updated_privacy": "6 december 2026",
     "updated_terms": "23 november 2026",
     "toc_title": "Op deze pagina",
     "translation_note": "Dit is een vertaling van het Engelse origineel. Als de twee versies van elkaar verschillen, geldt de Engelse versie.",

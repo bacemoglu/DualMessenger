@@ -40,9 +40,26 @@
         "img": "direct",
         "badge": "Novo",
         "wide": true,
-        "title": "Escreva a um número sem o guardar",
-        "text": "Introduza um número, adicione uma mensagem se quiser e abra a conversa no Dual Messenger+ ou no WhatsApp. O número não é guardado nos seus contactos.",
-        "alt": "Ecrã Conversa direta com um número de telefone, uma mensagem opcional e a escolha de abrir a conversa no Messenger+ ou no WhatsApp"
+        "title": "Escreva a qualquer número, agora ou mais tarde",
+        "text": "Introduza um número e uma mensagem. O número não é guardado nos seus contactos. Abra a conversa de imediato, ou escolha uma hora e receba um lembrete que a abre com a mensagem pronta.",
+        "alt": "Ecrã Conversa direta com um número de telefone, uma mensagem e a opção Mais tarde com data e hora"
+      },
+      {
+        "img": "translate",
+        "badge": "Novo",
+        "wide": true,
+        "flip": true,
+        "title": "Leia no seu idioma, responda no deles",
+        "text": "Cole uma mensagem para a ler no seu idioma e, depois, escreva a resposta e copie-a no idioma deles. Tudo é traduzido no seu dispositivo.",
+        "alt": "Ecrã Traduzir com uma mensagem e uma resposta, cada uma com a respetiva tradução"
+      },
+      {
+        "img": "sticker",
+        "badge": "Novo",
+        "wide": true,
+        "title": "Transforme as suas fotos em stickers",
+        "text": "Escolha uma fotografia e o fundo é removido automaticamente. Adicione texto, se quiser, e use os seus stickers no WhatsApp. Também há pacotes já prontos.",
+        "alt": "Ecrã Novo autocolante com a fotografia de um cão transformada num sticker com texto"
       },
       {
         "img": "funny",
@@ -79,10 +96,6 @@
     ],
     "also_title": "Também na app",
     "also": [
-      {
-        "title": "Pacotes de autocolantes",
-        "text": "Adicione pacotes de autocolantes já prontos ao WhatsApp e use-os em qualquer conversa."
-      },
       {
         "title": "Letras decorativas",
         "text": "Escreva o texto, escolha um dos 8 estilos e copie-o para uma mensagem."
@@ -152,7 +165,7 @@
       },
       {
         "q": "Em que dispositivos funciona?",
-        "a": "No iPhone, iPad e iPhone Duo com iOS 16 ou posterior. Para usar duas contas dentro da app é necessário o iOS 17 ou posterior."
+        "a": "No iPhone, iPad e iPhone Duo com iOS 16 ou posterior. Para usar duas contas dentro da app é necessário o iOS 17 ou posterior. Para Traduzir é necessário o iOS 18 ou posterior."
       },
       {
         "q": "Como termino a sessão?",
@@ -184,7 +197,7 @@
   "legal": {
     "updated_label": "Última atualização",
     "updated": "9 de novembro de 2026",
-    "updated_privacy": "23 de novembro de 2026",
+    "updated_privacy": "6 de dezembro de 2026",
     "updated_terms": "23 de novembro de 2026",
     "toc_title": "Nesta página",
     "translation_note": "Este texto é uma tradução do original em inglês. Se houver diferenças entre as duas versões, prevalece a versão em inglês.",

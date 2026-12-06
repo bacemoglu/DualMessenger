@@ -40,9 +40,26 @@
         "img": "direct",
         "badge": "Nuevo",
         "wide": true,
-        "title": "Chatea con un número sin guardarlo",
-        "text": "Escribe un número, añade un mensaje si quieres y abre el chat en Dual Messenger+ o en WhatsApp. El número no se guarda en tus contactos.",
-        "alt": "Pantalla Chat directo con un número de teléfono, un mensaje opcional y la opción de abrir el chat en Messenger+ o WhatsApp"
+        "title": "Escribe a cualquier número, ahora o más tarde",
+        "text": "Escribe un número y un mensaje. El número no se guarda en tus contactos. Abre el chat ahora o elige una hora y recibe un aviso que lo abre con tu mensaje listo.",
+        "alt": "Pantalla Chat directo con un número de teléfono, un mensaje y la opción Más tarde con fecha y hora"
+      },
+      {
+        "img": "translate",
+        "badge": "Nuevo",
+        "wide": true,
+        "flip": true,
+        "title": "Lee en tu idioma, responde en el suyo",
+        "text": "Pega un mensaje para leerlo en tu idioma; luego escribe tu respuesta y cópiala en el suyo. Todo se traduce en tu dispositivo.",
+        "alt": "Pantalla Traducir con un mensaje y una respuesta, cada uno con su traducción"
+      },
+      {
+        "img": "sticker",
+        "badge": "Nuevo",
+        "wide": true,
+        "title": "Convierte tus fotos en stickers",
+        "text": "Elige una foto y el fondo se elimina solo. Añade texto si quieres y usa tus stickers en WhatsApp. También hay paquetes ya preparados.",
+        "alt": "Pantalla Nueva pegatina con la foto de un perro convertida en un sticker con texto"
       },
       {
         "img": "funny",
@@ -79,10 +96,6 @@
     ],
     "also_title": "También en la app",
     "also": [
-      {
-        "title": "Paquetes de stickers",
-        "text": "Añade paquetes de stickers ya preparados a WhatsApp y úsalos en cualquier chat."
-      },
       {
         "title": "Fuentes decorativas",
         "text": "Escribe tu texto, elige uno de los 8 estilos y cópialo en un mensaje."
@@ -152,7 +165,7 @@
       },
       {
         "q": "¿En qué dispositivos funciona?",
-        "a": "En iPhone, iPad y iPhone Duo con iOS 16 o posterior. Para usar dos cuentas dentro de la app se necesita iOS 17 o posterior."
+        "a": "En iPhone, iPad y iPhone Duo con iOS 16 o posterior. Para usar dos cuentas dentro de la app se necesita iOS 17 o posterior. Para Traducir se necesita iOS 18 o posterior."
       },
       {
         "q": "¿Cómo cierro sesión?",
@@ -184,7 +197,7 @@
   "legal": {
     "updated_label": "Última actualización",
     "updated": "9 de noviembre de 2026",
-    "updated_privacy": "23 de noviembre de 2026",
+    "updated_privacy": "6 de diciembre de 2026",
     "updated_terms": "23 de noviembre de 2026",
     "toc_title": "En esta página",
     "translation_note": "Este texto es una traducción del original en inglés. Si hay diferencias entre las dos versiones, prevalece la versión en inglés.",

@@ -26,9 +26,15 @@ La maggior parte di ciò che l’app gestisce non lascia mai il tuo iPhone o iPa
 
 **Note e promemoria.** Sono salvati nello spazio di archiviazione dell’app, sul tuo dispositivo. Le notifiche dei promemoria sono programmate dal dispositivo stesso.
 
+**Messaggi programmati.** Un messaggio che programmi in Chat diretta viene salvato sul tuo dispositivo fino all’orario scelto, e il suo promemoria è programmato dal dispositivo stesso. Il messaggio viene inviato solo quando lo invii tu nella chat.
+
 **Registrazioni vocali e trascrizioni.** L’audio che registri o importi e il testo che ne viene ricavato sono salvati sul tuo dispositivo.
 
 **Voci divertenti.** La tua registrazione viene trasformata nella voce che scegli sul tuo dispositivo. Non viene inviata a noi ed esce dal tuo dispositivo solo se la condividi.
+
+**Traduci.** Il testo che incolli o scrivi in Traduci viene tradotto sul tuo dispositivo dalla traduzione integrata in iOS. La prima volta che usi una lingua, iOS potrebbe chiederti di scaricarla. Il testo non viene inviato né a noi né ad Apple.
+
+**Sticker.** Quando trasformi una foto in sticker, lo sfondo viene rimosso sul tuo dispositivo. I tuoi sticker vengono salvati nell’app e arrivano a WhatsApp solo quando aggiungi un pacchetto di sticker.
 
 **Chat bot IA.** Il bot usa un modello linguistico salvato sul tuo dispositivo. Le tue domande e le sue risposte vengono elaborate sul dispositivo e non vengono inviate né a noi né a nessun altro.
 

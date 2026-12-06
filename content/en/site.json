@@ -40,9 +40,26 @@
         "img": "direct",
         "badge": "New",
         "wide": true,
-        "title": "Message any number without saving it",
-        "text": "Type a number, add a message if you like, and open the chat in Dual Messenger+ or in WhatsApp. The number isn’t saved to your contacts.",
-        "alt": "Direct Chat screen with a phone number, an optional message and a choice to open the chat in Messenger+ or WhatsApp"
+        "title": "Message any number, now or later",
+        "text": "Type a number and a message. The number isn’t saved to your contacts. Open the chat now, or pick a time and get a reminder that opens it with your message ready.",
+        "alt": "Direct Chat screen with a phone number, a message and the Later option set to a date and time"
+      },
+      {
+        "img": "translate",
+        "badge": "New",
+        "wide": true,
+        "flip": true,
+        "title": "Read in your language, reply in theirs",
+        "text": "Paste a message to read it in your language, then write your reply and copy it in theirs. Everything is translated on your device.",
+        "alt": "Translate screen with a message in Spanish translated into English, and a reply translated back into Spanish"
+      },
+      {
+        "img": "sticker",
+        "badge": "New",
+        "wide": true,
+        "title": "Turn your photos into stickers",
+        "text": "Pick a photo and the background is removed for you. Add text if you like and use your stickers in WhatsApp. Ready-made packs are there too.",
+        "alt": "New Sticker screen with a photo of a dog turned into a sticker that says Good boy!"
       },
       {
         "img": "funny",
@@ -79,10 +96,6 @@
     ],
     "also_title": "Also in the app",
     "also": [
-      {
-        "title": "Sticker packs",
-        "text": "Add ready-made sticker packs to WhatsApp and use them in any chat."
-      },
       {
         "title": "Fancy fonts",
         "text": "Type your text, pick one of 8 styles and copy it into a message."
@@ -152,7 +165,7 @@
       },
       {
         "q": "Which devices does it work on?",
-        "a": "iPhone, iPad and iPhone Duo with iOS 16 or later. Using two accounts inside the app needs iOS 17 or later."
+        "a": "iPhone, iPad and iPhone Duo with iOS 16 or later. Using two accounts inside the app needs iOS 17 or later. Translate needs iOS 18 or later."
       },
       {
         "q": "How do I sign out?",
@@ -184,7 +197,7 @@
   "legal": {
     "updated_label": "Last updated",
     "updated": "November 9, 2026",
-    "updated_privacy": "November 23, 2026",
+    "updated_privacy": "December 6, 2026",
     "updated_terms": "November 23, 2026",
     "toc_title": "On this page",
     "translation_note": "This is a translation of the English original. If the two versions differ, the English version applies.",

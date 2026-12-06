@@ -26,9 +26,15 @@ Most of what the app handles never leaves your iPhone or iPad.
 
 **Notes and reminders.** These are saved in the app's storage on your device. Reminder notifications are scheduled by the device itself.
 
+**Scheduled messages.** A message that you schedule in Direct Chat is saved on your device until the time you picked, and its reminder is scheduled by the device itself. The message is sent only when you send it yourself in the chat.
+
 **Voice recordings and transcriptions.** Audio that you record or import, and the text created from it, are saved on your device.
 
 **Funny Voices.** Your recording is changed into the voice you choose on your device. It is not sent to us, and it leaves your device only if you share it.
+
+**Translate.** Text that you paste or write in Translate is translated on your device by the translation built into iOS. The first time you use a language, iOS may ask to download it. The text is not sent to us or to Apple.
+
+**Stickers.** When you turn a photo into a sticker, the background is removed on your device. Your stickers are saved in the app and go to WhatsApp only when you add a sticker pack to it.
 
 **AI chat bot.** The bot uses a language model that is stored on your device. Your questions and its answers are processed on the device and are not sent to us or to anyone else.
 

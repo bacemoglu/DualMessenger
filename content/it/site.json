@@ -40,9 +40,26 @@
         "img": "direct",
         "badge": "Novità",
         "wide": true,
-        "title": "Scrivi a un numero senza salvarlo",
-        "text": "Inserisci un numero, aggiungi un messaggio se vuoi e apri la chat in Dual Messenger+ o in WhatsApp. Il numero non viene salvato nei tuoi contatti.",
-        "alt": "Schermata Chat diretta con un numero di telefono, un messaggio facoltativo e la scelta di aprire la chat in Messenger+ o WhatsApp"
+        "title": "Scrivi a qualsiasi numero, adesso o più tardi",
+        "text": "Inserisci un numero e un messaggio. Il numero non viene salvato nei tuoi contatti. Apri subito la chat, oppure scegli un orario e ricevi un promemoria che la apre con il messaggio già pronto.",
+        "alt": "Schermata Chat diretta con un numero di telefono, un messaggio e l’opzione Più tardi con data e ora"
+      },
+      {
+        "img": "translate",
+        "badge": "Novità",
+        "wide": true,
+        "flip": true,
+        "title": "Leggi nella tua lingua, rispondi nella loro",
+        "text": "Incolla un messaggio per leggerlo nella tua lingua, poi scrivi la risposta e copiala nella loro. Tutto viene tradotto sul tuo dispositivo.",
+        "alt": "Schermata Traduci con un messaggio e una risposta, ciascuno con la sua traduzione"
+      },
+      {
+        "img": "sticker",
+        "badge": "Novità",
+        "wide": true,
+        "title": "Trasforma le tue foto in sticker",
+        "text": "Scegli una foto e lo sfondo viene rimosso per te. Aggiungi del testo se vuoi e usa i tuoi sticker su WhatsApp. Ci sono anche pacchetti già pronti.",
+        "alt": "Schermata Nuovo adesivo con la foto di un cane trasformata in uno sticker con testo"
       },
       {
         "img": "funny",
@@ -79,10 +96,6 @@
     ],
     "also_title": "Nell’app trovi anche",
     "also": [
-      {
-        "title": "Pacchetti di sticker",
-        "text": "Aggiungi a WhatsApp pacchetti di sticker già pronti e usali in qualsiasi chat."
-      },
       {
         "title": "Font decorativi",
         "text": "Scrivi il testo, scegli uno degli 8 stili e copialo in un messaggio."
@@ -152,7 +165,7 @@
       },
       {
         "q": "Su quali dispositivi funziona?",
-        "a": "Su iPhone, iPad e iPhone Duo con iOS 16 o versioni successive. Per usare due account nell’app serve iOS 17 o versioni successive."
+        "a": "Su iPhone, iPad e iPhone Duo con iOS 16 o versioni successive. Per usare due account nell’app serve iOS 17 o versioni successive. Per Traduci serve iOS 18 o versioni successive."
       },
       {
         "q": "Come faccio a disconnettermi?",
@@ -184,7 +197,7 @@
   "legal": {
     "updated_label": "Ultimo aggiornamento",
     "updated": "9 novembre 2026",
-    "updated_privacy": "23 novembre 2026",
+    "updated_privacy": "6 dicembre 2026",
     "updated_terms": "23 novembre 2026",
     "toc_title": "In questa pagina",
     "translation_note": "Questo testo è una traduzione dell’originale inglese. In caso di differenze tra le due versioni, prevale la versione inglese.",

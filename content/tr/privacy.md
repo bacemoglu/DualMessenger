@@ -26,9 +26,15 @@ Uygulamanın işlediği verilerin çoğu iPhone veya iPad’inizden hiç çıkma
 
 **Notlar ve hatırlatıcılar.** Bunlar uygulamanın cihazınızdaki depolama alanına kaydedilir. Hatırlatıcı bildirimlerini cihazın kendisi zamanlar.
 
+**Zamanlanmış mesajlar.** Doğrudan Sohbet’te zamanladığınız mesaj, seçtiğiniz saate kadar cihazınızda saklanır; hatırlatıcısını cihazın kendisi zamanlar. Mesaj yalnızca siz sohbette kendiniz gönderdiğinizde gönderilir.
+
 **Ses kayıtları ve dökümler.** Kaydettiğiniz veya içe aktardığınız sesler ve bunlardan oluşturulan metinler cihazınıza kaydedilir.
 
 **Komik Sesler.** Kaydınız, seçtiğiniz sese cihazınızda dönüştürülür. Bize gönderilmez; yalnızca siz paylaşırsanız cihazınızdan çıkar.
+
+**Çeviri.** Çeviri’ye yapıştırdığınız ya da yazdığınız metin, iOS’un yerleşik çeviri özelliğiyle cihazınızda çevrilir. Bir dili ilk kez kullandığınızda iOS o dili indirmek için onayınızı isteyebilir. Metin bize de Apple’a da gönderilmez.
+
+**Çıkartmalar.** Bir fotoğrafı çıkartmaya dönüştürdüğünüzde arka plan cihazınızda kaldırılır. Çıkartmalarınız uygulamaya kaydedilir ve yalnızca bir çıkartma paketini WhatsApp’a eklediğinizde WhatsApp’a gider.
 
 **Yapay zekâ sohbet botu.** Bot, cihazınızda saklanan bir dil modeli kullanır. Sorularınız ve botun yanıtları cihazda işlenir; bize ya da başka birine gönderilmez.
 

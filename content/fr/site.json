@@ -40,9 +40,26 @@
         "img": "direct",
         "badge": "Nouveau",
         "wide": true,
-        "title": "Écrivez à un numéro sans l’enregistrer",
-        "text": "Saisissez un numéro, ajoutez un message si vous le souhaitez, puis ouvrez la discussion dans Dual Messenger+ ou dans WhatsApp. Le numéro n’est pas enregistré dans vos contacts.",
-        "alt": "Écran Discussion directe avec un numéro de téléphone, un message facultatif et le choix d’ouvrir la discussion dans Messenger+ ou WhatsApp"
+        "title": "Écrivez à un numéro, maintenant ou plus tard",
+        "text": "Saisissez un numéro et un message. Le numéro n’est pas enregistré dans vos contacts. Ouvrez la discussion tout de suite, ou choisissez une heure et recevez un rappel qui l’ouvre avec votre message prêt.",
+        "alt": "Écran Discussion directe avec un numéro de téléphone, un message et l’option Plus tard réglée sur une date et une heure"
+      },
+      {
+        "img": "translate",
+        "badge": "Nouveau",
+        "wide": true,
+        "flip": true,
+        "title": "Lisez dans votre langue, répondez dans la leur",
+        "text": "Collez un message pour le lire dans votre langue, puis écrivez votre réponse et copiez-la dans la leur. Tout est traduit sur votre appareil.",
+        "alt": "Écran Traduire avec un message et une réponse, chacun accompagné de sa traduction"
+      },
+      {
+        "img": "sticker",
+        "badge": "Nouveau",
+        "wide": true,
+        "title": "Transformez vos photos en stickers",
+        "text": "Choisissez une photo et l’arrière-plan est retiré pour vous. Ajoutez du texte si vous le souhaitez et utilisez vos stickers sur WhatsApp. Des packs prêts à l’emploi sont également proposés.",
+        "alt": "Écran Nouvel autocollant avec la photo d’un chien transformée en sticker avec un texte"
       },
       {
         "img": "funny",
@@ -79,10 +96,6 @@
     ],
     "also_title": "Également dans l’app",
     "also": [
-      {
-        "title": "Packs de stickers",
-        "text": "Ajoutez des packs de stickers prêts à l’emploi à WhatsApp et utilisez-les dans toutes vos conversations."
-      },
       {
         "title": "Polices fantaisie",
         "text": "Saisissez votre texte, choisissez l’un des 8 styles et copiez-le dans un message."
@@ -152,7 +165,7 @@
       },
       {
         "q": "Sur quels appareils l’app fonctionne-t-elle ?",
-        "a": "Sur iPhone, iPad et iPhone Duo avec iOS 16 ou version ultérieure. L’utilisation de deux comptes dans l’app nécessite iOS 17 ou version ultérieure."
+        "a": "Sur iPhone, iPad et iPhone Duo avec iOS 16 ou version ultérieure. L’utilisation de deux comptes dans l’app nécessite iOS 17 ou version ultérieure. La fonction Traduire nécessite iOS 18 ou version ultérieure."
       },
       {
         "q": "Comment me déconnecter ?",
@@ -184,7 +197,7 @@
   "legal": {
     "updated_label": "Dernière mise à jour",
     "updated": "9 novembre 2026",
-    "updated_privacy": "23 novembre 2026",
+    "updated_privacy": "6 décembre 2026",
     "updated_terms": "23 novembre 2026",
     "toc_title": "Sur cette page",
     "translation_note": "Ce texte est une traduction de l’original anglais. En cas de divergence entre les deux versions, la version anglaise prévaut.",

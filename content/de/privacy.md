@@ -26,9 +26,15 @@ Das meiste, womit die App arbeitet, verlässt dein iPhone oder iPad nie.
 
 **Notizen und Erinnerungen.** Sie werden im Speicher der App auf deinem Gerät abgelegt. Die Mitteilungen zu deinen Erinnerungen plant das Gerät selbst.
 
+**Geplante Nachrichten.** Eine Nachricht, die du im Direktchat planst, wird bis zum gewählten Zeitpunkt auf deinem Gerät gespeichert, und ihre Erinnerung plant das Gerät selbst. Gesendet wird sie erst, wenn du sie selbst im Chat sendest.
+
 **Sprachaufnahmen und Transkripte.** Audio, das du aufnimmst oder importierst, und der daraus erstellte Text werden auf deinem Gerät gespeichert.
 
 **Lustige Stimmen.** Deine Aufnahme wird auf deinem Gerät in die Stimme umgewandelt, die du auswählst. Sie wird nicht an uns gesendet und verlässt dein Gerät nur, wenn du sie teilst.
+
+**Übersetzen.** Text, den du in „Übersetzen“ einfügst oder schreibst, wird von der in iOS integrierten Übersetzung auf deinem Gerät übersetzt. Wenn du eine Sprache zum ersten Mal nutzt, fragt iOS eventuell, ob sie geladen werden soll. Der Text wird weder an uns noch an Apple gesendet.
+
+**Sticker.** Wenn du aus einem Foto einen Sticker machst, wird der Hintergrund auf deinem Gerät entfernt. Deine Sticker werden in der App gespeichert und gelangen erst zu WhatsApp, wenn du ein Sticker-Paket hinzufügst.
 
 **KI-Chat-Bot.** Der Bot nutzt ein Sprachmodell, das auf deinem Gerät gespeichert ist. Deine Fragen und seine Antworten werden auf dem Gerät verarbeitet und weder an uns noch an andere gesendet.
 

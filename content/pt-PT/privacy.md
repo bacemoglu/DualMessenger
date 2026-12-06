@@ -26,9 +26,15 @@ A maior parte daquilo que a app trata nunca sai do seu iPhone ou iPad.
 
 **Notas e lembretes.** Ficam guardados no armazenamento da app, no seu dispositivo. As notificações dos lembretes são agendadas pelo próprio dispositivo.
 
+**Mensagens agendadas.** Uma mensagem que agende na Conversa direta fica guardada no seu dispositivo até à hora escolhida, e o respetivo lembrete é agendado pelo próprio dispositivo. A mensagem só é enviada quando a enviar na conversa.
+
 **Gravações de voz e transcrições.** O áudio que grava ou importa, e o texto criado a partir dele, ficam guardados no seu dispositivo.
 
 **Vozes divertidas.** A sua gravação é transformada na voz que escolher, no seu dispositivo. Não nos é enviada e só sai do seu dispositivo se a partilhar.
+
+**Traduzir.** O texto que colar ou escrever em Traduzir é traduzido no seu dispositivo pela tradução integrada no iOS. Na primeira vez que usar um idioma, o iOS pode pedir-lhe para o transferir. O texto não é enviado para nós nem para a Apple.
+
+**Stickers.** Quando transforma uma fotografia num sticker, o fundo é removido no seu dispositivo. Os seus stickers ficam guardados na app e só chegam ao WhatsApp quando adicionar um pacote de stickers.
 
 **Chat bot de IA.** O bot usa um modelo de linguagem guardado no seu dispositivo. As suas perguntas e as respostas do bot são processadas no dispositivo e não são enviadas para nós nem para mais ninguém.
 

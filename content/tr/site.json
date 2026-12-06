@@ -40,9 +40,26 @@
         "img": "direct",
         "badge": "Yeni",
         "wide": true,
-        "title": "Numarayı kaydetmeden mesaj gönderin",
-        "text": "Numarayı yazın, isterseniz bir mesaj ekleyin ve sohbeti Dual Messenger+ ya da WhatsApp üzerinden açın. Numara rehberinize kaydedilmez.",
-        "alt": "Telefon numarası, isteğe bağlı bir mesaj ve sohbeti Messenger+ ya da WhatsApp üzerinden açma seçeneğinin göründüğü Doğrudan Sohbet ekranı"
+        "title": "Her numaraya yazın, şimdi ya da sonra",
+        "text": "Numarayı ve mesajınızı yazın. Numara rehberinize kaydedilmez. Sohbeti hemen açın ya da bir zaman seçin; vakti gelince gelen hatırlatıcı, sohbeti mesajınız hazır şekilde açar.",
+        "alt": "Telefon numarası, bir mesaj ve tarihle saati seçilmiş Sonra seçeneğinin göründüğü Doğrudan Sohbet ekranı"
+      },
+      {
+        "img": "translate",
+        "badge": "Yeni",
+        "wide": true,
+        "flip": true,
+        "title": "Kendi dilinizde okuyun, onların dilinde yazın",
+        "text": "Gelen mesajı yapıştırıp kendi dilinizde okuyun, sonra yanıtınızı yazıp onların dilinde kopyalayın. Çevirinin tamamı cihazınızda yapılır.",
+        "alt": "Gelen mesajın ve yanıtınızın çevirileriyle birlikte göründüğü Çeviri ekranı"
+      },
+      {
+        "img": "sticker",
+        "badge": "Yeni",
+        "wide": true,
+        "title": "Fotoğraflarınızı çıkartmaya dönüştürün",
+        "text": "Bir fotoğraf seçin, arka planı sizin için kaldıralım. İsterseniz yazı ekleyin ve çıkartmalarınızı WhatsApp’ta kullanın. Hazır paketler de burada.",
+        "alt": "Bir köpek fotoğrafının yazılı bir çıkartmaya dönüştürüldüğü Yeni Çıkartma ekranı"
       },
       {
         "img": "funny",
@@ -79,10 +96,6 @@
     ],
     "also_title": "Uygulamada ayrıca",
     "also": [
-      {
-        "title": "Çıkartma paketleri",
-        "text": "Hazır çıkartma paketlerini WhatsApp’a ekleyin, istediğiniz sohbette kullanın."
-      },
       {
         "title": "Süslü yazı tipleri",
         "text": "Metninizi yazın, 8 stilden birini seçin ve mesajınıza kopyalayın."
@@ -152,7 +165,7 @@
       },
       {
         "q": "Hangi cihazlarda çalışır?",
-        "a": "iOS 16 veya sonraki bir sürümü kullanan iPhone, iPad ve iPhone Duo’da. Uygulamada iki hesap kullanmak için iOS 17 veya sonrası gerekir."
+        "a": "iOS 16 veya sonraki bir sürümü kullanan iPhone, iPad ve iPhone Duo’da. Uygulamada iki hesap kullanmak için iOS 17 veya sonrası gerekir. Çeviri özelliği için iOS 18 veya sonrası gerekir."
       },
       {
         "q": "Oturumu nasıl kapatırım?",
@@ -184,7 +197,7 @@
   "legal": {
     "updated_label": "Son güncelleme",
     "updated": "9 Kasım 2026",
-    "updated_privacy": "23 Kasım 2026",
+    "updated_privacy": "6 Aralık 2026",
     "updated_terms": "23 Kasım 2026",
     "toc_title": "Bu sayfada",
     "translation_note": "Bu metin, İngilizce aslının çevirisidir. İki sürüm arasında fark olması hâlinde İngilizce sürüm geçerlidir.",

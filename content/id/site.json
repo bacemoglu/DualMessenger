@@ -40,9 +40,26 @@
         "img": "direct",
         "badge": "Baru",
         "wide": true,
-        "title": "Kirim pesan tanpa menyimpan nomor",
-        "text": "Ketik nomor, tambahkan pesan bila perlu, lalu buka chat di Dual Messenger+ atau di WhatsApp. Nomor tidak disimpan di kontak Anda.",
-        "alt": "Layar Chat Langsung dengan nomor telepon, pesan opsional, dan pilihan untuk membuka chat di Messenger+ atau WhatsApp"
+        "title": "Kirim pesan ke nomor mana pun, sekarang atau nanti",
+        "text": "Ketik nomor dan pesan. Nomor tidak disimpan di kontak Anda. Buka chat sekarang, atau pilih waktu dan dapatkan pengingat yang membukanya dengan pesan Anda yang sudah siap.",
+        "alt": "Layar Chat Langsung dengan nomor telepon, pesan, dan opsi Nanti dengan tanggal dan waktu"
+      },
+      {
+        "img": "translate",
+        "badge": "Baru",
+        "wide": true,
+        "flip": true,
+        "title": "Baca dalam bahasa Anda, balas dalam bahasanya",
+        "text": "Tempel pesan untuk membacanya dalam bahasa Anda, lalu tulis balasan dan salin dalam bahasa mereka. Semuanya diterjemahkan di perangkat Anda.",
+        "alt": "Layar Terjemahkan dengan pesan dan balasan, masing-masing beserta terjemahannya"
+      },
+      {
+        "img": "sticker",
+        "badge": "Baru",
+        "wide": true,
+        "title": "Ubah foto Anda menjadi stiker",
+        "text": "Pilih foto dan latar belakangnya dihapus untuk Anda. Tambahkan teks jika mau, lalu gunakan stiker Anda di WhatsApp. Paket siap pakai juga tersedia.",
+        "alt": "Layar Stiker Baru dengan foto anjing yang diubah menjadi stiker bertuliskan teks"
       },
       {
         "img": "funny",
@@ -79,10 +96,6 @@
     ],
     "also_title": "Juga ada di aplikasi",
     "also": [
-      {
-        "title": "Paket stiker",
-        "text": "Tambahkan paket stiker siap pakai ke WhatsApp dan gunakan di chat mana pun."
-      },
       {
         "title": "Font unik",
         "text": "Ketik teks Anda, pilih salah satu dari 8 gaya, lalu salin ke pesan."
@@ -152,7 +165,7 @@
       },
       {
         "q": "Di perangkat apa saja aplikasi ini bisa digunakan?",
-        "a": "iPhone, iPad, dan iPhone Duo dengan iOS 16 atau lebih baru. Untuk menggunakan dua akun di dalam aplikasi diperlukan iOS 17 atau lebih baru."
+        "a": "iPhone, iPad, dan iPhone Duo dengan iOS 16 atau lebih baru. Untuk menggunakan dua akun di dalam aplikasi diperlukan iOS 17 atau lebih baru. Fitur Terjemahkan memerlukan iOS 18 atau lebih baru."
       },
       {
         "q": "Bagaimana cara keluar?",
@@ -184,7 +197,7 @@
   "legal": {
     "updated_label": "Terakhir diperbarui",
     "updated": "9 November 2026",
-    "updated_privacy": "23 November 2026",
+    "updated_privacy": "6 Desember 2026",
     "updated_terms": "23 November 2026",
     "toc_title": "Di halaman ini",
     "translation_note": "Ini adalah terjemahan dari versi asli berbahasa Inggris. Jika kedua versi berbeda, versi bahasa Inggris yang berlaku.",
