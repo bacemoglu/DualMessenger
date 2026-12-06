@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>/* iPad (its Safari presents itself as a Mac, the touch screen tells them apart): show the iPad pictures. */(function(){var n=navigator;if(/[?&]device=ipad\b/.test(location.search)||(n.maxTouchPoints>1&&/Macintosh|iPad/.test(n.userAgent)&&!/iPhone/.test(n.userAgent)))document.documentElement.classList.add('ipad')})();</script>
 <title>Dual Messenger+ – 1台のiPhoneでWhatsAppを2アカウント</title>
 <meta name="description" content="いつも持ち歩いているiPhoneやiPadで、2つ目のWhatsAppアカウントを使えます。Face IDによるアプリロック、ボイスメッセージのテキスト変換、おもしろボイス、端末の中で動くAIボット、メモとリマインダーも。">
 <link rel="canonical" href="https://www.dualmessengerplus.com/ja/">
@@ -62,7 +63,7 @@
 <section class="hero">
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <h1 style="--fit: 13.36">WhatsAppを2アカウント、<br>iPhoneは1台で</h1>
+      <h1 style="--fit: 13.36">WhatsAppを2アカウント、<br><span class="only-phone">iPhoneは1台で</span><span class="only-ipad">iPadは1台で</span></h1>
       <p class="lede">2つ目のアカウントを数秒で追加。仕事用と個人用のチャットを分けられます。</p>
       <div class="hero-actions">
         <a class="btn" href="https://apps.apple.com/app/id1131873369">App Storeからダウンロード</a>
@@ -76,6 +77,7 @@
         <g fill="#C9EBD5"><ellipse cx="190" cy="250" rx="190" ry="170"/><path d="M42 355c-2 45-12 75-28 97 36-2 71-22 90-51z"/></g>
       </svg>
       <div class="phone"><div class="screen"><img src="../assets/img/ja/screen-main.webp" alt="「ログイン」ボタンのあるDual Messenger+の開始画面" width="640" height="1391" fetchpriority="high"><span class="island" aria-hidden="true"></span></div></div>
+<div class="tablet"><div class="screen"><img src="../assets/img/ja/ipad-main.webp" alt="「ログイン」ボタンのあるDual Messenger+の開始画面" width="840" height="1219" loading="lazy" decoding="async"></div><span class="cam" aria-hidden="true"></span></div>
     </div>
   </div>
 </section>
@@ -87,15 +89,16 @@
       <p>チャットを守るロックと、毎日使える便利なツールを1つのアプリに。</p>
     </div>
     <div class="feature-grid">
-      <article class="feature feature-new">
+      <article class="feature feature-new ipad-a">
         <div class="phone"><div class="screen"><img src="../assets/img/ja/screen-direct.webp" alt="電話番号とメッセージが入力され、「あとで」で日時が指定された「ダイレクトチャット」画面" width="640" height="1391" loading="lazy" decoding="async"><span class="island" aria-hidden="true"></span></div></div>
+<div class="tablet"><div class="screen"><img src="../assets/img/ja/ipad-direct.webp" alt="電話番号とメッセージが入力され、「あとで」で日時が指定された「ダイレクトチャット」画面" width="840" height="1219" loading="lazy" decoding="async"></div><span class="cam" aria-hidden="true"></span></div>
         <div>
           <p class="tag">新機能</p>
           <h3>どの番号にも、今⁠す⁠ぐ⁠か⁠あ⁠と⁠でメッセージを送信</h3>
           <p>番号とメッセージを入力するだけ。番号は連絡先に保存されません。すぐにチャットを開くことも、日時を指定して、その時刻に届く通知からメッセージ入りのチャットを開くこともできます。</p>
         </div>
       </article>
-      <article class="feature feature-new feature-flip">
+      <article class="feature feature-new feature-flip no-ipad">
         <div class="phone"><div class="screen"><img src="../assets/img/ja/screen-sticker.webp" alt="犬の写真がテキスト付きのステッカーになった「新規ステッカー」画面" width="640" height="1391" loading="lazy" decoding="async"><span class="island" aria-hidden="true"></span></div></div>
         <div>
           <p class="tag">新機能</p>
@@ -103,16 +106,18 @@
           <p>写真を選ぶだけで背景が自動で削除されます。好きなテキストを添えて、WhatsAppで使えます。用意されたステッカーパックもあります。</p>
         </div>
       </article>
-      <article class="feature feature-new">
+      <article class="feature feature-new ipad-b">
         <div class="phone"><div class="screen"><img src="../assets/img/ja/screen-funny.webp" alt="録音と、シマリス、モンスター、ロボット、宇宙人などのボイスボタンが表示された「おもしろボイス」画面" width="640" height="1391" loading="lazy" decoding="async"><span class="island" aria-hidden="true"></span></div></div>
+<div class="tablet"><div class="screen"><img src="../assets/img/ja/ipad-funny.webp" alt="録音と、シマリス、モンスター、ロボット、宇宙人などのボイスボタンが表示された「おもしろボイス」画面" width="840" height="1219" loading="lazy" decoding="async"></div><span class="cam" aria-hidden="true"></span></div>
         <div>
           <p class="tag">新機能</p>
           <h3>あなたの声を10種類のおもしろボイスに</h3>
           <p>最大30秒まで録音して、ロボット、シマリス、おばけなどの声で聴いてみましょう。気に入った声はオーディオファイルとして共有できます。</p>
         </div>
       </article>
-      <article class="feature feature-new feature-flip">
+      <article class="feature feature-new feature-flip ipad-a">
         <div class="phone"><div class="screen"><img src="../assets/img/ja/screen-translate.webp" alt="メッセージと返信がそれぞれ訳文付きで表示された「翻訳」画面" width="640" height="1391" loading="lazy" decoding="async"><span class="island" aria-hidden="true"></span></div></div>
+<div class="tablet"><div class="screen"><img src="../assets/img/ja/ipad-translate.webp" alt="メッセージと返信がそれぞれ訳文付きで表示された「翻訳」画面" width="840" height="1219" loading="lazy" decoding="async"></div><span class="cam" aria-hidden="true"></span></div>
         <div>
           <p class="tag">新機能</p>
           <h3>自分の言語で読み、相手の言語で返信</h3>
@@ -121,6 +126,7 @@
       </article>
       <article class="feature">
         <div class="phone"><div class="screen"><img src="../assets/img/ja/screen-lock.webp" alt="「Dual Messenger+がロックされています」と表示され、「Face IDを使用」ボタンのあるロック画面" width="640" height="1391" loading="lazy" decoding="async"><span class="island" aria-hidden="true"></span></div></div>
+<div class="tablet"><div class="screen"><img src="../assets/img/ja/ipad-lock.webp" alt="「Dual Messenger+がロックされています」と表示され、「Face IDを使用」ボタンのあるロック画面" width="840" height="1219" loading="lazy" decoding="async"></div><span class="cam" aria-hidden="true"></span></div>
         <div>
           <h3>Face IDまたはパスコードでロック</h3>
           <p>アプリとチャットを開けるのは、あなただけです。すぐにロックするか、数分後にロックするかを選べます。</p>
@@ -128,6 +134,7 @@
       </article>
       <article class="feature">
         <div class="phone"><div class="screen"><img src="../assets/img/ja/screen-notes.webp" alt="買い物リスト、会議メモ、プレゼントのアイデアなどのメモが並んだ「メモ」画面" width="640" height="1391" loading="lazy" decoding="async"><span class="island" aria-hidden="true"></span></div></div>
+<div class="tablet"><div class="screen"><img src="../assets/img/ja/ipad-notes.webp" alt="買い物リスト、会議メモ、プレゼントのアイデアなどのメモが並んだ「メモ」画面" width="840" height="1219" loading="lazy" decoding="async"></div><span class="cam" aria-hidden="true"></span></div>
         <div>
           <h3>チャットのすぐ隣に、メモとリマインダー</h3>
           <p>思いついたことを書き留め、検索で見つけ、リマインダーの時刻になると通知が届きます。</p>
@@ -135,6 +142,7 @@
       </article>
       <article class="feature">
         <div class="phone"><div class="screen"><img src="../assets/img/ja/screen-voice.webp" alt="3件のボイスメモとその文字起こしが並ぶ「音声からテキストへ」画面" width="640" height="1391" loading="lazy" decoding="async"><span class="island" aria-hidden="true"></span></div></div>
+<div class="tablet"><div class="screen"><img src="../assets/img/ja/ipad-voice.webp" alt="3件のボイスメモとその文字起こしが並ぶ「音声からテキストへ」画面" width="840" height="1219" loading="lazy" decoding="async"></div><span class="cam" aria-hidden="true"></span></div>
         <div>
           <h3>ボイスメッセージをテキストに変換</h3>
           <p>ボイスメッセージやオーディオファイルをあなたの言語でテキスト化し、どこへでもコピーできます。</p>
@@ -142,6 +150,7 @@
       </article>
       <article class="feature">
         <div class="phone"><div class="screen"><img src="../assets/img/ja/screen-bot.webp" alt="1日の予定についての会話が表示された「チャットボット」画面" width="640" height="1391" loading="lazy" decoding="async"><span class="island" aria-hidden="true"></span></div></div>
+<div class="tablet"><div class="screen"><img src="../assets/img/ja/ipad-bot.webp" alt="1日の予定についての会話が表示された「チャットボット」画面" width="840" height="1219" loading="lazy" decoding="async"></div><span class="cam" aria-hidden="true"></span></div>
         <div>
           <h3>端末の中で動くAIボット</h3>
           <p>オフラインでもすぐに質問できます。ボットとの会話が端末の外に出ることはありません。</p>
