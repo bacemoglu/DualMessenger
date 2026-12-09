@@ -293,10 +293,6 @@ h3 { font: 600 1.25rem var(--font-body); line-height: var(--lh-h3); letter-spaci
   .steps p { grid-column: auto; }
 }
 @media (min-width: 900px) {
-  .header-row { gap: 2px 24px; }
-  .site-nav { order: 0; flex-basis: auto; gap: 0 26px; }
-  .nav-links { display: contents; }
-  .site-nav .nav-wide { display: inline-flex; }
   .hero-grid { grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr); gap: 48px; }
   .hero-art .phone { --w: 300px; }
   .faq { grid-template-columns: 1fr 1fr; }
@@ -308,6 +304,14 @@ h3 { font: 600 1.25rem var(--font-body); line-height: var(--lh-h3); letter-spaci
   .feature:not(.feature-new) .phone { --w: 176px; }
   .feature-new { padding: 48px 64px; }
   .feature-new .phone { --w: 232px; }
+}
+/* the header on one line from 1120 wide: narrower, the longest languages (Russian, French, German) no longer fit
+   and their download button dropped below the name, so every language keeps the header on two lines until then */
+@media (min-width: 1120px) {
+  .header-row { gap: 2px 24px; }
+  .site-nav { order: 0; flex-basis: auto; gap: 0 26px; }
+  .nav-links { display: contents; }
+  .site-nav .nav-wide { display: inline-flex; }
 }
 /* ---------- iPad frame: visitors on an iPad see the app on an iPad (same proportions as the 11" App Store screenshots) ---------- */
 .tablet, .only-ipad { display: none; }
