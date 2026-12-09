@@ -3,7 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script>/* iPad (its Safari presents itself as a Mac, the touch screen tells them apart): show the iPad pictures. */(function(){var n=navigator;if(/[?&]device=ipad\b/.test(location.search)||(n.maxTouchPoints>1&&/Macintosh|iPad/.test(n.userAgent)&&!/iPhone/.test(n.userAgent)))document.documentElement.classList.add('ipad')})();</script>
+<script>/* Device pictures. iPad: its Safari presents itself as a Mac; the touch screen and a screen of at least 744 points tell it apart.
+   Unfolded iPhone Duo: a screen of 600-743 points, which no other iPhone or iPad has, and a window at least 600 wide;
+   checked again on every resize, so folding or unfolding swaps the pictures. ?device=ipad or ?device=duo shows them anywhere. */
+(function(){var n=navigator,a=n.userAgent,q=location.search,h=document.documentElement,m=n.maxTouchPoints>1&&/Macintosh|iPad/.test(a)&&!/iPhone/.test(a);function s(){return Math.min(screen.width,screen.height)}if(/[?&]device=ipad\b/.test(q)||(m&&s()>=744))h.classList.add('ipad');function d(){h.classList.toggle('duo',/[?&]device=duo\b/.test(q)||((m||/iPhone/.test(a))&&s()>=600&&s()<744&&innerWidth>=600))}d();addEventListener('resize',d);})();</script>
 <title>Dual Messenger+ – Twee WhatsApp-accounts op iPhone en iPad</title>
 <meta name="description" content="Gebruik je tweede WhatsApp-account op de iPhone of iPad die je al bij je hebt. App-vergrendeling met Face ID, spraakberichten naar tekst, grappige stemmen, een AI-bot op je apparaat, notities en herinneringen.">
 <link rel="canonical" href="https://www.dualmessengerplus.com/nl/">
@@ -40,7 +43,7 @@
 <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
 <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/inter-display-700.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/inter-400.woff2" crossorigin>
-<link rel="stylesheet" href="../assets/site.css?v=ba8c4339e0">
+<link rel="stylesheet" href="../assets/site.css?v=08d42758be">
 </head>
 <body>
 <a class="skip" href="#main">Ga naar de inhoud</a>
@@ -65,7 +68,7 @@
 <section class="hero">
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <h1 style="--fit: 12.21">Twee WhatsApp-accounts,<br><span class="only-phone">één iPhone</span><span class="only-ipad">één iPad</span></h1>
+      <h1 style="--fit: 12.21">Twee WhatsApp-accounts,<br><span class="only-phone">één iPhone</span><span class="only-ipad">één iPad</span><span class="only-duo">één iPhone Duo</span></h1>
       <p class="lede">Voeg je tweede account in seconden toe en houd werk en privé gescheiden.</p>
       <div class="hero-actions">
         <a class="btn" href="https://apps.apple.com/app/id1131873369">Download in de App Store</a>
@@ -80,6 +83,7 @@
       </svg>
       <div class="phone"><div class="screen"><img src="../assets/img/nl/screen-main.webp" alt="Startscherm van Dual Messenger+ met de knop Inloggen" width="640" height="1391" fetchpriority="high"><span class="island" aria-hidden="true"></span></div></div>
 <div class="tablet"><div class="screen"><img src="../assets/img/nl/ipad-main.webp" alt="Startscherm van Dual Messenger+ met de knop Inloggen" width="840" height="1219" loading="lazy" decoding="async"></div><span class="cam" aria-hidden="true"></span></div>
+<div class="tablet duo"><div class="screen"><img src="../assets/img/nl/duo-main.webp" alt="Startscherm van Dual Messenger+ met de knop Inloggen" width="840" height="1194" loading="lazy" decoding="async"></div></div>
     </div>
   </div>
 </section>
@@ -94,6 +98,7 @@
       <article class="feature feature-new ipad-a">
         <div class="phone"><div class="screen"><img src="../assets/img/nl/screen-direct.webp" alt="Het scherm Directe chat met een telefoonnummer, een bericht en de optie Later met een datum en tijd" width="640" height="1391" loading="lazy" decoding="async"><span class="island" aria-hidden="true"></span></div></div>
 <div class="tablet"><div class="screen"><img src="../assets/img/nl/ipad-direct.webp" alt="Het scherm Directe chat met een telefoonnummer, een bericht en de optie Later met een datum en tijd" width="840" height="1219" loading="lazy" decoding="async"></div><span class="cam" aria-hidden="true"></span></div>
+<div class="tablet duo"><div class="screen"><img src="../assets/img/nl/duo-direct.webp" alt="Het scherm Directe chat met een telefoonnummer, een bericht en de optie Later met een datum en tijd" width="840" height="1194" loading="lazy" decoding="async"></div></div>
         <div>
           <p class="tag">Nieuw</p>
           <h3>Chat met elk nummer, nu of later</h3>
@@ -102,6 +107,7 @@
       </article>
       <article class="feature feature-new feature-flip no-ipad">
         <div class="phone"><div class="screen"><img src="../assets/img/nl/screen-sticker.webp" alt="Het scherm Nieuwe sticker met een foto van een hond die een sticker met tekst is geworden" width="640" height="1391" loading="lazy" decoding="async"><span class="island" aria-hidden="true"></span></div></div>
+<div class="tablet duo"><div class="screen"><img src="../assets/img/nl/duo-sticker.webp" alt="Het scherm Nieuwe sticker met een foto van een hond die een sticker met tekst is geworden" width="840" height="1194" loading="lazy" decoding="async"></div></div>
         <div>
           <p class="tag">Nieuw</p>
           <h3>Maak stickers van je foto’s</h3>
@@ -111,6 +117,7 @@
       <article class="feature feature-new ipad-b">
         <div class="phone"><div class="screen"><img src="../assets/img/nl/screen-funny.webp" alt="Het scherm Grappige stemmen met een opname en stemknoppen zoals Eekhoorn, Monster, Robot en Alien" width="640" height="1391" loading="lazy" decoding="async"><span class="island" aria-hidden="true"></span></div></div>
 <div class="tablet"><div class="screen"><img src="../assets/img/nl/ipad-funny.webp" alt="Het scherm Grappige stemmen met een opname en stemknoppen zoals Eekhoorn, Monster, Robot en Alien" width="840" height="1219" loading="lazy" decoding="async"></div><span class="cam" aria-hidden="true"></span></div>
+<div class="tablet duo"><div class="screen"><img src="../assets/img/nl/duo-funny.webp" alt="Het scherm Grappige stemmen met een opname en stemknoppen zoals Eekhoorn, Monster, Robot en Alien" width="840" height="1194" loading="lazy" decoding="async"></div></div>
         <div>
           <p class="tag">Nieuw</p>
           <h3>Maak van je stem 10 grappige stemmen</h3>
@@ -120,6 +127,7 @@
       <article class="feature feature-new feature-flip ipad-a">
         <div class="phone"><div class="screen"><img src="../assets/img/nl/screen-translate.webp" alt="Het scherm Vertalen met een bericht en een antwoord, elk met de vertaling erbij" width="640" height="1391" loading="lazy" decoding="async"><span class="island" aria-hidden="true"></span></div></div>
 <div class="tablet"><div class="screen"><img src="../assets/img/nl/ipad-translate.webp" alt="Het scherm Vertalen met een bericht en een antwoord, elk met de vertaling erbij" width="840" height="1219" loading="lazy" decoding="async"></div><span class="cam" aria-hidden="true"></span></div>
+<div class="tablet duo"><div class="screen"><img src="../assets/img/nl/duo-translate.webp" alt="Het scherm Vertalen met een bericht en een antwoord, elk met de vertaling erbij" width="840" height="1194" loading="lazy" decoding="async"></div></div>
         <div>
           <p class="tag">Nieuw</p>
           <h3>Lees in je eigen taal, antwoord in die van hen</h3>
@@ -129,6 +137,7 @@
       <article class="feature">
         <div class="phone"><div class="screen"><img src="../assets/img/nl/screen-lock.webp" alt="Vergrendelscherm met de tekst Dual Messenger+ Vergrendeld en de knop Gebruik Face ID" width="640" height="1391" loading="lazy" decoding="async"><span class="island" aria-hidden="true"></span></div></div>
 <div class="tablet"><div class="screen"><img src="../assets/img/nl/ipad-lock.webp" alt="Vergrendelscherm met de tekst Dual Messenger+ Vergrendeld en de knop Gebruik Face ID" width="840" height="1219" loading="lazy" decoding="async"></div><span class="cam" aria-hidden="true"></span></div>
+<div class="tablet duo"><div class="screen"><img src="../assets/img/nl/duo-lock.webp" alt="Vergrendelscherm met cijfertoetsen en de tekst Voer je toegangscode in" width="840" height="1194" loading="lazy" decoding="async"></div></div>
         <div>
           <h3>Vergrendel met Face ID of je toegangscode</h3>
           <p>Alleen jij kunt de app en je chats openen. Kies of de app direct wordt vergrendeld of pas na een paar minuten.</p>
@@ -137,6 +146,7 @@
       <article class="feature">
         <div class="phone"><div class="screen"><img src="../assets/img/nl/screen-notes.webp" alt="Het scherm Notities met een lijst notities zoals een boodschappenlijst, een vergadering en cadeau-ideeën" width="640" height="1391" loading="lazy" decoding="async"><span class="island" aria-hidden="true"></span></div></div>
 <div class="tablet"><div class="screen"><img src="../assets/img/nl/ipad-notes.webp" alt="Het scherm Notities met een lijst notities zoals een boodschappenlijst, een vergadering en cadeau-ideeën" width="840" height="1219" loading="lazy" decoding="async"></div><span class="cam" aria-hidden="true"></span></div>
+<div class="tablet duo"><div class="screen"><img src="../assets/img/nl/duo-notes.webp" alt="Het scherm Notities met een lijst notities zoals een boodschappenlijst, een vergadering en cadeau-ideeën" width="840" height="1194" loading="lazy" decoding="async"></div></div>
         <div>
           <h3>Notities en herinneringen naast je chats</h3>
           <p>Schrijf dingen op, vind ze terug met de zoekfunctie en krijg een melding wanneer het tijd is voor een herinnering.</p>
@@ -145,6 +155,7 @@
       <article class="feature">
         <div class="phone"><div class="screen"><img src="../assets/img/nl/screen-voice.webp" alt="Het scherm Transcriptie met drie spraakopnames en hun transcripties" width="640" height="1391" loading="lazy" decoding="async"><span class="island" aria-hidden="true"></span></div></div>
 <div class="tablet"><div class="screen"><img src="../assets/img/nl/ipad-voice.webp" alt="Het scherm Transcriptie met drie spraakopnames en hun transcripties" width="840" height="1219" loading="lazy" decoding="async"></div><span class="cam" aria-hidden="true"></span></div>
+<div class="tablet duo"><div class="screen"><img src="../assets/img/nl/duo-voice.webp" alt="Het scherm Transcriptie met drie spraakopnames en hun transcripties" width="840" height="1194" loading="lazy" decoding="async"></div></div>
         <div>
           <h3>Spraakberichten omgezet in tekst</h3>
           <p>Transcribeer spraakberichten en audiobestanden in je eigen taal en kopieer de tekst waar je maar wilt.</p>
@@ -153,6 +164,7 @@
       <article class="feature">
         <div class="phone"><div class="screen"><img src="../assets/img/nl/screen-bot.webp" alt="Het scherm Chatbot met een gesprek over het plannen van de dag" width="640" height="1391" loading="lazy" decoding="async"><span class="island" aria-hidden="true"></span></div></div>
 <div class="tablet"><div class="screen"><img src="../assets/img/nl/ipad-bot.webp" alt="Het scherm Chatbot met een gesprek over het plannen van de dag" width="840" height="1219" loading="lazy" decoding="async"></div><span class="cam" aria-hidden="true"></span></div>
+<div class="tablet duo"><div class="screen"><img src="../assets/img/nl/duo-bot.webp" alt="Het scherm Chatbot met een gesprek over het plannen van de dag" width="840" height="1194" loading="lazy" decoding="async"></div></div>
         <div>
           <h3>Een AI-bot die op je toestel draait</h3>
           <p>Stel snelle vragen, ook offline. Je gesprekken met de bot verlaten je toestel nooit.</p>

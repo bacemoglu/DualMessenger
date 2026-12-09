@@ -3,7 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script>/* iPad (its Safari presents itself as a Mac, the touch screen tells them apart): show the iPad pictures. */(function(){var n=navigator;if(/[?&]device=ipad\b/.test(location.search)||(n.maxTouchPoints>1&&/Macintosh|iPad/.test(n.userAgent)&&!/iPhone/.test(n.userAgent)))document.documentElement.classList.add('ipad')})();</script>
+<script>/* Device pictures. iPad: its Safari presents itself as a Mac; the touch screen and a screen of at least 744 points tell it apart.
+   Unfolded iPhone Duo: a screen of 600-743 points, which no other iPhone or iPad has, and a window at least 600 wide;
+   checked again on every resize, so folding or unfolding swaps the pictures. ?device=ipad or ?device=duo shows them anywhere. */
+(function(){var n=navigator,a=n.userAgent,q=location.search,h=document.documentElement,m=n.maxTouchPoints>1&&/Macintosh|iPad/.test(a)&&!/iPhone/.test(a);function s(){return Math.min(screen.width,screen.height)}if(/[?&]device=ipad\b/.test(q)||(m&&s()>=744))h.classList.add('ipad');function d(){h.classList.toggle('duo',/[?&]device=duo\b/.test(q)||((m||/iPhone/.test(a))&&s()>=600&&s()<744&&innerWidth>=600))}d();addEventListener('resize',d);})();</script>
 <title>Dual Messenger+‎ – שני חשבונות WhatsApp באייפון ובאייפד</title>
 <meta name="description" content="השתמשו בחשבון ה-WhatsApp השני שלכם ב-iPhone או ב-iPad שכבר נמצא איתכם. נעילת אפליקציה עם Face ID, הודעות קוליות שהופכות לטקסט, קולות מצחיקים, בוט AI שפועל על המכשיר, פתקים ותזכורות.">
 <link rel="canonical" href="https://www.dualmessengerplus.com/he/">
@@ -38,7 +41,7 @@
 <link rel="icon" href="../favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="96x96" href="../assets/img/favicon-96.png">
 <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/site.css?v=ba8c4339e0">
+<link rel="stylesheet" href="../assets/site.css?v=08d42758be">
 </head>
 <body>
 <a class="skip" href="#main">דילוג לתוכן</a>
@@ -63,7 +66,7 @@
 <section class="hero">
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <h1 style="--fit: 12.46">שני חשבונות WhatsApp,<br><span class="only-phone">אייפון אחד</span><span class="only-ipad">אייפד אחד</span></h1>
+      <h1 style="--fit: 12.46">שני חשבונות WhatsApp,<br><span class="only-phone">אייפון אחד</span><span class="only-ipad">אייפד אחד</span><span class="only-duo">iPhone Duo אחד</span></h1>
       <p class="lede">הוסיפו את החשבון השני תוך שניות והפרידו בין שיחות העבודה לשיחות האישיות.</p>
       <div class="hero-actions">
         <a class="btn" href="https://apps.apple.com/app/id1131873369">הורדה מה-App Store</a>
@@ -78,6 +81,7 @@
       </svg>
       <div class="phone"><div class="screen"><img src="../assets/img/he/screen-main.webp" alt="מסך הפתיחה של Dual Messenger+‎ עם הכפתור ״התחברות״" width="640" height="1391" fetchpriority="high"><span class="island" aria-hidden="true"></span></div></div>
 <div class="tablet"><div class="screen"><img src="../assets/img/he/ipad-main.webp" alt="מסך הפתיחה של Dual Messenger+‎ עם הכפתור ״התחברות״" width="840" height="1219" loading="lazy" decoding="async"></div><span class="cam" aria-hidden="true"></span></div>
+<div class="tablet duo"><div class="screen"><img src="../assets/img/he/duo-main.webp" alt="מסך הפתיחה של Dual Messenger+‎ עם הכפתור ״התחברות״" width="840" height="1194" loading="lazy" decoding="async"></div></div>
     </div>
   </div>
 </section>
@@ -92,6 +96,7 @@
       <article class="feature feature-new ipad-a">
         <div class="phone"><div class="screen"><img src="../assets/img/he/screen-direct.webp" alt="מסך ״צ׳אט ישיר״ עם מספר טלפון, הודעה והאפשרות ״מאוחר יותר״ עם תאריך ושעה" width="640" height="1391" loading="lazy" decoding="async"><span class="island" aria-hidden="true"></span></div></div>
 <div class="tablet"><div class="screen"><img src="../assets/img/he/ipad-direct.webp" alt="מסך ״צ׳אט ישיר״ עם מספר טלפון, הודעה והאפשרות ״מאוחר יותר״ עם תאריך ושעה" width="840" height="1219" loading="lazy" decoding="async"></div><span class="cam" aria-hidden="true"></span></div>
+<div class="tablet duo"><div class="screen"><img src="../assets/img/he/duo-direct.webp" alt="מסך ״צ׳אט ישיר״ עם מספר טלפון, הודעה והאפשרות ״מאוחר יותר״ עם תאריך ושעה" width="840" height="1194" loading="lazy" decoding="async"></div></div>
         <div>
           <p class="tag">חדש</p>
           <h3>כתבו לכל מספר, עכשיו או מאוחר יותר</h3>
@@ -100,6 +105,7 @@
       </article>
       <article class="feature feature-new feature-flip no-ipad">
         <div class="phone"><div class="screen"><img src="../assets/img/he/screen-sticker.webp" alt="מסך ״מדבקה חדשה״ עם תמונה של כלב שהפכה למדבקה עם טקסט" width="640" height="1391" loading="lazy" decoding="async"><span class="island" aria-hidden="true"></span></div></div>
+<div class="tablet duo"><div class="screen"><img src="../assets/img/he/duo-sticker.webp" alt="מסך ״מדבקה חדשה״ עם תמונה של כלב שהפכה למדבקה עם טקסט" width="840" height="1194" loading="lazy" decoding="async"></div></div>
         <div>
           <p class="tag">חדש</p>
           <h3>הפכו את התמונות שלכם למדבקות</h3>
@@ -109,6 +115,7 @@
       <article class="feature feature-new ipad-b">
         <div class="phone"><div class="screen"><img src="../assets/img/he/screen-funny.webp" alt="מסך ״קולות מצחיקים״ עם הקלטה וכפתורי קולות כמו סנאי, מפלצת, רובוט וחייזר" width="640" height="1391" loading="lazy" decoding="async"><span class="island" aria-hidden="true"></span></div></div>
 <div class="tablet"><div class="screen"><img src="../assets/img/he/ipad-funny.webp" alt="מסך ״קולות מצחיקים״ עם הקלטה וכפתורי קולות כמו סנאי, מפלצת, רובוט וחייזר" width="840" height="1219" loading="lazy" decoding="async"></div><span class="cam" aria-hidden="true"></span></div>
+<div class="tablet duo"><div class="screen"><img src="../assets/img/he/duo-funny.webp" alt="מסך ״קולות מצחיקים״ עם הקלטה וכפתורי קולות כמו סנאי, מפלצת, רובוט וחייזר" width="840" height="1194" loading="lazy" decoding="async"></div></div>
         <div>
           <p class="tag">חדש</p>
           <h3>הפכו את הקול שלכם ל-10 קולות מצחיקים</h3>
@@ -118,6 +125,7 @@
       <article class="feature feature-new feature-flip ipad-a">
         <div class="phone"><div class="screen"><img src="../assets/img/he/screen-translate.webp" alt="מסך ״תרגום״ עם הודעה ותשובה, כל אחת עם התרגום שלה" width="640" height="1391" loading="lazy" decoding="async"><span class="island" aria-hidden="true"></span></div></div>
 <div class="tablet"><div class="screen"><img src="../assets/img/he/ipad-translate.webp" alt="מסך ״תרגום״ עם הודעה ותשובה, כל אחת עם התרגום שלה" width="840" height="1219" loading="lazy" decoding="async"></div><span class="cam" aria-hidden="true"></span></div>
+<div class="tablet duo"><div class="screen"><img src="../assets/img/he/duo-translate.webp" alt="מסך ״תרגום״ עם הודעה ותשובה, כל אחת עם התרגום שלה" width="840" height="1194" loading="lazy" decoding="async"></div></div>
         <div>
           <p class="tag">חדש</p>
           <h3>קראו בשפה שלכם, ענו בשפה שלהם</h3>
@@ -127,6 +135,7 @@
       <article class="feature">
         <div class="phone"><div class="screen"><img src="../assets/img/he/screen-lock.webp" alt="מסך נעילה עם הכיתוב ״Dual Messenger+‎ נעול״ והכפתור ״השתמש ב-Face ID״" width="640" height="1391" loading="lazy" decoding="async"><span class="island" aria-hidden="true"></span></div></div>
 <div class="tablet"><div class="screen"><img src="../assets/img/he/ipad-lock.webp" alt="מסך נעילה עם הכיתוב ״Dual Messenger+‎ נעול״ והכפתור ״השתמש ב-Face ID״" width="840" height="1219" loading="lazy" decoding="async"></div><span class="cam" aria-hidden="true"></span></div>
+<div class="tablet duo"><div class="screen"><img src="../assets/img/he/duo-lock.webp" alt="מסך נעילה עם הכיתוב ״הזן את קוד הגישה שלך״ ומקלדת ספרות" width="840" height="1194" loading="lazy" decoding="async"></div></div>
         <div>
           <h3>נעילה עם Face ID או קוד גישה</h3>
           <p>רק אתם יכולים לפתוח את האפליקציה ואת השיחות שלכם. בחרו אם היא תינעל מיד או אחרי כמה דקות.</p>
@@ -135,6 +144,7 @@
       <article class="feature">
         <div class="phone"><div class="screen"><img src="../assets/img/he/screen-notes.webp" alt="מסך ״פתקים״ עם רשימת פתקים כמו רשימת קניות, פגישה ורעיונות למתנות" width="640" height="1391" loading="lazy" decoding="async"><span class="island" aria-hidden="true"></span></div></div>
 <div class="tablet"><div class="screen"><img src="../assets/img/he/ipad-notes.webp" alt="מסך ״פתקים״ עם רשימת פתקים כמו רשימת קניות, פגישה ורעיונות למתנות" width="840" height="1219" loading="lazy" decoding="async"></div><span class="cam" aria-hidden="true"></span></div>
+<div class="tablet duo"><div class="screen"><img src="../assets/img/he/duo-notes.webp" alt="מסך ״פתקים״ עם רשימת פתקים כמו רשימת קניות, פגישה ורעיונות למתנות" width="840" height="1194" loading="lazy" decoding="async"></div></div>
         <div>
           <h3>פתקים ותזכורות לצד השיחות שלכם</h3>
           <p>כתבו לעצמכם דברים, מצאו אותם בחיפוש וקבלו התראה כשמגיע זמן התזכורת.</p>
@@ -143,6 +153,7 @@
       <article class="feature">
         <div class="phone"><div class="screen"><img src="../assets/img/he/screen-voice.webp" alt="מסך ״קול לטקסט״ עם שלוש הקלטות קוליות והתמלול שלהן" width="640" height="1391" loading="lazy" decoding="async"><span class="island" aria-hidden="true"></span></div></div>
 <div class="tablet"><div class="screen"><img src="../assets/img/he/ipad-voice.webp" alt="מסך ״קול לטקסט״ עם שלוש הקלטות קוליות והתמלול שלהן" width="840" height="1219" loading="lazy" decoding="async"></div><span class="cam" aria-hidden="true"></span></div>
+<div class="tablet duo"><div class="screen"><img src="../assets/img/he/duo-voice.webp" alt="מסך ״קול לטקסט״ עם שלוש הקלטות קוליות והתמלול שלהן" width="840" height="1194" loading="lazy" decoding="async"></div></div>
         <div>
           <h3>הודעות קוליות הופכות לטקסט</h3>
           <p>תמללו הודעות קוליות וקובצי שמע בשפה שלכם והעתיקו את הטקסט לכל מקום.</p>
@@ -151,6 +162,7 @@
       <article class="feature">
         <div class="phone"><div class="screen"><img src="../assets/img/he/screen-bot.webp" alt="מסך ״צ׳אטבוט״ עם שיחה על תכנון היום" width="640" height="1391" loading="lazy" decoding="async"><span class="island" aria-hidden="true"></span></div></div>
 <div class="tablet"><div class="screen"><img src="../assets/img/he/ipad-bot.webp" alt="מסך ״צ׳אטבוט״ עם שיחה על תכנון היום" width="840" height="1219" loading="lazy" decoding="async"></div><span class="cam" aria-hidden="true"></span></div>
+<div class="tablet duo"><div class="screen"><img src="../assets/img/he/duo-bot.webp" alt="מסך ״צ׳אטבוט״ עם שיחה על תכנון היום" width="840" height="1194" loading="lazy" decoding="async"></div></div>
         <div>
           <h3>בוט AI שפועל על המכשיר שלכם</h3>
           <p>שאלו שאלות מהירות, גם בלי אינטרנט. השיחות שלכם עם הבוט לא יוצאות מהמכשיר.</p>

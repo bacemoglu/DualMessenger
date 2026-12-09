@@ -293,10 +293,6 @@ h3 { font: 600 1.25rem var(--font-body); line-height: var(--lh-h3); letter-spaci
   .steps p { grid-column: auto; }
 }
 @media (min-width: 900px) {
-  .header-row { gap: 2px 24px; }
-  .site-nav { order: 0; flex-basis: auto; gap: 0 26px; }
-  .nav-links { display: contents; }
-  .site-nav .nav-wide { display: inline-flex; }
   .hero-grid { grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr); gap: 48px; }
   .hero-art .phone { --w: 300px; }
   .faq { grid-template-columns: 1fr 1fr; }
@@ -309,10 +305,18 @@ h3 { font: 600 1.25rem var(--font-body); line-height: var(--lh-h3); letter-spaci
   .feature-new { padding: 48px 64px; }
   .feature-new .phone { --w: 232px; }
 }
+/* the header on one line from 1120 wide: narrower, the longest languages (Russian, French, German) no longer fit
+   and their download button dropped below the name, so every language keeps the header on two lines until then */
+@media (min-width: 1120px) {
+  .header-row { gap: 2px 24px; }
+  .site-nav { order: 0; flex-basis: auto; gap: 0 26px; }
+  .nav-links { display: contents; }
+  .site-nav .nav-wide { display: inline-flex; }
+}
 /* ---------- iPad frame: visitors on an iPad see the app on an iPad (same proportions as the 11" App Store screenshots) ---------- */
 .tablet, .only-ipad { display: none; }
 html.ipad .phone, html.ipad .only-phone, html.ipad .no-ipad { display: none; }
-html.ipad .tablet { display: block; }
+html.ipad .tablet:not(.duo) { display: block; }
 html.ipad .only-ipad { display: inline; }
 .tablet {
   --w: 380px;
@@ -344,6 +348,24 @@ html.ipad .feature-new.ipad-b { background: #FFF4EA; }
 @media (min-width: 1040px) {
   .feature:not(.feature-new) .tablet { --w: clamp(200px, 19vw, 232px); }
   .feature-new .tablet { --w: 320px; }
+}
+/* ---------- iPhone Duo frame: visitors on an unfolded iPhone Duo see the app on its inner screen (2007 x 2853 screenshots) ---------- */
+.only-duo { display: none; }
+html.duo .phone, html.duo .only-phone, html.duo .no-duo { display: none; }
+html.duo .tablet.duo { display: block; }
+html.duo .only-duo { display: inline; }
+/* --fit-duo is set only when the iPhone Duo line is the headline's longest; it then sizes the headline (wins over the inline --fit) */
+html.duo .hero h1[style*="--fit-duo"] { --fit: var(--fit-duo) !important; }
+.tablet.duo { padding: calc(var(--w) * 0.0192); border-radius: calc(var(--w) * 0.096); }
+.tablet.duo::before { border-radius: calc(var(--w) * 0.0927); }
+.tablet.duo .screen { aspect-ratio: 2007 / 2853; border-radius: calc(var(--w) * 0.077); }
+@media (min-width: 720px) {
+  /* held sideways (951 wide): the headline is set as when held upright, each of its two lines fitting the column
+     (:where keeps the Japanese, Chinese, Arabic, Hebrew and Hindi headline sizes above in charge) */
+  :where(html.duo) .hero h1 { font-size: clamp(1.625rem, calc(100cqi / var(--fit, 12)), 2.625rem); }
+}
+@media (min-width: 900px) {
+  .hero-art .tablet.duo { --w: min(420px, 38vw); } /* fits the picture column when held sideways */
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }

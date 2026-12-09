@@ -3,7 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script>/* iPad (its Safari presents itself as a Mac, the touch screen tells them apart): show the iPad pictures. */(function(){var n=navigator;if(/[?&]device=ipad\b/.test(location.search)||(n.maxTouchPoints>1&&/Macintosh|iPad/.test(n.userAgent)&&!/iPhone/.test(n.userAgent)))document.documentElement.classList.add('ipad')})();</script>
+<script>/* Device pictures. iPad: its Safari presents itself as a Mac; the touch screen and a screen of at least 744 points tell it apart.
+   Unfolded iPhone Duo: a screen of 600-743 points, which no other iPhone or iPad has, and a window at least 600 wide;
+   checked again on every resize, so folding or unfolding swaps the pictures. ?device=ipad or ?device=duo shows them anywhere. */
+(function(){var n=navigator,a=n.userAgent,q=location.search,h=document.documentElement,m=n.maxTouchPoints>1&&/Macintosh|iPad/.test(a)&&!/iPhone/.test(a);function s(){return Math.min(screen.width,screen.height)}if(/[?&]device=ipad\b/.test(q)||(m&&s()>=744))h.classList.add('ipad');function d(){h.classList.toggle('duo',/[?&]device=duo\b/.test(q)||((m||/iPhone/.test(a))&&s()>=600&&s()<744&&innerWidth>=600))}d();addEventListener('resize',d);})();</script>
 <title>Dual Messenger+ – Due account WhatsApp su iPhone e iPad</title>
 <meta name="description" content="Usa il tuo secondo account WhatsApp sull’iPhone o sull’iPad che hai già con te. Blocco dell’app con Face ID, messaggi vocali trasformati in testo, voci divertenti, un bot IA sul dispositivo, note e promemoria.">
 <link rel="canonical" href="https://www.dualmessengerplus.com/it/">
@@ -40,7 +43,7 @@
 <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
 <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/inter-display-700.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/inter-400.woff2" crossorigin>
-<link rel="stylesheet" href="../assets/site.css?v=ba8c4339e0">
+<link rel="stylesheet" href="../assets/site.css?v=08d42758be">
 </head>
 <body>
 <a class="skip" href="#main">Vai al contenuto</a>
@@ -65,7 +68,7 @@
 <section class="hero">
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <h1 style="--fit: 10.8">Due account WhatsApp,<br><span class="only-phone">un solo iPhone</span><span class="only-ipad">un solo iPad</span></h1>
+      <h1 style="--fit: 10.8">Due account WhatsApp,<br><span class="only-phone">un solo iPhone</span><span class="only-ipad">un solo iPad</span><span class="only-duo">un solo iPhone Duo</span></h1>
       <p class="lede">Aggiungi il secondo account in pochi secondi e tieni separate le chat di lavoro da quelle personali.</p>
       <div class="hero-actions">
         <a class="btn" href="https://apps.apple.com/app/id1131873369">Scarica su App Store</a>
@@ -80,6 +83,7 @@
       </svg>
       <div class="phone"><div class="screen"><img src="../assets/img/it/screen-main.webp" alt="Schermata iniziale di Dual Messenger+ con il pulsante Accedi" width="640" height="1391" fetchpriority="high"><span class="island" aria-hidden="true"></span></div></div>
 <div class="tablet"><div class="screen"><img src="../assets/img/it/ipad-main.webp" alt="Schermata iniziale di Dual Messenger+ con il pulsante Accedi" width="840" height="1219" loading="lazy" decoding="async"></div><span class="cam" aria-hidden="true"></span></div>
+<div class="tablet duo"><div class="screen"><img src="../assets/img/it/duo-main.webp" alt="Schermata iniziale di Dual Messenger+ con il pulsante Accedi" width="840" height="1194" loading="lazy" decoding="async"></div></div>
     </div>
   </div>
 </section>
@@ -94,6 +98,7 @@
       <article class="feature feature-new ipad-a">
         <div class="phone"><div class="screen"><img src="../assets/img/it/screen-direct.webp" alt="Schermata Chat diretta con un numero di telefono, un messaggio e l’opzione Più tardi con data e ora" width="640" height="1391" loading="lazy" decoding="async"><span class="island" aria-hidden="true"></span></div></div>
 <div class="tablet"><div class="screen"><img src="../assets/img/it/ipad-direct.webp" alt="Schermata Chat diretta con un numero di telefono, un messaggio e l’opzione Più tardi con data e ora" width="840" height="1219" loading="lazy" decoding="async"></div><span class="cam" aria-hidden="true"></span></div>
+<div class="tablet duo"><div class="screen"><img src="../assets/img/it/duo-direct.webp" alt="Schermata Chat diretta con un numero di telefono, un messaggio e l’opzione Più tardi con data e ora" width="840" height="1194" loading="lazy" decoding="async"></div></div>
         <div>
           <p class="tag">Novità</p>
           <h3>Scrivi a qualsiasi numero, adesso o più tardi</h3>
@@ -102,6 +107,7 @@
       </article>
       <article class="feature feature-new feature-flip no-ipad">
         <div class="phone"><div class="screen"><img src="../assets/img/it/screen-sticker.webp" alt="Schermata Nuovo adesivo con la foto di un cane trasformata in uno sticker con testo" width="640" height="1391" loading="lazy" decoding="async"><span class="island" aria-hidden="true"></span></div></div>
+<div class="tablet duo"><div class="screen"><img src="../assets/img/it/duo-sticker.webp" alt="Schermata Nuovo adesivo con la foto di un cane trasformata in uno sticker con testo" width="840" height="1194" loading="lazy" decoding="async"></div></div>
         <div>
           <p class="tag">Novità</p>
           <h3>Trasforma le tue foto in sticker</h3>
@@ -111,6 +117,7 @@
       <article class="feature feature-new ipad-b">
         <div class="phone"><div class="screen"><img src="../assets/img/it/screen-funny.webp" alt="Schermata Voci divertenti con una registrazione e pulsanti delle voci come Scoiattolo, Mostro, Robot e Alieno" width="640" height="1391" loading="lazy" decoding="async"><span class="island" aria-hidden="true"></span></div></div>
 <div class="tablet"><div class="screen"><img src="../assets/img/it/ipad-funny.webp" alt="Schermata Voci divertenti con una registrazione e pulsanti delle voci come Scoiattolo, Mostro, Robot e Alieno" width="840" height="1219" loading="lazy" decoding="async"></div><span class="cam" aria-hidden="true"></span></div>
+<div class="tablet duo"><div class="screen"><img src="../assets/img/it/duo-funny.webp" alt="Schermata Voci divertenti con una registrazione e pulsanti delle voci come Scoiattolo, Mostro, Robot e Alieno" width="840" height="1194" loading="lazy" decoding="async"></div></div>
         <div>
           <p class="tag">Novità</p>
           <h3>Trasforma la tua voce in 10 voci divertenti</h3>
@@ -120,6 +127,7 @@
       <article class="feature feature-new feature-flip ipad-a">
         <div class="phone"><div class="screen"><img src="../assets/img/it/screen-translate.webp" alt="Schermata Traduci con un messaggio e una risposta, ciascuno con la sua traduzione" width="640" height="1391" loading="lazy" decoding="async"><span class="island" aria-hidden="true"></span></div></div>
 <div class="tablet"><div class="screen"><img src="../assets/img/it/ipad-translate.webp" alt="Schermata Traduci con un messaggio e una risposta, ciascuno con la sua traduzione" width="840" height="1219" loading="lazy" decoding="async"></div><span class="cam" aria-hidden="true"></span></div>
+<div class="tablet duo"><div class="screen"><img src="../assets/img/it/duo-translate.webp" alt="Schermata Traduci con un messaggio e una risposta, ciascuno con la sua traduzione" width="840" height="1194" loading="lazy" decoding="async"></div></div>
         <div>
           <p class="tag">Novità</p>
           <h3>Leggi nella tua lingua, rispondi nella loro</h3>
@@ -129,6 +137,7 @@
       <article class="feature">
         <div class="phone"><div class="screen"><img src="../assets/img/it/screen-lock.webp" alt="Schermata di blocco con la scritta Dual Messenger+ Bloccato e il pulsante Usa Face ID" width="640" height="1391" loading="lazy" decoding="async"><span class="island" aria-hidden="true"></span></div></div>
 <div class="tablet"><div class="screen"><img src="../assets/img/it/ipad-lock.webp" alt="Schermata di blocco con la scritta Dual Messenger+ Bloccato e il pulsante Usa Face ID" width="840" height="1219" loading="lazy" decoding="async"></div><span class="cam" aria-hidden="true"></span></div>
+<div class="tablet duo"><div class="screen"><img src="../assets/img/it/duo-lock.webp" alt="Schermata di blocco con la scritta Inserisci il tuo codice di sblocco e un tastierino numerico" width="840" height="1194" loading="lazy" decoding="async"></div></div>
         <div>
           <h3>Blocca con Face ID o il tuo codice</h3>
           <p>Solo tu puoi aprire l’app e le tue chat. Scegli se bloccarla subito o dopo qualche minuto.</p>
@@ -137,6 +146,7 @@
       <article class="feature">
         <div class="phone"><div class="screen"><img src="../assets/img/it/screen-notes.webp" alt="Schermata Note con un elenco di note come la lista della spesa, una riunione e idee regalo" width="640" height="1391" loading="lazy" decoding="async"><span class="island" aria-hidden="true"></span></div></div>
 <div class="tablet"><div class="screen"><img src="../assets/img/it/ipad-notes.webp" alt="Schermata Note con un elenco di note come la lista della spesa, una riunione e idee regalo" width="840" height="1219" loading="lazy" decoding="async"></div><span class="cam" aria-hidden="true"></span></div>
+<div class="tablet duo"><div class="screen"><img src="../assets/img/it/duo-notes.webp" alt="Schermata Note con un elenco di note come la lista della spesa, una riunione e idee regalo" width="840" height="1194" loading="lazy" decoding="async"></div></div>
         <div>
           <h3>Note e promemoria accanto alle tue chat</h3>
           <p>Scrivi quello che ti serve, ritrovalo con la ricerca e ricevi una notifica quando scade un promemoria.</p>
@@ -145,6 +155,7 @@
       <article class="feature">
         <div class="phone"><div class="screen"><img src="../assets/img/it/screen-voice.webp" alt="Schermata Da Voce a Testo con tre note vocali e le relative trascrizioni" width="640" height="1391" loading="lazy" decoding="async"><span class="island" aria-hidden="true"></span></div></div>
 <div class="tablet"><div class="screen"><img src="../assets/img/it/ipad-voice.webp" alt="Schermata Da Voce a Testo con tre note vocali e le relative trascrizioni" width="840" height="1219" loading="lazy" decoding="async"></div><span class="cam" aria-hidden="true"></span></div>
+<div class="tablet duo"><div class="screen"><img src="../assets/img/it/duo-voice.webp" alt="Schermata Da Voce a Testo con tre note vocali e le relative trascrizioni" width="840" height="1194" loading="lazy" decoding="async"></div></div>
         <div>
           <h3>I messaggi vocali diventano testo</h3>
           <p>Trascrivi messaggi vocali e file audio nella tua lingua e copia il testo dove vuoi.</p>
@@ -153,6 +164,7 @@
       <article class="feature">
         <div class="phone"><div class="screen"><img src="../assets/img/it/screen-bot.webp" alt="Schermata Chat Bot con una conversazione su come organizzare la giornata" width="640" height="1391" loading="lazy" decoding="async"><span class="island" aria-hidden="true"></span></div></div>
 <div class="tablet"><div class="screen"><img src="../assets/img/it/ipad-bot.webp" alt="Schermata Chat Bot con una conversazione su come organizzare la giornata" width="840" height="1219" loading="lazy" decoding="async"></div><span class="cam" aria-hidden="true"></span></div>
+<div class="tablet duo"><div class="screen"><img src="../assets/img/it/duo-bot.webp" alt="Schermata Chat Bot con una conversazione su come organizzare la giornata" width="840" height="1194" loading="lazy" decoding="async"></div></div>
         <div>
           <h3>Un bot IA che funziona sul tuo dispositivo</h3>
           <p>Fai domande veloci, anche offline. Le tue conversazioni con il bot non lasciano mai il tuo dispositivo.</p>

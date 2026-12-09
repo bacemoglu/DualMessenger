@@ -3,7 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script>/* iPad (its Safari presents itself as a Mac, the touch screen tells them apart): show the iPad pictures. */(function(){var n=navigator;if(/[?&]device=ipad\b/.test(location.search)||(n.maxTouchPoints>1&&/Macintosh|iPad/.test(n.userAgent)&&!/iPhone/.test(n.userAgent)))document.documentElement.classList.add('ipad')})();</script>
+<script>/* Device pictures. iPad: its Safari presents itself as a Mac; the touch screen and a screen of at least 744 points tell it apart.
+   Unfolded iPhone Duo: a screen of 600-743 points, which no other iPhone or iPad has, and a window at least 600 wide;
+   checked again on every resize, so folding or unfolding swaps the pictures. ?device=ipad or ?device=duo shows them anywhere. */
+(function(){var n=navigator,a=n.userAgent,q=location.search,h=document.documentElement,m=n.maxTouchPoints>1&&/Macintosh|iPad/.test(a)&&!/iPhone/.test(a);function s(){return Math.min(screen.width,screen.height)}if(/[?&]device=ipad\b/.test(q)||(m&&s()>=744))h.classList.add('ipad');function d(){h.classList.toggle('duo',/[?&]device=duo\b/.test(q)||((m||/iPhone/.test(a))&&s()>=600&&s()<744&&innerWidth>=600))}d();addEventListener('resize',d);})();</script>
 <title>Dual Messenger+ – два аккаунта WhatsApp на iPhone и iPad</title>
 <meta name="description" content="Пользуйтесь вторым аккаунтом WhatsApp на iPhone или iPad, который и так всегда с вами. Блокировка приложения по Face ID, преобразование голосовых сообщений в текст, смешные голоса, ИИ-бот на устройстве, заметки и напоминания.">
 <link rel="canonical" href="https://www.dualmessengerplus.com/ru/">
@@ -41,7 +44,7 @@
 <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/inter-display-700-cyr.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/inter-400-cyr.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/inter-400.woff2" crossorigin>
-<link rel="stylesheet" href="../assets/site.css?v=ba8c4339e0">
+<link rel="stylesheet" href="../assets/site.css?v=08d42758be">
 </head>
 <body>
 <a class="skip" href="#main">Перейти к содержимому</a>
@@ -66,7 +69,7 @@
 <section class="hero">
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <h1 style="--fit: 11.47">Два аккаунта WhatsApp,<br><span class="only-phone">один iPhone</span><span class="only-ipad">один iPad</span></h1>
+      <h1 style="--fit: 11.47">Два аккаунта WhatsApp,<br><span class="only-phone">один iPhone</span><span class="only-ipad">один iPad</span><span class="only-duo">один iPhone Duo</span></h1>
       <p class="lede">Добавьте второй аккаунт за несколько секунд и разделите рабочие и личные чаты.</p>
       <div class="hero-actions">
         <a class="btn" href="https://apps.apple.com/app/id1131873369">Загрузите в App Store</a>
@@ -81,6 +84,7 @@
       </svg>
       <div class="phone"><div class="screen"><img src="../assets/img/ru/screen-main.webp" alt="Начальный экран Dual Messenger+ с кнопкой «Войти»" width="640" height="1391" fetchpriority="high"><span class="island" aria-hidden="true"></span></div></div>
 <div class="tablet"><div class="screen"><img src="../assets/img/ru/ipad-main.webp" alt="Начальный экран Dual Messenger+ с кнопкой «Войти»" width="840" height="1219" loading="lazy" decoding="async"></div><span class="cam" aria-hidden="true"></span></div>
+<div class="tablet duo"><div class="screen"><img src="../assets/img/ru/duo-main.webp" alt="Начальный экран Dual Messenger+ с кнопкой «Войти»" width="840" height="1194" loading="lazy" decoding="async"></div></div>
     </div>
   </div>
 </section>
@@ -95,6 +99,7 @@
       <article class="feature feature-new ipad-a">
         <div class="phone"><div class="screen"><img src="../assets/img/ru/screen-direct.webp" alt="Экран «Прямой чат» с номером телефона, сообщением и вариантом «Позже» с датой и временем" width="640" height="1391" loading="lazy" decoding="async"><span class="island" aria-hidden="true"></span></div></div>
 <div class="tablet"><div class="screen"><img src="../assets/img/ru/ipad-direct.webp" alt="Экран «Прямой чат» с номером телефона, сообщением и вариантом «Позже» с датой и временем" width="840" height="1219" loading="lazy" decoding="async"></div><span class="cam" aria-hidden="true"></span></div>
+<div class="tablet duo"><div class="screen"><img src="../assets/img/ru/duo-direct.webp" alt="Экран «Прямой чат» с номером телефона, сообщением и вариантом «Позже» с датой и временем" width="840" height="1194" loading="lazy" decoding="async"></div></div>
         <div>
           <p class="tag">Новое</p>
           <h3>Пишите на любой номер — сейчас или позже</h3>
@@ -103,6 +108,7 @@
       </article>
       <article class="feature feature-new feature-flip no-ipad">
         <div class="phone"><div class="screen"><img src="../assets/img/ru/screen-sticker.webp" alt="Экран «Новый стикер» с фотографией собаки, превращённой в стикер с подписью" width="640" height="1391" loading="lazy" decoding="async"><span class="island" aria-hidden="true"></span></div></div>
+<div class="tablet duo"><div class="screen"><img src="../assets/img/ru/duo-sticker.webp" alt="Экран «Новый стикер» с фотографией собаки, превращённой в стикер с подписью" width="840" height="1194" loading="lazy" decoding="async"></div></div>
         <div>
           <p class="tag">Новое</p>
           <h3>Превратите фото в стикеры</h3>
@@ -112,6 +118,7 @@
       <article class="feature feature-new ipad-b">
         <div class="phone"><div class="screen"><img src="../assets/img/ru/screen-funny.webp" alt="Экран «Смешные голоса» с записью и кнопками голосов, например «Бурундук», «Монстр», «Робот» и «Инопланетянин»" width="640" height="1391" loading="lazy" decoding="async"><span class="island" aria-hidden="true"></span></div></div>
 <div class="tablet"><div class="screen"><img src="../assets/img/ru/ipad-funny.webp" alt="Экран «Смешные голоса» с записью и кнопками голосов, например «Бурундук», «Монстр», «Робот» и «Инопланетянин»" width="840" height="1219" loading="lazy" decoding="async"></div><span class="cam" aria-hidden="true"></span></div>
+<div class="tablet duo"><div class="screen"><img src="../assets/img/ru/duo-funny.webp" alt="Экран «Смешные голоса» с записью и кнопками голосов, например «Бурундук», «Монстр», «Робот» и «Инопланетянин»" width="840" height="1194" loading="lazy" decoding="async"></div></div>
         <div>
           <p class="tag">Новое</p>
           <h3>Превратите свой голос в 10 смешных голосов</h3>
@@ -121,6 +128,7 @@
       <article class="feature feature-new feature-flip ipad-a">
         <div class="phone"><div class="screen"><img src="../assets/img/ru/screen-translate.webp" alt="Экран «Перевод» с сообщением и ответом, каждый со своим переводом" width="640" height="1391" loading="lazy" decoding="async"><span class="island" aria-hidden="true"></span></div></div>
 <div class="tablet"><div class="screen"><img src="../assets/img/ru/ipad-translate.webp" alt="Экран «Перевод» с сообщением и ответом, каждый со своим переводом" width="840" height="1219" loading="lazy" decoding="async"></div><span class="cam" aria-hidden="true"></span></div>
+<div class="tablet duo"><div class="screen"><img src="../assets/img/ru/duo-translate.webp" alt="Экран «Перевод» с сообщением и ответом, каждый со своим переводом" width="840" height="1194" loading="lazy" decoding="async"></div></div>
         <div>
           <p class="tag">Новое</p>
           <h3>Читайте на своём, отвечайте на их языке</h3>
@@ -130,6 +138,7 @@
       <article class="feature">
         <div class="phone"><div class="screen"><img src="../assets/img/ru/screen-lock.webp" alt="Экран блокировки с надписью «Dual Messenger+ заблокирован» и кнопкой «Использовать Face ID»" width="640" height="1391" loading="lazy" decoding="async"><span class="island" aria-hidden="true"></span></div></div>
 <div class="tablet"><div class="screen"><img src="../assets/img/ru/ipad-lock.webp" alt="Экран блокировки с надписью «Dual Messenger+ заблокирован» и кнопкой «Использовать Face ID»" width="840" height="1219" loading="lazy" decoding="async"></div><span class="cam" aria-hidden="true"></span></div>
+<div class="tablet duo"><div class="screen"><img src="../assets/img/ru/duo-lock.webp" alt="Экран блокировки с надписью «Введите пароль» и цифровой клавиатурой" width="840" height="1194" loading="lazy" decoding="async"></div></div>
         <div>
           <h3>Блокировка по Face ID или коду-паролю</h3>
           <p>Открыть приложение и ваши чаты можете только вы. Выберите, когда оно блокируется: сразу или через несколько минут.</p>
@@ -138,6 +147,7 @@
       <article class="feature">
         <div class="phone"><div class="screen"><img src="../assets/img/ru/screen-notes.webp" alt="Экран «Заметки» со списком заметок, например «Список покупок», «Встреча» и «Идеи подарков»" width="640" height="1391" loading="lazy" decoding="async"><span class="island" aria-hidden="true"></span></div></div>
 <div class="tablet"><div class="screen"><img src="../assets/img/ru/ipad-notes.webp" alt="Экран «Заметки» со списком заметок, например «Список покупок», «Встреча» и «Идеи подарков»" width="840" height="1219" loading="lazy" decoding="async"></div><span class="cam" aria-hidden="true"></span></div>
+<div class="tablet duo"><div class="screen"><img src="../assets/img/ru/duo-notes.webp" alt="Экран «Заметки» со списком заметок, например «Список покупок», «Встреча» и «Идеи подарков»" width="840" height="1194" loading="lazy" decoding="async"></div></div>
         <div>
           <h3>Заметки и напоминания рядом с чатами</h3>
           <p>Записывайте всё важное, находите записи через поиск и получайте уведомление, когда наступает время напоминания.</p>
@@ -146,6 +156,7 @@
       <article class="feature">
         <div class="phone"><div class="screen"><img src="../assets/img/ru/screen-voice.webp" alt="Экран «Речь в текст» с тремя голосовыми записями и их расшифровками" width="640" height="1391" loading="lazy" decoding="async"><span class="island" aria-hidden="true"></span></div></div>
 <div class="tablet"><div class="screen"><img src="../assets/img/ru/ipad-voice.webp" alt="Экран «Речь в текст» с тремя голосовыми записями и их расшифровками" width="840" height="1219" loading="lazy" decoding="async"></div><span class="cam" aria-hidden="true"></span></div>
+<div class="tablet duo"><div class="screen"><img src="../assets/img/ru/duo-voice.webp" alt="Экран «Речь в текст» с тремя голосовыми записями и их расшифровками" width="840" height="1194" loading="lazy" decoding="async"></div></div>
         <div>
           <h3>Голосовые сообщения превращаются в текст</h3>
           <p>Расшифровывайте голосовые сообщения и аудиофайлы на своём языке и копируйте текст куда угодно.</p>
@@ -154,6 +165,7 @@
       <article class="feature">
         <div class="phone"><div class="screen"><img src="../assets/img/ru/screen-bot.webp" alt="Экран «Чат-бот» с разговором о планировании дня" width="640" height="1391" loading="lazy" decoding="async"><span class="island" aria-hidden="true"></span></div></div>
 <div class="tablet"><div class="screen"><img src="../assets/img/ru/ipad-bot.webp" alt="Экран «Чат-бот» с разговором о планировании дня" width="840" height="1219" loading="lazy" decoding="async"></div><span class="cam" aria-hidden="true"></span></div>
+<div class="tablet duo"><div class="screen"><img src="../assets/img/ru/duo-bot.webp" alt="Экран «Чат-бот» с разговором о планировании дня" width="840" height="1194" loading="lazy" decoding="async"></div></div>
         <div>
           <h3>ИИ-бот, работающий на вашем устройстве</h3>
           <p>Задавайте быстрые вопросы даже без интернета. Ваши разговоры с ботом не покидают устройство.</p>

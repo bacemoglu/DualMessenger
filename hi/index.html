@@ -3,7 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script>/* iPad (its Safari presents itself as a Mac, the touch screen tells them apart): show the iPad pictures. */(function(){var n=navigator;if(/[?&]device=ipad\b/.test(location.search)||(n.maxTouchPoints>1&&/Macintosh|iPad/.test(n.userAgent)&&!/iPhone/.test(n.userAgent)))document.documentElement.classList.add('ipad')})();</script>
+<script>/* Device pictures. iPad: its Safari presents itself as a Mac; the touch screen and a screen of at least 744 points tell it apart.
+   Unfolded iPhone Duo: a screen of 600-743 points, which no other iPhone or iPad has, and a window at least 600 wide;
+   checked again on every resize, so folding or unfolding swaps the pictures. ?device=ipad or ?device=duo shows them anywhere. */
+(function(){var n=navigator,a=n.userAgent,q=location.search,h=document.documentElement,m=n.maxTouchPoints>1&&/Macintosh|iPad/.test(a)&&!/iPhone/.test(a);function s(){return Math.min(screen.width,screen.height)}if(/[?&]device=ipad\b/.test(q)||(m&&s()>=744))h.classList.add('ipad');function d(){h.classList.toggle('duo',/[?&]device=duo\b/.test(q)||((m||/iPhone/.test(a))&&s()>=600&&s()<744&&innerWidth>=600))}d();addEventListener('resize',d);})();</script>
 <title>Dual Messenger+ – iPhone और iPad पर दो WhatsApp अकाउंट</title>
 <meta name="description" content="अपना दूसरा WhatsApp अकाउंट उसी iPhone या iPad पर इस्तेमाल करें जो हमेशा आपके साथ रहता है। Face ID से ऐप लॉक, वॉयस मैसेज से टेक्स्ट, मज़ेदार आवाज़ें, डिवाइस पर चलने वाला AI बॉट, नोट्स और रिमाइंडर।">
 <link rel="canonical" href="https://www.dualmessengerplus.com/hi/">
@@ -38,7 +41,7 @@
 <link rel="icon" href="../favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="96x96" href="../assets/img/favicon-96.png">
 <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/site.css?v=ba8c4339e0">
+<link rel="stylesheet" href="../assets/site.css?v=08d42758be">
 </head>
 <body>
 <a class="skip" href="#main">सीधे सामग्री पर जाएँ</a>
@@ -63,7 +66,7 @@
 <section class="hero">
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <h1 style="--fit: 10.7">दो WhatsApp अकाउंट,<br><span class="only-phone">एक iPhone</span><span class="only-ipad">एक iPad</span></h1>
+      <h1 style="--fit: 10.7">दो WhatsApp अकाउंट,<br><span class="only-phone">एक iPhone</span><span class="only-ipad">एक iPad</span><span class="only-duo">एक iPhone Duo</span></h1>
       <p class="lede">अपना दूसरा अकाउंट सेकंडों में जोड़ें और काम व निजी चैट अलग रखें।</p>
       <div class="hero-actions">
         <a class="btn" href="https://apps.apple.com/app/id1131873369">App Store से डाउनलोड करें</a>
@@ -78,6 +81,7 @@
       </svg>
       <div class="phone"><div class="screen"><img src="../assets/img/hi/screen-main.webp" alt="Dual Messenger+ की शुरुआती स्क्रीन, जिस पर “लॉग इन करें” बटन है" width="640" height="1391" fetchpriority="high"><span class="island" aria-hidden="true"></span></div></div>
 <div class="tablet"><div class="screen"><img src="../assets/img/hi/ipad-main.webp" alt="Dual Messenger+ की शुरुआती स्क्रीन, जिस पर “लॉग इन करें” बटन है" width="840" height="1219" loading="lazy" decoding="async"></div><span class="cam" aria-hidden="true"></span></div>
+<div class="tablet duo"><div class="screen"><img src="../assets/img/hi/duo-main.webp" alt="Dual Messenger+ की शुरुआती स्क्रीन, जिस पर “लॉग इन करें” बटन है" width="840" height="1194" loading="lazy" decoding="async"></div></div>
     </div>
   </div>
 </section>
@@ -92,6 +96,7 @@
       <article class="feature feature-new ipad-a">
         <div class="phone"><div class="screen"><img src="../assets/img/hi/screen-direct.webp" alt="“डायरेक्ट चैट” स्क्रीन, जिस पर एक फ़ोन नंबर, एक मैसेज और तारीख व समय के साथ “बाद में” विकल्प है" width="640" height="1391" loading="lazy" decoding="async"><span class="island" aria-hidden="true"></span></div></div>
 <div class="tablet"><div class="screen"><img src="../assets/img/hi/ipad-direct.webp" alt="“डायरेक्ट चैट” स्क्रीन, जिस पर एक फ़ोन नंबर, एक मैसेज और तारीख व समय के साथ “बाद में” विकल्प है" width="840" height="1219" loading="lazy" decoding="async"></div><span class="cam" aria-hidden="true"></span></div>
+<div class="tablet duo"><div class="screen"><img src="../assets/img/hi/duo-direct.webp" alt="“डायरेक्ट चैट” स्क्रीन, जिस पर एक फ़ोन नंबर, एक मैसेज और तारीख व समय के साथ “बाद में” विकल्प है" width="840" height="1194" loading="lazy" decoding="async"></div></div>
         <div>
           <p class="tag">नया</p>
           <h3>किसी भी नंबर पर मैसेज भेजें, अभी या बाद में</h3>
@@ -100,6 +105,7 @@
       </article>
       <article class="feature feature-new feature-flip no-ipad">
         <div class="phone"><div class="screen"><img src="../assets/img/hi/screen-sticker.webp" alt="“नया स्टिकर” स्क्रीन, जिस पर कुत्ते की फ़ोटो टेक्स्ट वाले स्टिकर में बदली गई है" width="640" height="1391" loading="lazy" decoding="async"><span class="island" aria-hidden="true"></span></div></div>
+<div class="tablet duo"><div class="screen"><img src="../assets/img/hi/duo-sticker.webp" alt="“नया स्टिकर” स्क्रीन, जिस पर कुत्ते की फ़ोटो टेक्स्ट वाले स्टिकर में बदली गई है" width="840" height="1194" loading="lazy" decoding="async"></div></div>
         <div>
           <p class="tag">नया</p>
           <h3>अपनी फ़ोटो को स्टिकर बनाएँ</h3>
@@ -109,6 +115,7 @@
       <article class="feature feature-new ipad-b">
         <div class="phone"><div class="screen"><img src="../assets/img/hi/screen-funny.webp" alt="“मज़ेदार आवाज़ें” स्क्रीन, जिस पर एक रिकॉर्डिंग और गिलहरी, राक्षस, रोबोट और एलियन जैसे आवाज़ बटन हैं" width="640" height="1391" loading="lazy" decoding="async"><span class="island" aria-hidden="true"></span></div></div>
 <div class="tablet"><div class="screen"><img src="../assets/img/hi/ipad-funny.webp" alt="“मज़ेदार आवाज़ें” स्क्रीन, जिस पर एक रिकॉर्डिंग और गिलहरी, राक्षस, रोबोट और एलियन जैसे आवाज़ बटन हैं" width="840" height="1219" loading="lazy" decoding="async"></div><span class="cam" aria-hidden="true"></span></div>
+<div class="tablet duo"><div class="screen"><img src="../assets/img/hi/duo-funny.webp" alt="“मज़ेदार आवाज़ें” स्क्रीन, जिस पर एक रिकॉर्डिंग और गिलहरी, राक्षस, रोबोट और एलियन जैसे आवाज़ बटन हैं" width="840" height="1194" loading="lazy" decoding="async"></div></div>
         <div>
           <p class="tag">नया</p>
           <h3>अपनी आवाज़ को 10 मज़ेदार आवाज़ों में बदलें</h3>
@@ -118,6 +125,7 @@
       <article class="feature feature-new feature-flip ipad-a">
         <div class="phone"><div class="screen"><img src="../assets/img/hi/screen-translate.webp" alt="“अनुवाद” स्क्रीन, जिस पर एक मैसेज और एक जवाब अपने-अपने अनुवाद के साथ दिखते हैं" width="640" height="1391" loading="lazy" decoding="async"><span class="island" aria-hidden="true"></span></div></div>
 <div class="tablet"><div class="screen"><img src="../assets/img/hi/ipad-translate.webp" alt="“अनुवाद” स्क्रीन, जिस पर एक मैसेज और एक जवाब अपने-अपने अनुवाद के साथ दिखते हैं" width="840" height="1219" loading="lazy" decoding="async"></div><span class="cam" aria-hidden="true"></span></div>
+<div class="tablet duo"><div class="screen"><img src="../assets/img/hi/duo-translate.webp" alt="“अनुवाद” स्क्रीन, जिस पर एक मैसेज और एक जवाब अपने-अपने अनुवाद के साथ दिखते हैं" width="840" height="1194" loading="lazy" decoding="async"></div></div>
         <div>
           <p class="tag">नया</p>
           <h3>अपनी भाषा में पढ़ें, उनकी भाषा में जवाब दें</h3>
@@ -127,6 +135,7 @@
       <article class="feature">
         <div class="phone"><div class="screen"><img src="../assets/img/hi/screen-lock.webp" alt="लॉक स्क्रीन, जिस पर “Dual Messenger+ लॉक किया गया है” लिखा है और “Face ID का उपयोग करें” बटन है" width="640" height="1391" loading="lazy" decoding="async"><span class="island" aria-hidden="true"></span></div></div>
 <div class="tablet"><div class="screen"><img src="../assets/img/hi/ipad-lock.webp" alt="लॉक स्क्रीन, जिस पर “Dual Messenger+ लॉक किया गया है” लिखा है और “Face ID का उपयोग करें” बटन है" width="840" height="1219" loading="lazy" decoding="async"></div><span class="cam" aria-hidden="true"></span></div>
+<div class="tablet duo"><div class="screen"><img src="../assets/img/hi/duo-lock.webp" alt="लॉक स्क्रीन, जिस पर “अपना पासकोड दर्ज करें” लिखा है और नंबर कीपैड है" width="840" height="1194" loading="lazy" decoding="async"></div></div>
         <div>
           <h3>Face ID या पासकोड से लॉक करें</h3>
           <p>ऐप और आपकी चैट सिर्फ़ आप ही खोल सकते हैं। चुनें कि ऐप तुरंत लॉक हो या कुछ मिनट बाद।</p>
@@ -135,6 +144,7 @@
       <article class="feature">
         <div class="phone"><div class="screen"><img src="../assets/img/hi/screen-notes.webp" alt="“नोट्स” स्क्रीन, जिस पर खरीदारी की सूची, मीटिंग और उपहार के विचार जैसे नोट्स की सूची है" width="640" height="1391" loading="lazy" decoding="async"><span class="island" aria-hidden="true"></span></div></div>
 <div class="tablet"><div class="screen"><img src="../assets/img/hi/ipad-notes.webp" alt="“नोट्स” स्क्रीन, जिस पर खरीदारी की सूची, मीटिंग और उपहार के विचार जैसे नोट्स की सूची है" width="840" height="1219" loading="lazy" decoding="async"></div><span class="cam" aria-hidden="true"></span></div>
+<div class="tablet duo"><div class="screen"><img src="../assets/img/hi/duo-notes.webp" alt="“नोट्स” स्क्रीन, जिस पर खरीदारी की सूची, मीटिंग और उपहार के विचार जैसे नोट्स की सूची है" width="840" height="1194" loading="lazy" decoding="async"></div></div>
         <div>
           <h3>आपकी चैट के साथ ही नोट्स और रिमाइंडर</h3>
           <p>ज़रूरी बातें लिख लें, सर्च से ढूँढ़ें और रिमाइंडर का समय होने पर नोटिफ़िकेशन पाएँ।</p>
@@ -143,6 +153,7 @@
       <article class="feature">
         <div class="phone"><div class="screen"><img src="../assets/img/hi/screen-voice.webp" alt="“वॉयस टू टेक्स्ट” स्क्रीन, जिस पर तीन वॉयस नोट और उनके ट्रांसक्रिप्शन हैं" width="640" height="1391" loading="lazy" decoding="async"><span class="island" aria-hidden="true"></span></div></div>
 <div class="tablet"><div class="screen"><img src="../assets/img/hi/ipad-voice.webp" alt="“वॉयस टू टेक्स्ट” स्क्रीन, जिस पर तीन वॉयस नोट और उनके ट्रांसक्रिप्शन हैं" width="840" height="1219" loading="lazy" decoding="async"></div><span class="cam" aria-hidden="true"></span></div>
+<div class="tablet duo"><div class="screen"><img src="../assets/img/hi/duo-voice.webp" alt="“वॉयस टू टेक्स्ट” स्क्रीन, जिस पर तीन वॉयस नोट और उनके ट्रांसक्रिप्शन हैं" width="840" height="1194" loading="lazy" decoding="async"></div></div>
         <div>
           <h3>वॉयस मैसेज बन जाएँ टेक्स्ट</h3>
           <p>वॉयस मैसेज और ऑडियो फ़ाइलों को अपनी भाषा में टेक्स्ट में बदलें और कहीं भी कॉपी करें।</p>
@@ -151,6 +162,7 @@
       <article class="feature">
         <div class="phone"><div class="screen"><img src="../assets/img/hi/screen-bot.webp" alt="“चैट बॉट” स्क्रीन, जिस पर दिन की योजना के बारे में बातचीत है" width="640" height="1391" loading="lazy" decoding="async"><span class="island" aria-hidden="true"></span></div></div>
 <div class="tablet"><div class="screen"><img src="../assets/img/hi/ipad-bot.webp" alt="“चैट बॉट” स्क्रीन, जिस पर दिन की योजना के बारे में बातचीत है" width="840" height="1219" loading="lazy" decoding="async"></div><span class="cam" aria-hidden="true"></span></div>
+<div class="tablet duo"><div class="screen"><img src="../assets/img/hi/duo-bot.webp" alt="“चैट बॉट” स्क्रीन, जिस पर दिन की योजना के बारे में बातचीत है" width="840" height="1194" loading="lazy" decoding="async"></div></div>
         <div>
           <h3>आपके डिवाइस पर चलने वाला AI बॉट</h3>
           <p>तुरंत सवाल पूछें, बिना इंटरनेट के भी। बॉट के साथ आपकी बातचीत डिवाइस से बाहर नहीं जाती।</p>

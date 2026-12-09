@@ -3,7 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script>/* iPad (its Safari presents itself as a Mac, the touch screen tells them apart): show the iPad pictures. */(function(){var n=navigator;if(/[?&]device=ipad\b/.test(location.search)||(n.maxTouchPoints>1&&/Macintosh|iPad/.test(n.userAgent)&&!/iPhone/.test(n.userAgent)))document.documentElement.classList.add('ipad')})();</script>
+<script>/* Device pictures. iPad: its Safari presents itself as a Mac; the touch screen and a screen of at least 744 points tell it apart.
+   Unfolded iPhone Duo: a screen of 600-743 points, which no other iPhone or iPad has, and a window at least 600 wide;
+   checked again on every resize, so folding or unfolding swaps the pictures. ?device=ipad or ?device=duo shows them anywhere. */
+(function(){var n=navigator,a=n.userAgent,q=location.search,h=document.documentElement,m=n.maxTouchPoints>1&&/Macintosh|iPad/.test(a)&&!/iPhone/.test(a);function s(){return Math.min(screen.width,screen.height)}if(/[?&]device=ipad\b/.test(q)||(m&&s()>=744))h.classList.add('ipad');function d(){h.classList.toggle('duo',/[?&]device=duo\b/.test(q)||((m||/iPhone/.test(a))&&s()>=600&&s()<744&&innerWidth>=600))}d();addEventListener('resize',d);})();</script>
 <title>Dual Messenger+ – Dua akun WhatsApp di iPhone dan iPad</title>
 <meta name="description" content="Gunakan akun WhatsApp kedua Anda di iPhone atau iPad yang sudah Anda bawa. Kunci aplikasi dengan Face ID, pesan suara menjadi teks, suara lucu, bot AI di perangkat, catatan, dan pengingat.">
 <link rel="canonical" href="https://www.dualmessengerplus.com/id/">
@@ -40,7 +43,7 @@
 <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
 <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/inter-display-700.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/inter-400.woff2" crossorigin>
-<link rel="stylesheet" href="../assets/site.css?v=ba8c4339e0">
+<link rel="stylesheet" href="../assets/site.css?v=08d42758be">
 </head>
 <body>
 <a class="skip" href="#main">Langsung ke konten</a>
@@ -65,7 +68,7 @@
 <section class="hero">
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <h1 style="--fit: 9.39">Dua akun WhatsApp,<br><span class="only-phone">satu iPhone</span><span class="only-ipad">satu iPad</span></h1>
+      <h1 style="--fit: 9.39">Dua akun WhatsApp,<br><span class="only-phone">satu iPhone</span><span class="only-ipad">satu iPad</span><span class="only-duo">satu iPhone Duo</span></h1>
       <p class="lede">Tambahkan akun kedua dalam hitungan detik dan pisahkan chat kerja dari chat pribadi.</p>
       <div class="hero-actions">
         <a class="btn" href="https://apps.apple.com/app/id1131873369">Unduh di App Store</a>
@@ -80,6 +83,7 @@
       </svg>
       <div class="phone"><div class="screen"><img src="../assets/img/id/screen-main.webp" alt="Layar awal Dual Messenger+ dengan tombol Masuk" width="640" height="1391" fetchpriority="high"><span class="island" aria-hidden="true"></span></div></div>
 <div class="tablet"><div class="screen"><img src="../assets/img/id/ipad-main.webp" alt="Layar awal Dual Messenger+ dengan tombol Masuk" width="840" height="1219" loading="lazy" decoding="async"></div><span class="cam" aria-hidden="true"></span></div>
+<div class="tablet duo"><div class="screen"><img src="../assets/img/id/duo-main.webp" alt="Layar awal Dual Messenger+ dengan tombol Masuk" width="840" height="1194" loading="lazy" decoding="async"></div></div>
     </div>
   </div>
 </section>
@@ -94,6 +98,7 @@
       <article class="feature feature-new ipad-a">
         <div class="phone"><div class="screen"><img src="../assets/img/id/screen-direct.webp" alt="Layar Chat Langsung dengan nomor telepon, pesan, dan opsi Nanti dengan tanggal dan waktu" width="640" height="1391" loading="lazy" decoding="async"><span class="island" aria-hidden="true"></span></div></div>
 <div class="tablet"><div class="screen"><img src="../assets/img/id/ipad-direct.webp" alt="Layar Chat Langsung dengan nomor telepon, pesan, dan opsi Nanti dengan tanggal dan waktu" width="840" height="1219" loading="lazy" decoding="async"></div><span class="cam" aria-hidden="true"></span></div>
+<div class="tablet duo"><div class="screen"><img src="../assets/img/id/duo-direct.webp" alt="Layar Chat Langsung dengan nomor telepon, pesan, dan opsi Nanti dengan tanggal dan waktu" width="840" height="1194" loading="lazy" decoding="async"></div></div>
         <div>
           <p class="tag">Baru</p>
           <h3>Kirim pesan ke nomor mana pun, sekarang atau nanti</h3>
@@ -102,6 +107,7 @@
       </article>
       <article class="feature feature-new feature-flip no-ipad">
         <div class="phone"><div class="screen"><img src="../assets/img/id/screen-sticker.webp" alt="Layar Stiker Baru dengan foto anjing yang diubah menjadi stiker bertuliskan teks" width="640" height="1391" loading="lazy" decoding="async"><span class="island" aria-hidden="true"></span></div></div>
+<div class="tablet duo"><div class="screen"><img src="../assets/img/id/duo-sticker.webp" alt="Layar Stiker Baru dengan foto anjing yang diubah menjadi stiker bertuliskan teks" width="840" height="1194" loading="lazy" decoding="async"></div></div>
         <div>
           <p class="tag">Baru</p>
           <h3>Ubah foto Anda menjadi stiker</h3>
@@ -111,6 +117,7 @@
       <article class="feature feature-new ipad-b">
         <div class="phone"><div class="screen"><img src="../assets/img/id/screen-funny.webp" alt="Layar Suara Lucu dengan sebuah rekaman dan tombol suara seperti Tupai, Monster, Robot, dan Alien" width="640" height="1391" loading="lazy" decoding="async"><span class="island" aria-hidden="true"></span></div></div>
 <div class="tablet"><div class="screen"><img src="../assets/img/id/ipad-funny.webp" alt="Layar Suara Lucu dengan sebuah rekaman dan tombol suara seperti Tupai, Monster, Robot, dan Alien" width="840" height="1219" loading="lazy" decoding="async"></div><span class="cam" aria-hidden="true"></span></div>
+<div class="tablet duo"><div class="screen"><img src="../assets/img/id/duo-funny.webp" alt="Layar Suara Lucu dengan sebuah rekaman dan tombol suara seperti Tupai, Monster, Robot, dan Alien" width="840" height="1194" loading="lazy" decoding="async"></div></div>
         <div>
           <p class="tag">Baru</p>
           <h3>Ubah suara Anda menjadi 10 suara lucu</h3>
@@ -120,6 +127,7 @@
       <article class="feature feature-new feature-flip ipad-a">
         <div class="phone"><div class="screen"><img src="../assets/img/id/screen-translate.webp" alt="Layar Terjemahkan dengan pesan dan balasan, masing-masing beserta terjemahannya" width="640" height="1391" loading="lazy" decoding="async"><span class="island" aria-hidden="true"></span></div></div>
 <div class="tablet"><div class="screen"><img src="../assets/img/id/ipad-translate.webp" alt="Layar Terjemahkan dengan pesan dan balasan, masing-masing beserta terjemahannya" width="840" height="1219" loading="lazy" decoding="async"></div><span class="cam" aria-hidden="true"></span></div>
+<div class="tablet duo"><div class="screen"><img src="../assets/img/id/duo-translate.webp" alt="Layar Terjemahkan dengan pesan dan balasan, masing-masing beserta terjemahannya" width="840" height="1194" loading="lazy" decoding="async"></div></div>
         <div>
           <p class="tag">Baru</p>
           <h3>Baca dalam bahasa Anda, balas dalam bahasanya</h3>
@@ -129,6 +137,7 @@
       <article class="feature">
         <div class="phone"><div class="screen"><img src="../assets/img/id/screen-lock.webp" alt="Layar kunci bertuliskan Dual Messenger+ Terkunci dengan tombol Gunakan Face ID" width="640" height="1391" loading="lazy" decoding="async"><span class="island" aria-hidden="true"></span></div></div>
 <div class="tablet"><div class="screen"><img src="../assets/img/id/ipad-lock.webp" alt="Layar kunci bertuliskan Dual Messenger+ Terkunci dengan tombol Gunakan Face ID" width="840" height="1219" loading="lazy" decoding="async"></div><span class="cam" aria-hidden="true"></span></div>
+<div class="tablet duo"><div class="screen"><img src="../assets/img/id/duo-lock.webp" alt="Layar kunci bertuliskan Masukkan Kata Sandi Anda dengan tombol angka" width="840" height="1194" loading="lazy" decoding="async"></div></div>
         <div>
           <h3>Kunci dengan Face ID atau kode sandi</h3>
           <p>Hanya Anda yang bisa membuka aplikasi dan chat Anda. Pilih apakah aplikasi terkunci seketika atau setelah beberapa menit.</p>
@@ -137,6 +146,7 @@
       <article class="feature">
         <div class="phone"><div class="screen"><img src="../assets/img/id/screen-notes.webp" alt="Layar Catatan dengan daftar catatan seperti daftar belanja, rapat, dan ide hadiah" width="640" height="1391" loading="lazy" decoding="async"><span class="island" aria-hidden="true"></span></div></div>
 <div class="tablet"><div class="screen"><img src="../assets/img/id/ipad-notes.webp" alt="Layar Catatan dengan daftar catatan seperti daftar belanja, rapat, dan ide hadiah" width="840" height="1219" loading="lazy" decoding="async"></div><span class="cam" aria-hidden="true"></span></div>
+<div class="tablet duo"><div class="screen"><img src="../assets/img/id/duo-notes.webp" alt="Layar Catatan dengan daftar catatan seperti daftar belanja, rapat, dan ide hadiah" width="840" height="1194" loading="lazy" decoding="async"></div></div>
         <div>
           <h3>Catatan dan pengingat di samping chat Anda</h3>
           <p>Tulis hal-hal penting, temukan kembali lewat pencarian, dan dapatkan notifikasi saat pengingat tiba waktunya.</p>
@@ -145,6 +155,7 @@
       <article class="feature">
         <div class="phone"><div class="screen"><img src="../assets/img/id/screen-voice.webp" alt="Layar Suara ke Teks dengan tiga catatan suara beserta transkripsinya" width="640" height="1391" loading="lazy" decoding="async"><span class="island" aria-hidden="true"></span></div></div>
 <div class="tablet"><div class="screen"><img src="../assets/img/id/ipad-voice.webp" alt="Layar Suara ke Teks dengan tiga catatan suara beserta transkripsinya" width="840" height="1219" loading="lazy" decoding="async"></div><span class="cam" aria-hidden="true"></span></div>
+<div class="tablet duo"><div class="screen"><img src="../assets/img/id/duo-voice.webp" alt="Layar Suara ke Teks dengan tiga catatan suara beserta transkripsinya" width="840" height="1194" loading="lazy" decoding="async"></div></div>
         <div>
           <h3>Pesan suara menjadi teks</h3>
           <p>Ubah pesan suara dan file audio menjadi teks dalam bahasa Anda, lalu salin teksnya ke mana saja.</p>
@@ -153,6 +164,7 @@
       <article class="feature">
         <div class="phone"><div class="screen"><img src="../assets/img/id/screen-bot.webp" alt="Layar Bot Obrolan dengan percakapan tentang merencanakan hari" width="640" height="1391" loading="lazy" decoding="async"><span class="island" aria-hidden="true"></span></div></div>
 <div class="tablet"><div class="screen"><img src="../assets/img/id/ipad-bot.webp" alt="Layar Bot Obrolan dengan percakapan tentang merencanakan hari" width="840" height="1219" loading="lazy" decoding="async"></div><span class="cam" aria-hidden="true"></span></div>
+<div class="tablet duo"><div class="screen"><img src="../assets/img/id/duo-bot.webp" alt="Layar Bot Obrolan dengan percakapan tentang merencanakan hari" width="840" height="1194" loading="lazy" decoding="async"></div></div>
         <div>
           <h3>Bot AI yang berjalan di perangkat Anda</h3>
           <p>Ajukan pertanyaan singkat, bahkan tanpa internet. Percakapan Anda dengan bot tidak pernah keluar dari perangkat Anda.</p>

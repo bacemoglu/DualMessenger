@@ -3,7 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script>/* iPad (its Safari presents itself as a Mac, the touch screen tells them apart): show the iPad pictures. */(function(){var n=navigator;if(/[?&]device=ipad\b/.test(location.search)||(n.maxTouchPoints>1&&/Macintosh|iPad/.test(n.userAgent)&&!/iPhone/.test(n.userAgent)))document.documentElement.classList.add('ipad')})();</script>
+<script>/* Device pictures. iPad: its Safari presents itself as a Mac; the touch screen and a screen of at least 744 points tell it apart.
+   Unfolded iPhone Duo: a screen of 600-743 points, which no other iPhone or iPad has, and a window at least 600 wide;
+   checked again on every resize, so folding or unfolding swaps the pictures. ?device=ipad or ?device=duo shows them anywhere. */
+(function(){var n=navigator,a=n.userAgent,q=location.search,h=document.documentElement,m=n.maxTouchPoints>1&&/Macintosh|iPad/.test(a)&&!/iPhone/.test(a);function s(){return Math.min(screen.width,screen.height)}if(/[?&]device=ipad\b/.test(q)||(m&&s()>=744))h.classList.add('ipad');function d(){h.classList.toggle('duo',/[?&]device=duo\b/.test(q)||((m||/iPhone/.test(a))&&s()>=600&&s()<744&&innerWidth>=600))}d();addEventListener('resize',d);})();</script>
 <title>Dual Messenger+ – Deux comptes WhatsApp sur iPhone et iPad</title>
 <meta name="description" content="Utilisez votre second compte WhatsApp sur l’iPhone ou l’iPad que vous avez déjà sur vous. Verrouillage de l’app avec Face ID, messages vocaux convertis en texte, voix amusantes, bot IA intégré à l’appareil, notes et rappels.">
 <link rel="canonical" href="https://www.dualmessengerplus.com/fr/">
@@ -40,7 +43,7 @@
 <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
 <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/inter-display-700.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/inter-400.woff2" crossorigin>
-<link rel="stylesheet" href="../assets/site.css?v=ba8c4339e0">
+<link rel="stylesheet" href="../assets/site.css?v=08d42758be">
 </head>
 <body>
 <a class="skip" href="#main">Aller au contenu</a>
@@ -65,7 +68,7 @@
 <section class="hero">
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <h1 style="--fit: 11.59">Deux comptes WhatsApp,<br><span class="only-phone">un seul iPhone</span><span class="only-ipad">un seul iPad</span></h1>
+      <h1 style="--fit: 11.59">Deux comptes WhatsApp,<br><span class="only-phone">un seul iPhone</span><span class="only-ipad">un seul iPad</span><span class="only-duo">un seul iPhone Duo</span></h1>
       <p class="lede">Ajoutez votre second compte en quelques secondes et séparez vos conversations pro et perso.</p>
       <div class="hero-actions">
         <a class="btn" href="https://apps.apple.com/app/id1131873369">Télécharger dans l’App Store</a>
@@ -80,6 +83,7 @@
       </svg>
       <div class="phone"><div class="screen"><img src="../assets/img/fr/screen-main.webp" alt="Écran d’accueil de Dual Messenger+ avec le bouton Se connecter" width="640" height="1391" fetchpriority="high"><span class="island" aria-hidden="true"></span></div></div>
 <div class="tablet"><div class="screen"><img src="../assets/img/fr/ipad-main.webp" alt="Écran d’accueil de Dual Messenger+ avec le bouton Se connecter" width="840" height="1219" loading="lazy" decoding="async"></div><span class="cam" aria-hidden="true"></span></div>
+<div class="tablet duo"><div class="screen"><img src="../assets/img/fr/duo-main.webp" alt="Écran d’accueil de Dual Messenger+ avec le bouton Se connecter" width="840" height="1194" loading="lazy" decoding="async"></div></div>
     </div>
   </div>
 </section>
@@ -94,6 +98,7 @@
       <article class="feature feature-new ipad-a">
         <div class="phone"><div class="screen"><img src="../assets/img/fr/screen-direct.webp" alt="Écran Discussion directe avec un numéro de téléphone, un message et l’option Plus tard réglée sur une date et une heure" width="640" height="1391" loading="lazy" decoding="async"><span class="island" aria-hidden="true"></span></div></div>
 <div class="tablet"><div class="screen"><img src="../assets/img/fr/ipad-direct.webp" alt="Écran Discussion directe avec un numéro de téléphone, un message et l’option Plus tard réglée sur une date et une heure" width="840" height="1219" loading="lazy" decoding="async"></div><span class="cam" aria-hidden="true"></span></div>
+<div class="tablet duo"><div class="screen"><img src="../assets/img/fr/duo-direct.webp" alt="Écran Discussion directe avec un numéro de téléphone, un message et l’option Plus tard réglée sur une date et une heure" width="840" height="1194" loading="lazy" decoding="async"></div></div>
         <div>
           <p class="tag">Nouveau</p>
           <h3>Écrivez à un numéro, maintenant ou plus tard</h3>
@@ -102,6 +107,7 @@
       </article>
       <article class="feature feature-new feature-flip no-ipad">
         <div class="phone"><div class="screen"><img src="../assets/img/fr/screen-sticker.webp" alt="Écran Nouvel autocollant avec la photo d’un chien transformée en sticker avec un texte" width="640" height="1391" loading="lazy" decoding="async"><span class="island" aria-hidden="true"></span></div></div>
+<div class="tablet duo"><div class="screen"><img src="../assets/img/fr/duo-sticker.webp" alt="Écran Nouvel autocollant avec la photo d’un chien transformée en sticker avec un texte" width="840" height="1194" loading="lazy" decoding="async"></div></div>
         <div>
           <p class="tag">Nouveau</p>
           <h3>Transformez vos photos en stickers</h3>
@@ -111,6 +117,7 @@
       <article class="feature feature-new ipad-b">
         <div class="phone"><div class="screen"><img src="../assets/img/fr/screen-funny.webp" alt="Écran Voix amusantes avec un enregistrement et des boutons de voix comme Écureuil, Monstre, Robot et Extraterrestre" width="640" height="1391" loading="lazy" decoding="async"><span class="island" aria-hidden="true"></span></div></div>
 <div class="tablet"><div class="screen"><img src="../assets/img/fr/ipad-funny.webp" alt="Écran Voix amusantes avec un enregistrement et des boutons de voix comme Écureuil, Monstre, Robot et Extraterrestre" width="840" height="1219" loading="lazy" decoding="async"></div><span class="cam" aria-hidden="true"></span></div>
+<div class="tablet duo"><div class="screen"><img src="../assets/img/fr/duo-funny.webp" alt="Écran Voix amusantes avec un enregistrement et des boutons de voix comme Écureuil, Monstre, Robot et Extraterrestre" width="840" height="1194" loading="lazy" decoding="async"></div></div>
         <div>
           <p class="tag">Nouveau</p>
           <h3>Transformez votre voix en 10 voix amusantes</h3>
@@ -120,6 +127,7 @@
       <article class="feature feature-new feature-flip ipad-a">
         <div class="phone"><div class="screen"><img src="../assets/img/fr/screen-translate.webp" alt="Écran Traduire avec un message et une réponse, chacun accompagné de sa traduction" width="640" height="1391" loading="lazy" decoding="async"><span class="island" aria-hidden="true"></span></div></div>
 <div class="tablet"><div class="screen"><img src="../assets/img/fr/ipad-translate.webp" alt="Écran Traduire avec un message et une réponse, chacun accompagné de sa traduction" width="840" height="1219" loading="lazy" decoding="async"></div><span class="cam" aria-hidden="true"></span></div>
+<div class="tablet duo"><div class="screen"><img src="../assets/img/fr/duo-translate.webp" alt="Écran Traduire avec un message et une réponse, chacun accompagné de sa traduction" width="840" height="1194" loading="lazy" decoding="async"></div></div>
         <div>
           <p class="tag">Nouveau</p>
           <h3>Lisez dans votre langue, répondez dans la leur</h3>
@@ -129,6 +137,7 @@
       <article class="feature">
         <div class="phone"><div class="screen"><img src="../assets/img/fr/screen-lock.webp" alt="Écran de verrouillage indiquant Dual Messenger+ Verrouillé, avec le bouton Utiliser Face ID" width="640" height="1391" loading="lazy" decoding="async"><span class="island" aria-hidden="true"></span></div></div>
 <div class="tablet"><div class="screen"><img src="../assets/img/fr/ipad-lock.webp" alt="Écran de verrouillage indiquant Dual Messenger+ Verrouillé, avec le bouton Utiliser Face ID" width="840" height="1219" loading="lazy" decoding="async"></div><span class="cam" aria-hidden="true"></span></div>
+<div class="tablet duo"><div class="screen"><img src="../assets/img/fr/duo-lock.webp" alt="Écran de verrouillage indiquant Entrez votre code d’accès, avec un pavé numérique" width="840" height="1194" loading="lazy" decoding="async"></div></div>
         <div>
           <h3>Verrouillez avec Face ID ou votre code</h3>
           <p>Vous seul pouvez ouvrir l’app et vos conversations. Choisissez un verrouillage immédiat ou au bout de quelques minutes.</p>
@@ -137,6 +146,7 @@
       <article class="feature">
         <div class="phone"><div class="screen"><img src="../assets/img/fr/screen-notes.webp" alt="Écran Notes avec une liste de notes comme une liste de courses, une réunion et des idées cadeaux" width="640" height="1391" loading="lazy" decoding="async"><span class="island" aria-hidden="true"></span></div></div>
 <div class="tablet"><div class="screen"><img src="../assets/img/fr/ipad-notes.webp" alt="Écran Notes avec une liste de notes comme une liste de courses, une réunion et des idées cadeaux" width="840" height="1219" loading="lazy" decoding="async"></div><span class="cam" aria-hidden="true"></span></div>
+<div class="tablet duo"><div class="screen"><img src="../assets/img/fr/duo-notes.webp" alt="Écran Notes avec une liste de notes comme une liste de courses, une réunion et des idées cadeaux" width="840" height="1194" loading="lazy" decoding="async"></div></div>
         <div>
           <h3>Notes et rappels à côté de vos conversations</h3>
           <p>Notez ce qui compte, retrouvez-le grâce à la recherche et recevez une notification à l’heure du rappel.</p>
@@ -145,6 +155,7 @@
       <article class="feature">
         <div class="phone"><div class="screen"><img src="../assets/img/fr/screen-voice.webp" alt="Écran Voix en texte avec trois notes vocales et leur transcription" width="640" height="1391" loading="lazy" decoding="async"><span class="island" aria-hidden="true"></span></div></div>
 <div class="tablet"><div class="screen"><img src="../assets/img/fr/ipad-voice.webp" alt="Écran Voix en texte avec trois notes vocales et leur transcription" width="840" height="1219" loading="lazy" decoding="async"></div><span class="cam" aria-hidden="true"></span></div>
+<div class="tablet duo"><div class="screen"><img src="../assets/img/fr/duo-voice.webp" alt="Écran Voix en texte avec trois notes vocales et leur transcription" width="840" height="1194" loading="lazy" decoding="async"></div></div>
         <div>
           <h3>Les messages vocaux deviennent du texte</h3>
           <p>Transcrivez vos messages vocaux et fichiers audio dans votre langue et copiez le texte où vous voulez.</p>
@@ -153,6 +164,7 @@
       <article class="feature">
         <div class="phone"><div class="screen"><img src="../assets/img/fr/screen-bot.webp" alt="Écran Bot de discussion avec une conversation sur l’organisation de la journée" width="640" height="1391" loading="lazy" decoding="async"><span class="island" aria-hidden="true"></span></div></div>
 <div class="tablet"><div class="screen"><img src="../assets/img/fr/ipad-bot.webp" alt="Écran Bot de discussion avec une conversation sur l’organisation de la journée" width="840" height="1219" loading="lazy" decoding="async"></div><span class="cam" aria-hidden="true"></span></div>
+<div class="tablet duo"><div class="screen"><img src="../assets/img/fr/duo-bot.webp" alt="Écran Bot de discussion avec une conversation sur l’organisation de la journée" width="840" height="1194" loading="lazy" decoding="async"></div></div>
         <div>
           <h3>Un bot IA qui fonctionne sur votre appareil</h3>
           <p>Posez des questions rapides, même hors ligne. Vos échanges avec le bot ne quittent jamais votre appareil.</p>
