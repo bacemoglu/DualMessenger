@@ -143,6 +143,17 @@ def headline_fit(code, t):
     return round(max(em_width(x) for x in lines) + FIT_MARGIN[code], 2)
 
 
+def headline_fit_duo(code, t):
+    """--fit-duo: the same for visitors on an unfolded iPhone Duo, whose second line is the iPhone Duo one;
+    None when the language has no iPhone Duo line. Everyone else keeps --fit."""
+    if 'title_2_duo' not in t['hero']:
+        return None
+    lines = t['hero']['title_1'], t['hero']['title_2_duo']
+    if code not in FIT_MARGIN:
+        return round(max(inter_em_width(x) for x in lines) + 0.3, 2)
+    return round(max(em_width(x) for x in lines) + FIT_MARGIN[code], 2)
+
+
 def badge(slug):
     return (slug or 'en').upper()
 
@@ -180,6 +191,12 @@ def ipad_imgs(code):
     return sorted(f[5:-5] for f in os.listdir(d) if f.startswith('ipad-') and f.endswith('.webp')) if os.path.isdir(d) else []
 
 
+def duo_imgs(code):
+    """Names of the iPhone Duo screens (static/img/<code>/duo-<name>.webp) a language has; visitors on an unfolded iPhone Duo see these."""
+    d = os.path.join(ROOT, 'static', 'img', code)
+    return sorted(f[4:-5] for f in os.listdir(d) if f.startswith('duo-') and f.endswith('.webp')) if os.path.isdir(d) else []
+
+
 def build_dist():
     langs = available()
     T = {code: strings(code) for code, *_ in langs}
@@ -201,7 +218,7 @@ def build_dist():
             home = rel(here, page_path(slug, 'home'))
             anchors = '' if kind == 'home' else home
             og_file = 'assets/img/%s/og.png' % code
-            u = dict(root=rel(here, '') if here else '', assets=rel(here, 'assets/'), img=rel(here, 'assets/img/%s/' % code), home=home, ipad=ipad_imgs(code),
+            u = dict(root=rel(here, '') if here else '', assets=rel(here, 'assets/'), img=rel(here, 'assets/img/%s/' % code), home=home, ipad=ipad_imgs(code), duo=duo_imgs(code),
                      features=anchors + '#features', how=anchors + '#how-it-works', contact=anchors + '#contact',
                      privacy=rel(here, page_path(slug, 'privacy')), terms=rel(here, page_path(slug, 'terms')),
                      languages='#languages', store=STORE,
@@ -215,7 +232,7 @@ def build_dist():
                           og_image=SITE + (og_file if os.path.isfile(os.path.join(ROOT, 'static', 'img', code, 'og.png')) else 'assets/img/og.png'))
             if kind == 'home':
                 html = page.render(kind='home', current='', title=t['meta']['home_title'], description=t['meta']['home_description'],
-                                   fit=headline_fit(code, t), **common)
+                                   fit=headline_fit(code, t), fit_duo=headline_fit_duo(code, t), **common)
             else:
                 prefix = 'p-' if kind == 'privacy' else 't-'
                 body = legal_html(code, kind, prefix, t['legal']['toc_title'], rel(here, page_path(slug, 'privacy')))
@@ -230,7 +247,7 @@ def build_dist():
             urls.append(SITE + here)
 
     t = T['en']
-    u = dict(root='/', assets='/assets/', img='/assets/img/en/', home='/', ipad=[], features='/#features', how='/#how-it-works', contact='/#contact',
+    u = dict(root='/', assets='/assets/', img='/assets/img/en/', home='/', ipad=[], duo=[], features='/#features', how='/#how-it-works', contact='/#contact',
              privacy='/privacy/', terms='/terms/', languages='#languages', store=STORE, english='')
     menu = [dict(name=n, hreflang=h, href='/' + page_path(s, 'home'), current=(c == 'en'), home_key='') for c, s, h, n in langs]
     write(os.path.join(out, '404.html'), page.render(
@@ -267,7 +284,7 @@ def build_preview(title='Dual Messenger+'):
         t = T[code]; pre = (slug + '-') if slug else ''
         ids = dict(home=home_key(slug), privacy=pre + 'privacy', terms=pre + 'terms', features=pre + 'features', how=pre + 'how-it-works',
                    contact=pre + 'contact', questions=pre + 'questions', languages=pre + 'languages')
-        u = dict(root='', assets='assets/', img='assets/img/%s/' % code, home='#' + ids['home'], ipad=[], features='#' + ids['features'],
+        u = dict(root='', assets='assets/', img='assets/img/%s/' % code, home='#' + ids['home'], ipad=[], duo=[], features='#' + ids['features'],
                  how='#' + ids['how'], contact='#' + ids['contact'], privacy='#' + ids['privacy'], terms='#' + ids['terms'],
                  languages='#' + ids['languages'], store=STORE,
                  english_privacy='#privacy' if code != 'en' else '', english_terms='#terms' if code != 'en' else '')

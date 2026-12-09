@@ -27,6 +27,7 @@
     "title_1": "两个 WhatsApp 账号，",
     "title_2": "一部 iPhone",
     "title_2_ipad": "一台 iPad",
+    "title_2_duo": "一部 iPhone Duo",
     "lede": "几秒钟添加第二个账号，工作和私人聊天分开管理。",
     "cta": "在 App Store 下载",
     "how": "了解使用方法",
@@ -75,7 +76,8 @@
         "img": "lock",
         "title": "用 Face ID 或密码锁定应用",
         "text": "只有你能打开应用和你的聊天。可以选择立即锁定，或几分钟后再锁定。",
-        "alt": "显示“Dual Messenger+ 已锁定”和“使用 Face ID”按钮的锁定屏幕"
+        "alt": "显示“Dual Messenger+ 已锁定”和“使用 Face ID”按钮的锁定屏幕",
+        "alt_duo": "显示“输入您的密码”和数字键盘的锁定屏幕"
       },
       {
         "img": "notes",

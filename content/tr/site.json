@@ -27,6 +27,7 @@
     "title_1": "İki WhatsApp hesabı,",
     "title_2": "tek iPhone",
     "title_2_ipad": "tek iPad",
+    "title_2_duo": "tek iPhone Duo",
     "lede": "İkinci hesabınızı saniyeler içinde ekleyin; iş ve özel sohbetlerinizi ayrı tutun.",
     "cta": "App Store’dan indirin",
     "how": "Nasıl çalıştığını görün",
@@ -75,7 +76,8 @@
         "img": "lock",
         "title": "Face ID veya şifreyle kilitleyin",
         "text": "Uygulamayı ve sohbetlerinizi yalnızca siz açabilirsiniz. Hemen mi yoksa birkaç dakika sonra mı kilitleneceğini siz seçin.",
-        "alt": "Dual Messenger+ Kilitli yazan ve Face ID Kullanın düğmesi bulunan kilit ekranı"
+        "alt": "Dual Messenger+ Kilitli yazan ve Face ID Kullanın düğmesi bulunan kilit ekranı",
+        "alt_duo": "Şifrenizi Girin yazan ve rakam tuşları bulunan kilit ekranı"
       },
       {
         "img": "notes",

@@ -27,6 +27,7 @@
     "title_1": "Dua akun WhatsApp,",
     "title_2": "satu iPhone",
     "title_2_ipad": "satu iPad",
+    "title_2_duo": "satu iPhone Duo",
     "lede": "Tambahkan akun kedua dalam hitungan detik dan pisahkan chat kerja dari chat pribadi.",
     "cta": "Unduh di App Store",
     "how": "Lihat cara kerjanya",
@@ -75,7 +76,8 @@
         "img": "lock",
         "title": "Kunci dengan Face ID atau kode sandi",
         "text": "Hanya Anda yang bisa membuka aplikasi dan chat Anda. Pilih apakah aplikasi terkunci seketika atau setelah beberapa menit.",
-        "alt": "Layar kunci bertuliskan Dual Messenger+ Terkunci dengan tombol Gunakan Face ID"
+        "alt": "Layar kunci bertuliskan Dual Messenger+ Terkunci dengan tombol Gunakan Face ID",
+        "alt_duo": "Layar kunci bertuliskan Masukkan Kata Sandi Anda dengan tombol angka"
       },
       {
         "img": "notes",

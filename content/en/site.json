@@ -27,6 +27,7 @@
     "title_1": "Two WhatsApp accounts,",
     "title_2": "one iPhone",
     "title_2_ipad": "one iPad",
+    "title_2_duo": "one iPhone Duo",
     "lede": "Add your second account in seconds and keep work and personal chats separate.",
     "cta": "Download on the App Store",
     "how": "See how it works",
@@ -75,7 +76,8 @@
         "img": "lock",
         "title": "Lock it with Face ID or your passcode",
         "text": "Only you can open the app and your chats. Choose whether it locks right away or after a few minutes.",
-        "alt": "Lock screen that says Dual Messenger+ Locked, with a Use Face ID button"
+        "alt": "Lock screen that says Dual Messenger+ Locked, with a Use Face ID button",
+        "alt_duo": "Lock screen that says Enter your passcode, with a number keypad"
       },
       {
         "img": "notes",

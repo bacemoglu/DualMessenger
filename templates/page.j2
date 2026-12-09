@@ -4,8 +4,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-{% if kind == 'home' and u.ipad -%}
-<script>/* iPad (its Safari presents itself as a Mac, the touch screen tells them apart): show the iPad pictures. */(function(){var n=navigator;if(/[?&]device=ipad\b/.test(location.search)||(n.maxTouchPoints>1&&/Macintosh|iPad/.test(n.userAgent)&&!/iPhone/.test(n.userAgent)))document.documentElement.classList.add('ipad')})();</script>
+{% if kind == 'home' and (u.ipad or u.duo) -%}
+<script>/* Device pictures. iPad: its Safari presents itself as a Mac; the touch screen and a screen of at least 744 points tell it apart.
+   Unfolded iPhone Duo: a screen of 600-743 points, which no other iPhone or iPad has, and a window at least 600 wide;
+   checked again on every resize, so folding or unfolding swaps the pictures. ?device=ipad or ?device=duo shows them anywhere. */
+(function(){var n=navigator,a=n.userAgent,q=location.search,h=document.documentElement,m=n.maxTouchPoints>1&&/Macintosh|iPad/.test(a)&&!/iPhone/.test(a);function s(){return Math.min(screen.width,screen.height)}
+{%- if u.ipad %}if(/[?&]device=ipad\b/.test(q)||(m&&s()>=744))h.classList.add('ipad');{% endif %}
+{%- if u.duo %}function d(){h.classList.toggle('duo',/[?&]device=duo\b/.test(q)||((m||/iPhone/.test(a))&&s()>=600&&s()<744&&innerWidth>=600))}d();addEventListener('resize',d);{% endif %}})();</script>
 {% endif -%}
 <title>{{ title }}</title>
 <meta name="description" content="{{ description }}">
@@ -43,7 +48,7 @@
 {{ p.header(t, u, current, badge) }}
 {% if kind == 'home' -%}
 <main id="main">
-{{ p.home_sections(t, u, ids, fit, true) }}
+{{ p.home_sections(t, u, ids, fit, true, fit_duo) }}
 </main>
 {%- elif kind == 'legal' -%}
 <main id="main" class="legal">

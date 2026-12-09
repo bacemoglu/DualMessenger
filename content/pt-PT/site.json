@@ -27,6 +27,7 @@
     "title_1": "Duas contas WhatsApp,",
     "title_2": "um só iPhone",
     "title_2_ipad": "um só iPad",
+    "title_2_duo": "um só iPhone Duo",
     "lede": "Adicione a segunda conta em segundos e mantenha as conversas de trabalho separadas das pessoais.",
     "cta": "Descarregar na App Store",
     "how": "Ver como funciona",
@@ -75,7 +76,8 @@
         "img": "lock",
         "title": "Bloqueie com Face ID ou com o seu código",
         "text": "Mais ninguém consegue abrir a app nem as suas conversas. Escolha se bloqueia de imediato ou ao fim de alguns minutos.",
-        "alt": "Ecrã de bloqueio com o texto Dual Messenger+ Bloqueado e o botão Usar Face ID"
+        "alt": "Ecrã de bloqueio com o texto Dual Messenger+ Bloqueado e o botão Usar Face ID",
+        "alt_duo": "Ecrã de bloqueio com o texto Introduza o seu código e um teclado numérico"
       },
       {
         "img": "notes",

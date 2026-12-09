@@ -1,7 +1,10 @@
-{% macro phone(u, img, alt, eager=false) -%}
+{% macro phone(u, img, alt, eager=false, alt_duo=none) -%}
 <div class="phone"><div class="screen"><img src="{{ u.img }}screen-{{ img }}.webp" alt="{{ alt }}" width="640" height="1391"{% if eager %} fetchpriority="high"{% else %} loading="lazy" decoding="async"{% endif %}><span class="island" aria-hidden="true"></span></div></div>
 {%- if u.ipad and img in u.ipad %}
 <div class="tablet"><div class="screen"><img src="{{ u.img }}ipad-{{ img }}.webp" alt="{{ alt }}" width="840" height="1219" loading="lazy" decoding="async"></div><span class="cam" aria-hidden="true"></span></div>
+{%- endif %}
+{%- if u.duo and img in u.duo %}
+<div class="tablet duo"><div class="screen"><img src="{{ u.img }}duo-{{ img }}.webp" alt="{{ alt_duo or alt }}" width="840" height="1194" loading="lazy" decoding="async"></div></div>
 {%- endif %}
 {%- endmacro %}
 
@@ -51,11 +54,11 @@
 </footer>
 {%- endmacro %}
 
-{% macro home_sections(t, u, ids, fit, eager) -%}
+{% macro home_sections(t, u, ids, fit, eager, fit_duo=none) -%}
 <section class="hero">
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <h1{% if fit %} style="--fit: {{ fit }}"{% endif %}>{{ t.hero.title_1 }}<br>{% if u.ipad and t.hero.title_2_ipad is defined %}<span class="only-phone">{{ t.hero.title_2 }}</span><span class="only-ipad">{{ t.hero.title_2_ipad }}</span>{% else %}{{ t.hero.title_2 }}{% endif %}</h1>
+      <h1{% if fit %} style="--fit: {{ fit }}{% if fit_duo and u.duo and fit_duo != fit %}; --fit-duo: {{ fit_duo }}{% endif %}"{% endif %}>{{ t.hero.title_1 }}<br>{% set alt_ipad = u.ipad and t.hero.title_2_ipad is defined %}{% set alt_duo = u.duo and t.hero.title_2_duo is defined %}{% if alt_ipad or alt_duo %}<span class="only-phone">{{ t.hero.title_2 }}</span>{% if alt_ipad %}<span class="only-ipad">{{ t.hero.title_2_ipad }}</span>{% endif %}{% if alt_duo %}<span class="only-duo">{{ t.hero.title_2_duo }}</span>{% endif %}{% else %}{{ t.hero.title_2 }}{% endif %}</h1>
       <p class="lede">{{ t.hero.lede }}</p>
       <div class="hero-actions">
         <a class="btn" href="{{ u.store }}">{{ t.hero.cta }}</a>
@@ -82,13 +85,15 @@
     <div class="feature-grid">
       {%- set ns = namespace(k=0) %}
       {%- for f in t.features['items'] %}
-      {#- iPad visitors: cards without an iPad screen are hidden, and the wide cards that remain keep alternating #}
+      {#- iPad visitors: cards without an iPad screen are hidden, and the wide cards that remain keep alternating.
+          iPhone Duo visitors: cards without a Duo screen are hidden. #}
       {%- set wide = f.wide is defined or f.badge is defined %}
       {%- set ipcls = '' %}
       {%- if u.ipad and f.img not in u.ipad %}{% set ipcls = ' no-ipad' %}
       {%- elif u.ipad and wide %}{% set ipcls = ' ipad-b' if ns.k % 2 else ' ipad-a' %}{% set ns.k = ns.k + 1 %}{% endif %}
-      <article class="feature{% if wide %} feature-new{% endif %}{% if f.flip is defined %} feature-flip{% endif %}{{ ipcls }}">
-        {{ phone(u, f.img, f.alt) }}
+      {%- set duocls = ' no-duo' if (u.duo and f.img not in u.duo) else '' %}
+      <article class="feature{% if wide %} feature-new{% endif %}{% if f.flip is defined %} feature-flip{% endif %}{{ ipcls }}{{ duocls }}">
+        {{ phone(u, f.img, f.alt, alt_duo=f.get('alt_duo')) }}
         <div>
           {%- if f.badge is defined %}
           <p class="tag">{{ f.badge }}</p>

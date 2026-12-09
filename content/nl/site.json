@@ -27,6 +27,7 @@
     "title_1": "Twee WhatsApp-accounts,",
     "title_2": "één iPhone",
     "title_2_ipad": "één iPad",
+    "title_2_duo": "één iPhone Duo",
     "lede": "Voeg je tweede account in seconden toe en houd werk en privé gescheiden.",
     "cta": "Download in de App Store",
     "how": "Bekijk hoe het werkt",
@@ -75,7 +76,8 @@
         "img": "lock",
         "title": "Vergrendel met Face ID of je toegangscode",
         "text": "Alleen jij kunt de app en je chats openen. Kies of de app direct wordt vergrendeld of pas na een paar minuten.",
-        "alt": "Vergrendelscherm met de tekst Dual Messenger+ Vergrendeld en de knop Gebruik Face ID"
+        "alt": "Vergrendelscherm met de tekst Dual Messenger+ Vergrendeld en de knop Gebruik Face ID",
+        "alt_duo": "Vergrendelscherm met cijfertoetsen en de tekst Voer je toegangscode in"
       },
       {
         "img": "notes",

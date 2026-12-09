@@ -27,6 +27,7 @@
     "title_1": "Zwei WhatsApp-Konten,",
     "title_2": "ein iPhone",
     "title_2_ipad": "ein iPad",
+    "title_2_duo": "ein iPhone Duo",
     "lede": "Füge dein zweites Konto in Sekunden hinzu und halte Arbeit und Privates getrennt.",
     "cta": "Laden im App Store",
     "how": "So funktioniert’s",
@@ -75,7 +76,8 @@
         "img": "lock",
         "title": "Sperren mit Face ID oder deinem Code",
         "text": "Nur du kannst die App und deine Chats öffnen. Wähle, ob sie sofort oder erst nach ein paar Minuten gesperrt wird.",
-        "alt": "Sperrbildschirm mit dem Text „Dual Messenger+ gesperrt“ und dem Button „Face ID verwenden“"
+        "alt": "Sperrbildschirm mit dem Text „Dual Messenger+ gesperrt“ und dem Button „Face ID verwenden“",
+        "alt_duo": "Sperrbildschirm mit dem Text „Geben Sie Ihren Passcode ein“ und einem Ziffernblock"
       },
       {
         "img": "notes",

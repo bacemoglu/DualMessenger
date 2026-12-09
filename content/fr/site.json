@@ -27,6 +27,7 @@
     "title_1": "Deux comptes WhatsApp,",
     "title_2": "un seul iPhone",
     "title_2_ipad": "un seul iPad",
+    "title_2_duo": "un seul iPhone Duo",
     "lede": "Ajoutez votre second compte en quelques secondes et séparez vos conversations pro et perso.",
     "cta": "Télécharger dans l’App Store",
     "how": "Voir comment ça marche",
@@ -75,7 +76,8 @@
         "img": "lock",
         "title": "Verrouillez avec Face ID ou votre code",
         "text": "Vous seul pouvez ouvrir l’app et vos conversations. Choisissez un verrouillage immédiat ou au bout de quelques minutes.",
-        "alt": "Écran de verrouillage indiquant Dual Messenger+ Verrouillé, avec le bouton Utiliser Face ID"
+        "alt": "Écran de verrouillage indiquant Dual Messenger+ Verrouillé, avec le bouton Utiliser Face ID",
+        "alt_duo": "Écran de verrouillage indiquant Entrez votre code d’accès, avec un pavé numérique"
       },
       {
         "img": "notes",
