@@ -39,9 +39,18 @@
     "lede": "A lock for your chats and a few everyday tools, built into the same app.",
     "items": [
       {
+        "img": "status",
+        "badge": "New",
+        "wide": true,
+        "title": "Make a status that stands out",
+        "text": "Start from a template or a blank status. Choose a font and a background, even one of your photos, and add a sticker. Save it to Photos or share it to your WhatsApp status.",
+        "alt": "New Status screen with a green status that says Good morning and Have a lovely day, with a cat sticker holding a cup of coffee"
+      },
+      {
         "img": "direct",
         "badge": "New",
         "wide": true,
+        "flip": true,
         "title": "Message any number, now or later",
         "text": "Type a number and a message. The number isn’t saved to your contacts. Open the chat now, or pick a time and get a reminder that opens it with your message ready.",
         "alt": "Direct Chat screen with a phone number, a message and the Later option set to a date and time"
@@ -50,7 +59,6 @@
         "img": "sticker",
         "badge": "New",
         "wide": true,
-        "flip": true,
         "title": "Turn your photos into stickers",
         "text": "Pick a photo and the background is removed for you. Add text if you like and use your stickers in WhatsApp. Ready-made packs are there too.",
         "alt": "New Sticker screen with a photo of a dog turned into a sticker that says Good boy!"
@@ -59,6 +67,7 @@
         "img": "funny",
         "badge": "New",
         "wide": true,
+        "flip": true,
         "title": "Turn your voice into 10 funny voices",
         "text": "Record up to 30 seconds, then hear it as a robot, a chipmunk, a ghost and more. Share the one you like as an audio file.",
         "alt": "Funny Voices screen with a recording and voice buttons such as Chipmunk, Monster, Robot and Alien"
@@ -67,7 +76,6 @@
         "img": "translate",
         "badge": "New",
         "wide": true,
-        "flip": true,
         "title": "Read in your language, reply in theirs",
         "text": "Paste a message to read it in your language, then write your reply and copy it in theirs. Everything is translated on your device.",
         "alt": "Translate screen with a message in Spanish translated into English, and a reply translated back into Spanish"

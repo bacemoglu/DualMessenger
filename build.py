@@ -73,6 +73,12 @@ def glue_names(text):
     return text.replace('Face ID', 'Face ID').replace('Touch ID', 'Touch ID')
 
 
+def glue_prefixes(text):
+    """Hebrew: a one-letter prefix joined with a hyphen to a name or a number (ב-WhatsApp, ל-iPad, ב-14) never ends
+    a line on its own; a word joiner after the hyphen keeps the two together (browsers break after a hyphen)."""
+    return re.sub(r'(?<=[\u05D0-\u05EA])-(?=[^\s\u2060])', '-\u2060', text)
+
+
 def deep_map(value, fn):
     if isinstance(value, dict): return {k: deep_map(v, fn) for k, v in value.items()}
     if isinstance(value, list): return [deep_map(v, fn) for v in value]
@@ -83,6 +89,8 @@ def strings(code):
     t = deep_map(json.loads(read('content', code, 'site.json')), glue_names)
     if code in RTL_MARK_LANGS:
         app = t['app']; t = deep_map(t, keep_plus_right); t['app'] = app
+    if code == 'he':                      # page text only: titles and descriptions for search engines stay as written
+        meta = t['meta']; t = deep_map(t, glue_prefixes); t['meta'] = meta
     return t
 
 
@@ -98,6 +106,8 @@ def legal_html(code, name, prefix, toc_title, privacy_url):
     src = glue_names(read('content', code, name + '.md').replace('{{privacy_url}}', privacy_url))
     if code in RTL_MARK_LANGS:
         src = keep_plus_right(src)
+    if code == 'he':
+        src = glue_prefixes(src)
     md = markdown.Markdown(extensions=['md_in_html', 'toc', 'smarty', 'sane_lists'],
                            extension_configs={'toc': {'title': toc_title, 'toc_depth': '2-2', 'slugify': slug},
                                               'smarty': {'smart_quotes': code == 'en', 'smart_dashes': code == 'en', 'smart_ellipses': True}},

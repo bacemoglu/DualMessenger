@@ -39,9 +39,18 @@
     "lede": "Een slot op je chats en een paar handige tools voor elke dag, ingebouwd in dezelfde app.",
     "items": [
       {
+        "img": "status",
+        "badge": "Nieuw",
+        "wide": true,
+        "title": "Maak een status die opvalt",
+        "text": "Begin met een sjabloon of een lege status. Kies een lettertype en een achtergrond, gerust ook een eigen foto, en voeg een sticker toe. Sla het resultaat op in Foto’s of deel het als WhatsApp-status.",
+        "alt": "Het scherm Nieuwe status met een groene status met de tekst Goedemorgen en Fijne dag en een sticker van een kat met een kop koffie"
+      },
+      {
         "img": "direct",
         "badge": "Nieuw",
         "wide": true,
+        "flip": true,
         "title": "Chat met elk nummer, nu of later",
         "text": "Typ een nummer en een bericht. Het nummer wordt niet in je contacten opgeslagen. Open de chat meteen, of kies een tijdstip en krijg een herinnering die de chat opent met je bericht al klaar.",
         "alt": "Het scherm Directe chat met een telefoonnummer, een bericht en de optie Later met een datum en tijd"
@@ -50,7 +59,6 @@
         "img": "sticker",
         "badge": "Nieuw",
         "wide": true,
-        "flip": true,
         "title": "Maak stickers van je foto’s",
         "text": "Kies een foto en de achtergrond wordt voor je verwijderd. Voeg als je wilt tekst toe en gebruik je stickers in WhatsApp. Kant-en-klare pakketten zijn er ook.",
         "alt": "Het scherm Nieuwe sticker met een foto van een hond die een sticker met tekst is geworden"
@@ -59,6 +67,7 @@
         "img": "funny",
         "badge": "Nieuw",
         "wide": true,
+        "flip": true,
         "title": "Maak van je stem 10 grappige stemmen",
         "text": "Neem tot 30 seconden op en hoor jezelf daarna als robot, eekhoorn, spook en meer. Deel de versie die je leuk vindt als audiobestand.",
         "alt": "Het scherm Grappige stemmen met een opname en stemknoppen zoals Eekhoorn, Monster, Robot en Alien"
@@ -67,7 +76,6 @@
         "img": "translate",
         "badge": "Nieuw",
         "wide": true,
-        "flip": true,
         "title": "Lees in je eigen taal, antwoord in die van hen",
         "text": "Plak een bericht om het in je eigen taal te lezen, schrijf dan je antwoord en kopieer het in hun taal. Alles wordt op je apparaat vertaald.",
         "alt": "Het scherm Vertalen met een bericht en een antwoord, elk met de vertaling erbij"

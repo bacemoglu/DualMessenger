@@ -39,9 +39,18 @@
     "lede": "Um bloqueio para as suas conversas e algumas ferramentas para o dia a dia, tudo na mesma app.",
     "items": [
       {
+        "img": "status",
+        "badge": "Novo",
+        "wide": true,
+        "title": "Crie um estado que se destaque",
+        "text": "Comece com um modelo ou com um estado em branco. Escolha a letra e o fundo, até uma das suas fotografias, e adicione um sticker. Guarde o resultado em Fotografias ou partilhe-o no seu estado do WhatsApp.",
+        "alt": "Ecrã Novo estado com um estado verde com o texto Bom dia e Tenham um ótimo dia e um sticker de um gato com uma chávena de café"
+      },
+      {
         "img": "direct",
         "badge": "Novo",
         "wide": true,
+        "flip": true,
         "title": "Escreva a qualquer número, agora ou mais tarde",
         "text": "Introduza um número e uma mensagem. O número não é guardado nos seus contactos. Abra a conversa de imediato, ou escolha uma hora e receba um lembrete que a abre com a mensagem pronta.",
         "alt": "Ecrã Conversa direta com um número de telefone, uma mensagem e a opção Mais tarde com data e hora"
@@ -50,7 +59,6 @@
         "img": "sticker",
         "badge": "Novo",
         "wide": true,
-        "flip": true,
         "title": "Transforme as suas fotos em stickers",
         "text": "Escolha uma fotografia e o fundo é removido automaticamente. Adicione texto, se quiser, e use os seus stickers no WhatsApp. Também há pacotes já prontos.",
         "alt": "Ecrã Novo autocolante com a fotografia de um cão transformada num sticker com texto"
@@ -59,6 +67,7 @@
         "img": "funny",
         "badge": "Novo",
         "wide": true,
+        "flip": true,
         "title": "Transforme a sua voz em 10 vozes divertidas",
         "text": "Grave até 30 segundos e ouça-se como robô, esquilo, fantasma e muito mais. Partilhe a que mais gostar como ficheiro de áudio.",
         "alt": "Ecrã Vozes divertidas com uma gravação e botões de vozes como Esquilo, Monstro, Robô e Extraterrestre"
@@ -67,7 +76,6 @@
         "img": "translate",
         "badge": "Novo",
         "wide": true,
-        "flip": true,
         "title": "Leia no seu idioma, responda no deles",
         "text": "Cole uma mensagem para a ler no seu idioma e, depois, escreva a resposta e copie-a no idioma deles. Tudo é traduzido no seu dispositivo.",
         "alt": "Ecrã Traduzir com uma mensagem e uma resposta, cada uma com a respetiva tradução"

@@ -39,9 +39,18 @@
     "lede": "Eine Sperre für deine Chats und ein paar praktische Helfer für den Alltag, direkt in derselben App.",
     "items": [
       {
+        "img": "status",
+        "badge": "Neu",
+        "wide": true,
+        "title": "Erstelle einen Status, der auffällt",
+        "text": "Starte mit einer Vorlage oder einem leeren Status. Wähle Schrift und Hintergrund, gern auch eines deiner Fotos, und füge einen Sticker hinzu. Speichere das Ergebnis in Fotos oder teile es als WhatsApp-Status.",
+        "alt": "Bildschirm „Neuer Status“ mit einem grünen Status, auf dem „Guten Morgen“ und „Hab einen schönen Tag“ steht, und einem Sticker mit einer Katze, die eine Tasse Kaffee hält"
+      },
+      {
         "img": "direct",
         "badge": "Neu",
         "wide": true,
+        "flip": true,
         "title": "Chatte mit jeder Nummer, jetzt oder später",
         "text": "Gib eine Nummer und eine Nachricht ein. Die Nummer wird nicht in deinen Kontakten gespeichert. Öffne den Chat sofort oder wähle einen Zeitpunkt und erhalte eine Erinnerung, die ihn mit deiner fertigen Nachricht öffnet.",
         "alt": "Bildschirm „Direktchat“ mit einer Telefonnummer, einer Nachricht und der Option „Später“ mit Datum und Uhrzeit"
@@ -50,7 +59,6 @@
         "img": "sticker",
         "badge": "Neu",
         "wide": true,
-        "flip": true,
         "title": "Mach aus deinen Fotos eigene Sticker",
         "text": "Wähle ein Foto und der Hintergrund wird für dich entfernt. Füge bei Bedarf Text hinzu und nutze deine Sticker in WhatsApp. Fertige Sticker-Pakete gibt es auch.",
         "alt": "Bildschirm „Neuer Aufkleber“ mit einem Hundefoto, das zu einem Sticker mit Text geworden ist"
@@ -59,6 +67,7 @@
         "img": "funny",
         "badge": "Neu",
         "wide": true,
+        "flip": true,
         "title": "Mach aus deiner Stimme 10 lustige Stimmen",
         "text": "Nimm bis zu 30 Sekunden auf und hör dich dann als Roboter, Streifenhörnchen, Geist und mehr. Teile die Stimme, die dir gefällt, als Audiodatei.",
         "alt": "Bildschirm „Lustige Stimmen“ mit einer Aufnahme und Tasten für Stimmen wie Streifenhörnchen, Monster, Roboter und Alien"
@@ -67,7 +76,6 @@
         "img": "translate",
         "badge": "Neu",
         "wide": true,
-        "flip": true,
         "title": "Lies in deiner Sprache, antworte in ihrer",
         "text": "Füge eine Nachricht ein, um sie in deiner Sprache zu lesen. Schreib dann deine Antwort und kopiere sie in ihrer Sprache. Alles wird auf deinem Gerät übersetzt.",
         "alt": "Bildschirm „Übersetzen“ mit einer Nachricht und einer Antwort, jeweils mit Übersetzung"

@@ -39,9 +39,18 @@
     "lede": "Un blocco per le tue chat e qualche strumento per tutti i giorni, nella stessa app.",
     "items": [
       {
+        "img": "status",
+        "badge": "Novità",
+        "wide": true,
+        "title": "Crea uno stato che si faccia notare",
+        "text": "Parti da un modello o da uno stato vuoto. Scegli il font e lo sfondo, anche una delle tue foto, e aggiungi uno sticker. Salva il risultato in Foto o condividilo nel tuo stato di WhatsApp.",
+        "alt": "Schermata Nuovo stato con uno stato verde con la scritta Buongiorno e Buona giornata e uno sticker di un gatto con una tazza di caffè"
+      },
+      {
         "img": "direct",
         "badge": "Novità",
         "wide": true,
+        "flip": true,
         "title": "Scrivi a qualsiasi numero, adesso o più tardi",
         "text": "Inserisci un numero e un messaggio. Il numero non viene salvato nei tuoi contatti. Apri subito la chat, oppure scegli un orario e ricevi un promemoria che la apre con il messaggio già pronto.",
         "alt": "Schermata Chat diretta con un numero di telefono, un messaggio e l’opzione Più tardi con data e ora"
@@ -50,7 +59,6 @@
         "img": "sticker",
         "badge": "Novità",
         "wide": true,
-        "flip": true,
         "title": "Trasforma le tue foto in sticker",
         "text": "Scegli una foto e lo sfondo viene rimosso per te. Aggiungi del testo se vuoi e usa i tuoi sticker su WhatsApp. Ci sono anche pacchetti già pronti.",
         "alt": "Schermata Nuovo adesivo con la foto di un cane trasformata in uno sticker con testo"
@@ -59,6 +67,7 @@
         "img": "funny",
         "badge": "Novità",
         "wide": true,
+        "flip": true,
         "title": "Trasforma la tua voce in 10 voci divertenti",
         "text": "Registra fino a 30 secondi, poi riascoltati come robot, scoiattolo, fantasma e altro ancora. Condividi quella che preferisci come file audio.",
         "alt": "Schermata Voci divertenti con una registrazione e pulsanti delle voci come Scoiattolo, Mostro, Robot e Alieno"
@@ -67,7 +76,6 @@
         "img": "translate",
         "badge": "Novità",
         "wide": true,
-        "flip": true,
         "title": "Leggi nella tua lingua, rispondi nella loro",
         "text": "Incolla un messaggio per leggerlo nella tua lingua, poi scrivi la risposta e copiala nella loro. Tutto viene tradotto sul tuo dispositivo.",
         "alt": "Schermata Traduci con un messaggio e una risposta, ciascuno con la sua traduzione"

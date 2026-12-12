@@ -39,9 +39,18 @@
     "lede": "Un bloqueo para tus chats y unas cuantas herramientas para el día a día, todo en la misma app.",
     "items": [
       {
+        "img": "status",
+        "badge": "Nuevo",
+        "wide": true,
+        "title": "Crea un estado que destaque",
+        "text": "Empieza con una plantilla o con un estado en blanco. Elige la fuente y el fondo, incluso una de tus fotos, y añade un sticker. Guarda el resultado en Fotos o compártelo en tu estado de WhatsApp.",
+        "alt": "Pantalla Nuevo estado con un estado verde con el texto Buenos días y Que tengas un gran día, y un sticker de un gato con una taza de café"
+      },
+      {
         "img": "direct",
         "badge": "Nuevo",
         "wide": true,
+        "flip": true,
         "title": "Escribe a cualquier número, ahora o más tarde",
         "text": "Escribe un número y un mensaje. El número no se guarda en tus contactos. Abre el chat ahora o elige una hora y recibe un aviso que lo abre con tu mensaje listo.",
         "alt": "Pantalla Chat directo con un número de teléfono, un mensaje y la opción Más tarde con fecha y hora"
@@ -50,7 +59,6 @@
         "img": "sticker",
         "badge": "Nuevo",
         "wide": true,
-        "flip": true,
         "title": "Convierte tus fotos en stickers",
         "text": "Elige una foto y el fondo se elimina solo. Añade texto si quieres y usa tus stickers en WhatsApp. También hay paquetes ya preparados.",
         "alt": "Pantalla Nueva pegatina con la foto de un perro convertida en un sticker con texto"
@@ -59,6 +67,7 @@
         "img": "funny",
         "badge": "Nuevo",
         "wide": true,
+        "flip": true,
         "title": "Convierte tu voz en 10 voces divertidas",
         "text": "Graba hasta 30 segundos y escúchate como un robot, una ardilla, un fantasma y más. Comparte la que más te guste como archivo de audio.",
         "alt": "Pantalla Voces divertidas con una grabación y botones de voz como Ardilla, Monstruo, Robot y Alienígena"
@@ -67,7 +76,6 @@
         "img": "translate",
         "badge": "Nuevo",
         "wide": true,
-        "flip": true,
         "title": "Lee en tu idioma, responde en el suyo",
         "text": "Pega un mensaje para leerlo en tu idioma; luego escribe tu respuesta y cópiala en el suyo. Todo se traduce en tu dispositivo.",
         "alt": "Pantalla Traducir con un mensaje y una respuesta, cada uno con su traducción"

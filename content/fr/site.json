@@ -39,9 +39,18 @@
     "lede": "Un verrou pour vos conversations et quelques outils du quotidien, réunis dans la même app.",
     "items": [
       {
+        "img": "status",
+        "badge": "Nouveau",
+        "wide": true,
+        "title": "Créez un statut qui se démarque",
+        "text": "Partez d’un modèle ou d’un statut vierge. Choisissez une police et un arrière-plan, même l’une de vos photos, et ajoutez un sticker. Enregistrez le résultat dans Photos ou partagez-le dans votre statut WhatsApp.",
+        "alt": "Écran Nouveau statut avec un statut vert indiquant Bonjour et Passez une belle journée, et un sticker de chat tenant une tasse de café"
+      },
+      {
         "img": "direct",
         "badge": "Nouveau",
         "wide": true,
+        "flip": true,
         "title": "Écrivez à un numéro, maintenant ou plus tard",
         "text": "Saisissez un numéro et un message. Le numéro n’est pas enregistré dans vos contacts. Ouvrez la discussion tout de suite, ou choisissez une heure et recevez un rappel qui l’ouvre avec votre message prêt.",
         "alt": "Écran Discussion directe avec un numéro de téléphone, un message et l’option Plus tard réglée sur une date et une heure"
@@ -50,7 +59,6 @@
         "img": "sticker",
         "badge": "Nouveau",
         "wide": true,
-        "flip": true,
         "title": "Transformez vos photos en stickers",
         "text": "Choisissez une photo et l’arrière-plan est retiré pour vous. Ajoutez du texte si vous le souhaitez et utilisez vos stickers sur WhatsApp. Des packs prêts à l’emploi sont également proposés.",
         "alt": "Écran Nouvel autocollant avec la photo d’un chien transformée en sticker avec un texte"
@@ -59,6 +67,7 @@
         "img": "funny",
         "badge": "Nouveau",
         "wide": true,
+        "flip": true,
         "title": "Transformez votre voix en 10 voix amusantes",
         "text": "Enregistrez jusqu’à 30 secondes, puis écoutez-vous en robot, en écureuil, en fantôme et plus encore. Partagez celle qui vous plaît sous forme de fichier audio.",
         "alt": "Écran Voix amusantes avec un enregistrement et des boutons de voix comme Écureuil, Monstre, Robot et Extraterrestre"
@@ -67,7 +76,6 @@
         "img": "translate",
         "badge": "Nouveau",
         "wide": true,
-        "flip": true,
         "title": "Lisez dans votre langue, répondez dans la leur",
         "text": "Collez un message pour le lire dans votre langue, puis écrivez votre réponse et copiez-la dans la leur. Tout est traduit sur votre appareil.",
         "alt": "Écran Traduire avec un message et une réponse, chacun accompagné de sa traduction"
