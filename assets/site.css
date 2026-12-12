@@ -179,6 +179,9 @@ h3 { font: 600 1.25rem var(--font-body); line-height: var(--lh-h3); letter-spaci
 .section-paper { background: var(--paper); }
 .section-head { max-width: 40rem; margin-bottom: clamp(32px, 5vw, 56px); }
 .section-head p { margin-top: 14px; color: var(--moss); font-size: 1.125rem; text-wrap: pretty; }
+/* the first section heading under the centred hero ("More than a second account") is centred as well */
+.section-head-center { margin-inline: auto; text-align: center; }
+.section-head-center p { text-wrap: balance; }
 
 .feature-grid { display: grid; gap: 44px 56px; }
 .feature { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: clamp(18px, 4.5vw, 36px); }
