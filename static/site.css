@@ -219,12 +219,26 @@ h3 { font: 600 1.25rem var(--font-body); line-height: var(--lh-h3); letter-spaci
 .faq dt { font: 600 1.125rem var(--font-body); line-height: max(1.35, var(--lh-h3)); letter-spacing: var(--track-ui); }
 .faq dd { margin-top: 8px; color: var(--moss); }
 
-.closing-grid { display: grid; gap: 36px; }
-.closing p { margin-top: 12px; color: var(--moss); font-size: 1.125rem; }
-.closing .btn { margin-top: 24px; }
-.contact { padding-top: 32px; border-top: 1px solid var(--line); }
+/* closing: a green card in the spirit of the App Store share card, the app icon tilted out of its far corner; contact below.
+   Right-to-left pages mirror the card: icon in the left corner, tilted the other way. */
+.cta-card { position: relative; overflow: hidden; isolation: isolate; border-radius: 28px; color: var(--ink);
+  padding: clamp(32px, 5.5vw, 72px); padding-bottom: min(70vw, 330px);
+  background: radial-gradient(90% 120% at 0% 100%, rgba(255, 255, 255, 0.16), rgba(255, 255, 255, 0) 60%),
+              linear-gradient(150deg, #53914D 0%, #5A9E53 40%, #74C06C 100%); }
+[dir="rtl"] .cta-card { background: radial-gradient(90% 120% at 100% 100%, rgba(255, 255, 255, 0.16), rgba(255, 255, 255, 0) 60%),
+              linear-gradient(210deg, #53914D 0%, #5A9E53 40%, #74C06C 100%); }
+.cta-copy { position: relative; z-index: 1; max-width: 34rem; }
+.cta-card h2 { font-size: clamp(2.125rem, 4.6vw, 3.5rem); }
+.cta-card p { margin-top: 14px; color: var(--ink); font-size: 1.1875rem; font-weight: 500; text-wrap: balance; }
+:lang(ja) .cta-card p, :lang(zh) .cta-card p { word-break: auto-phrase; }
+.cta-card .btn { margin-top: 28px; }
+.cta-icon { position: absolute; z-index: 0; inset-inline-end: -14%; bottom: -15%; width: min(78vw, 430px); height: auto;
+  border-radius: 22.37%; transform: rotate(-20deg);
+  box-shadow: 0 28px 60px rgba(9, 40, 20, 0.34), 0 0 0 1px rgba(255, 255, 255, 0.35); }
+[dir="rtl"] .cta-icon { transform: rotate(20deg); }
+.contact { max-width: 36rem; margin-top: clamp(36px, 5vw, 56px); }
 .contact h2 { font-size: 1.5rem; letter-spacing: var(--track-h3); }
-.contact p { font-size: 1rem; }
+.contact p { margin-top: 12px; color: var(--moss); font-size: 1rem; }
 .mail { display: inline-flex; align-items: center; min-height: 44px; margin-top: 6px; color: var(--ink); font: 600 1.1875rem/1.2 var(--font-body); letter-spacing: -0.01em; overflow-wrap: anywhere; }
 
 /* ---------- footer ---------- */
@@ -306,8 +320,8 @@ h3 { font: 600 1.25rem var(--font-body); line-height: var(--lh-h3); letter-spaci
   .hero-grid { grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr); gap: 48px; }
   .hero-art .phone { --w: 300px; }
   .faq { grid-template-columns: 1fr 1fr; }
-  .closing-grid { grid-template-columns: 1.25fr 0.75fr; gap: 64px; align-items: start; }
-  .contact { padding-block: 4px; padding-inline: 56px 0; border-top: 0; border-inline-start: 1px solid var(--line); }
+  .cta-card { display: flex; align-items: center; min-height: 400px; padding-bottom: clamp(32px, 5.5vw, 72px); }
+  .cta-icon { width: clamp(300px, 36vw, 470px); inset-inline-end: -3%; bottom: -34%; }
 }
 @media (min-width: 1040px) {
   .feature-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 64px 36px; }

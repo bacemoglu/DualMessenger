@@ -166,11 +166,15 @@
 </section>
 
 <section class="section closing" id="{{ ids.contact }}">
-  <div class="wrap closing-grid">
-    <div>
-      <h2>{{ t.closing.title }}</h2>
-      <p>{{ t.closing.text }}</p>
-      <a class="btn" href="{{ u.store }}">{{ t.closing.cta }}</a>
+  <div class="wrap">
+    {#- green card in the spirit of the App Store share card: the app icon tilts out of its far corner; contact sits below #}
+    <div class="cta-card">
+      <div class="cta-copy">
+        <h2>{{ t.closing.title }}</h2>
+        <p>{{ t.closing.text }}</p>
+        <a class="btn" href="{{ u.store }}">{{ t.closing.cta }}</a>
+      </div>
+      <img class="cta-icon" src="{{ u.assets }}img/cta-icon.svg" alt="" width="1536" height="1536" loading="lazy" decoding="async">
     </div>
     <div class="contact">
       <h2>{{ t.closing.contact_title }}</h2>
