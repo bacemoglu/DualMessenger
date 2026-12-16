@@ -43,6 +43,7 @@ Certaines fonctionnalités de l’app nécessitent un abonnement Premium. Nous p
 - Vous pouvez gérer ou résilier votre abonnement à tout moment dans les réglages de votre compte App Store. Après la résiliation, vous conservez l’accès jusqu’à la fin de la période déjà payée.
 - Supprimer l’app ne résilie pas votre abonnement.
 - Les achats sont traités par Apple, et les remboursements sont gérés par Apple selon ses propres règles. Vous pouvez demander un remboursement sur [reportaproblem.apple.com](https://reportaproblem.apple.com).
+- Lorsque vous demandez un remboursement à Apple, Apple peut nous demander des informations sur votre achat et sur la façon dont vous avez utilisé l’app. En utilisant l’app et en effectuant des achats intégrés, vous acceptez que nous puissions partager ces informations avec Apple, uniquement pour permettre à Apple de statuer sur votre demande de remboursement.
 - Si le prix de votre abonnement change, vous en serez informé à l’avance et pourrez résilier avant l’application du nouveau prix.
 - Si vous réinstallez l’app ou changez d’appareil, utilisez Restaurer les achats dans l’app pour récupérer votre abonnement.
 

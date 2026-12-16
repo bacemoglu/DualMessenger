@@ -43,6 +43,7 @@ Algunas funciones de la app requieren una suscripción Premium. Ofrecemos planes
 - Puedes gestionar o cancelar tu suscripción en cualquier momento en los ajustes de tu cuenta de App Store. Después de cancelar, conservas el acceso hasta el final del periodo que ya has pagado.
 - Eliminar la app no cancela tu suscripción.
 - Las compras las procesa Apple, y los reembolsos los gestiona Apple según sus propias normas. Puedes solicitar un reembolso en [reportaproblem.apple.com](https://reportaproblem.apple.com).
+- Cuando le pides un reembolso a Apple, Apple puede pedirnos información sobre tu compra y sobre cómo has usado la app. Al usar la app y realizar compras dentro de la app, aceptas que podamos compartir esta información con Apple, únicamente para que Apple pueda decidir sobre tu solicitud de reembolso.
 - Si cambia el precio de tu suscripción, se te avisará con antelación y podrás cancelar antes de que se aplique el nuevo precio.
 - Si reinstalas la app o cambias de dispositivo, usa Restaurar compras en la app para recuperar tu suscripción.
 

@@ -60,7 +60,7 @@ Du kannst jede dieser Berechtigungen ablehnen oder sie später in der iOS-App �
 
 ## 4. Dienste anderer Unternehmen
 
-**Apple: Käufe.** Abos werden mit deinem Apple Account gekauft. Apple wickelt die Zahlung ab, daher erhalten wir niemals deine Karten- oder Rechnungsdaten. Apple stellt uns Verkaufsstatistiken zur Verfügung, die dich nicht identifizieren.
+**Apple: Käufe.** Abos werden mit deinem Apple Account gekauft. Apple wickelt die Zahlung ab, daher erhalten wir niemals deine Karten- oder Rechnungsdaten. Apple stellt uns Verkaufsstatistiken zur Verfügung, die dich nicht identifizieren. Wenn du bei Apple eine Rückerstattung beantragst, kann Apple uns um Informationen zu deinem Kauf bitten, etwa ob er dir bereitgestellt wurde. Wir senden diese Informationen über RevenueCat an Apple, und zwar nur, damit Apple über deinen Rückerstattungsantrag entscheiden kann.
 
 **Apple: Spracherkennung.** „Sprache in Text“ nutzt die in iOS integrierte Spracherkennung. Je nach Gerät und Sprache kann Apple das Audio auf deinem Gerät oder auf seinen Servern verarbeiten. Wir erhalten weder das Audio noch den Text. Es gilt die [Datenschutzrichtlinie](https://www.apple.com/legal/privacy/) von Apple.
 

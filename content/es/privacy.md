@@ -60,7 +60,7 @@ Puedes rechazar cualquiera de ellos o desactivarlo más adelante en la app Ajust
 
 ## 4. Servicios de otras empresas
 
-**Apple: compras.** Las suscripciones se compran con tu cuenta de Apple. Apple procesa el pago, así que nunca recibimos los datos de tu tarjeta ni de facturación. Apple nos facilita estadísticas de ventas que no te identifican.
+**Apple: compras.** Las suscripciones se compran con tu cuenta de Apple. Apple procesa el pago, así que nunca recibimos los datos de tu tarjeta ni de facturación. Apple nos facilita estadísticas de ventas que no te identifican. Si le pides un reembolso a Apple, Apple puede pedirnos información sobre tu compra, por ejemplo, si se te entregó. Enviamos esta información a Apple a través de RevenueCat, únicamente para que Apple pueda decidir sobre tu solicitud de reembolso.
 
 **Apple: reconocimiento de voz.** Voz a texto usa el reconocimiento de voz integrado en iOS. Según tu dispositivo y tu idioma, Apple puede procesar el audio en tu dispositivo o en sus servidores. Nosotros no recibimos ni el audio ni el texto. Se aplica la [política de privacidad](https://www.apple.com/legal/privacy/) de Apple.
 

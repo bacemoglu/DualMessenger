@@ -60,7 +60,7 @@ You can refuse any of these, or turn them off later in the iOS Settings app. The
 
 ## 4. Services from other companies
 
-**Apple: purchases.** Subscriptions are bought with your Apple Account. Apple processes the payment, so we never receive your card or billing details. Apple gives us sales statistics that do not identify you.
+**Apple: purchases.** Subscriptions are bought with your Apple Account. Apple processes the payment, so we never receive your card or billing details. Apple gives us sales statistics that do not identify you. If you ask Apple for a refund, Apple may ask us for information about your purchase, such as whether it was delivered to you. We send this information to Apple through RevenueCat, only so that Apple can decide on your refund request.
 
 **Apple: speech recognition.** Voice To Text uses the speech recognition built into iOS. Depending on your device and language, Apple may process the audio on your device or on its servers. We do not receive the audio or the text. Apple's [privacy policy](https://www.apple.com/legal/privacy/) applies.
 

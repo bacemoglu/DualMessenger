@@ -43,6 +43,7 @@ Beberapa fitur aplikasi memerlukan langganan Premium. Kami menawarkan paket ming
 - Anda bisa mengelola atau membatalkan langganan kapan saja di pengaturan akun App Store Anda. Setelah membatalkan, Anda tetap memiliki akses sampai akhir periode yang sudah Anda bayar.
 - Menghapus aplikasi tidak membatalkan langganan Anda.
 - Pembelian diproses oleh Apple, dan pengembalian dana ditangani oleh Apple menurut aturannya sendiri. Anda bisa meminta pengembalian dana di [reportaproblem.apple.com](https://reportaproblem.apple.com).
+- Saat Anda meminta pengembalian dana kepada Apple, Apple dapat meminta informasi dari kami tentang pembelian Anda dan cara Anda menggunakan aplikasi. Dengan menggunakan aplikasi dan melakukan pembelian dalam aplikasi, Anda setuju bahwa kami dapat membagikan informasi ini kepada Apple, hanya agar Apple dapat memutuskan permintaan pengembalian dana Anda.
 - Jika harga langganan Anda berubah, Anda akan diberi tahu sebelumnya dan bisa membatalkan sebelum harga baru berlaku.
 - Jika Anda menginstal ulang aplikasi atau berganti perangkat, gunakan Pulihkan Pembelian di aplikasi untuk mendapatkan kembali langganan Anda.
 

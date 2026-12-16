@@ -43,6 +43,7 @@ Uygulamanın bazı özellikleri için Premium abonelik gerekir. Haftalık, aylı
 - Aboneliğinizi App Store hesap ayarlarınızdan istediğiniz zaman yönetebilir veya iptal edebilirsiniz. İptal ettikten sonra, ücretini ödediğiniz dönemin sonuna kadar erişiminiz sürer.
 - Uygulamayı silmek aboneliğinizi iptal etmez.
 - Satın alma işlemlerini Apple gerçekleştirir; iadeler de Apple’ın kendi kurallarına göre Apple tarafından yürütülür. İade talebinde [reportaproblem.apple.com](https://reportaproblem.apple.com) adresinden bulunabilirsiniz.
+- Apple’dan iade talep ettiğinizde Apple, satın alma işleminiz ve uygulamayı nasıl kullandığınız hakkında bizden bilgi isteyebilir. Uygulamayı kullanarak ve uygulama içi satın alma yaparak, bu bilgileri yalnızca Apple’ın iade talebiniz hakkında karar verebilmesi için Apple ile paylaşabileceğimizi kabul edersiniz.
 - Aboneliğinizin fiyatı değişirse size önceden bildirilir ve yeni fiyat geçerli olmadan önce iptal edebilirsiniz.
 - Uygulamayı yeniden yüklerseniz veya cihaz değiştirirseniz aboneliğinizi geri almak için uygulamadaki Satın Alımları Geri Yükle seçeneğini kullanın.
 

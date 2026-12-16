@@ -43,6 +43,7 @@ Für einige Funktionen der App brauchst du ein Premium-Abo. Wir bieten wöchentl
 - Du kannst dein Abo jederzeit in deinen Accounteinstellungen im App Store verwalten oder kündigen. Nach der Kündigung behältst du den Zugriff bis zum Ende des Zeitraums, für den du bezahlt hast.
 - Wenn du die App löschst, wird dein Abo dadurch nicht gekündigt.
 - Käufe werden von Apple abgewickelt, und Rückerstattungen bearbeitet Apple nach seinen eigenen Regeln. Eine Rückerstattung kannst du unter [reportaproblem.apple.com](https://reportaproblem.apple.com) beantragen.
+- Wenn du bei Apple eine Rückerstattung beantragst, kann Apple uns um Informationen zu deinem Kauf und dazu bitten, wie du die App genutzt hast. Indem du die App nutzt und In-App-Käufe tätigst, bist du damit einverstanden, dass wir diese Informationen an Apple weitergeben dürfen, und zwar nur, damit Apple über deinen Rückerstattungsantrag entscheiden kann.
 - Wenn sich der Preis deines Abos ändert, wirst du vorab informiert und kannst kündigen, bevor der neue Preis gilt.
 - Wenn du die App neu installierst oder das Gerät wechselst, nutze in der App „Käufe wiederherstellen“, um dein Abo zurückzubekommen.
 

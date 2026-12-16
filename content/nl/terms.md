@@ -43,6 +43,7 @@ Voor sommige functies van de app heb je een Premium-abonnement nodig. We bieden 
 - Je kunt je abonnement op elk moment beheren of opzeggen via je accountinstellingen in de App Store. Nadat je hebt opgezegd, houd je toegang tot het einde van de periode waarvoor je hebt betaald.
 - Als je de app verwijdert, wordt je abonnement niet opgezegd.
 - Aankopen worden verwerkt door Apple, en Apple handelt restituties af volgens zijn eigen regels. Je kunt een restitutie aanvragen op [reportaproblem.apple.com](https://reportaproblem.apple.com).
+- Als je Apple om een restitutie vraagt, kan Apple ons om informatie vragen over je aankoop en over hoe je de app hebt gebruikt. Door de app te gebruiken en in-app-aankopen te doen, ga je ermee akkoord dat wij deze informatie met Apple mogen delen, uitsluitend zodat Apple over je restitutieverzoek kan beslissen.
 - Als de prijs van je abonnement verandert, krijg je dat vooraf te horen en kun je opzeggen voordat de nieuwe prijs ingaat.
 - Als je de app opnieuw installeert of van apparaat wisselt, herstel je je aankopen in de app om je abonnement terug te krijgen.
 

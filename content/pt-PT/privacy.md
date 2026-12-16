@@ -60,7 +60,7 @@ Pode recusar qualquer uma delas ou desativá-la mais tarde na app Definições d
 
 ## 4. Serviços de outras empresas
 
-**Apple: compras.** As subscrições são compradas com a sua conta Apple. A Apple processa o pagamento, pelo que nunca recebemos os dados do seu cartão nem de faturação. A Apple fornece-nos estatísticas de vendas que não revelam a sua identidade.
+**Apple: compras.** As subscrições são compradas com a sua conta Apple. A Apple processa o pagamento, pelo que nunca recebemos os dados do seu cartão nem de faturação. A Apple fornece-nos estatísticas de vendas que não revelam a sua identidade. Se pedir um reembolso à Apple, a Apple pode pedir-nos informações sobre a sua compra, por exemplo, se lhe foi entregue. Enviamos estas informações à Apple através do RevenueCat, apenas para que a Apple possa decidir sobre o seu pedido de reembolso.
 
 **Apple: reconhecimento de voz.** O Voz para texto usa o reconhecimento de voz integrado no iOS. Consoante o seu dispositivo e idioma, a Apple pode processar o áudio no seu dispositivo ou nos servidores dela. Não recebemos nem o áudio nem o texto. Aplica-se a [política de privacidade](https://www.apple.com/legal/privacy/) da Apple.
 

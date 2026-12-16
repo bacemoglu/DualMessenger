@@ -43,6 +43,7 @@ Some features of the app need a Premium subscription. We offer weekly, monthly a
 - You can manage or cancel your subscription at any time in your App Store account settings. After you cancel, you keep access until the end of the period you have paid for.
 - Deleting the app does not cancel your subscription.
 - Purchases are processed by Apple, and refunds are handled by Apple under its own rules. You can ask for a refund at [reportaproblem.apple.com](https://reportaproblem.apple.com).
+- When you ask Apple for a refund, Apple may ask us for information about your purchase and how you have used the app. By using the app and making in-app purchases, you agree that we may share this information with Apple, only so that Apple can decide on your refund request.
 - If the price of your subscription changes, you will be told in advance and can cancel before the new price applies.
 - If you reinstall the app or change device, use Restore Purchases in the app to get your subscription back.
 

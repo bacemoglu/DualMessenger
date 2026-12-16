@@ -60,7 +60,7 @@ Puoi negare ciascuna di queste autorizzazioni o disattivarla in seguito nell’a
 
 ## 4. Servizi di altre aziende
 
-**Apple: acquisti.** Gli abbonamenti si acquistano con il tuo Apple Account. Il pagamento è gestito da Apple, quindi noi non riceviamo mai i dati della tua carta o di fatturazione. Apple ci fornisce statistiche di vendita che non ti identificano.
+**Apple: acquisti.** Gli abbonamenti si acquistano con il tuo Apple Account. Il pagamento è gestito da Apple, quindi noi non riceviamo mai i dati della tua carta o di fatturazione. Apple ci fornisce statistiche di vendita che non ti identificano. Se chiedi un rimborso ad Apple, Apple può chiederci informazioni sul tuo acquisto, ad esempio se ti è stato consegnato. Inviamo queste informazioni ad Apple tramite RevenueCat, solo per consentire ad Apple di decidere sulla tua richiesta di rimborso.
 
 **Apple: riconoscimento vocale.** Da Voce a Testo usa il riconoscimento vocale integrato in iOS. A seconda del dispositivo e della lingua, Apple può elaborare l’audio sul tuo dispositivo o sui propri server. Noi non riceviamo né l’audio né il testo. Si applica l’[informativa sulla privacy](https://www.apple.com/legal/privacy/) di Apple.
 

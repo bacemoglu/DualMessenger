@@ -60,7 +60,7 @@ Anda bisa menolak izin mana pun, atau mematikannya nanti di app Pengaturan iOS. 
 
 ## 4. Layanan dari perusahaan lain
 
-**Apple: pembelian.** Langganan dibeli dengan Akun Apple Anda. Apple memproses pembayarannya, sehingga kami tidak pernah menerima detail kartu atau penagihan Anda. Apple memberi kami statistik penjualan yang tidak mengidentifikasi Anda.
+**Apple: pembelian.** Langganan dibeli dengan Akun Apple Anda. Apple memproses pembayarannya, sehingga kami tidak pernah menerima detail kartu atau penagihan Anda. Apple memberi kami statistik penjualan yang tidak mengidentifikasi Anda. Jika Anda meminta pengembalian dana kepada Apple, Apple dapat meminta informasi dari kami tentang pembelian Anda, misalnya apakah pembelian tersebut sudah Anda terima. Kami mengirimkan informasi ini kepada Apple melalui RevenueCat, hanya agar Apple dapat memutuskan permintaan pengembalian dana Anda.
 
 **Apple: pengenalan ucapan.** Suara ke Teks menggunakan pengenalan ucapan bawaan iOS. Bergantung pada perangkat dan bahasa Anda, Apple dapat memproses audio di perangkat Anda atau di servernya. Kami tidak menerima audio maupun teksnya. [Kebijakan privasi](https://www.apple.com/legal/privacy/) Apple berlaku.
 

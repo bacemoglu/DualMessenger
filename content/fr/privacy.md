@@ -60,7 +60,7 @@ Vous pouvez refuser chacune de ces autorisations, ou la désactiver plus tard da
 
 ## 4. Services d’autres sociétés
 
-**Apple : achats.** Les abonnements s’achètent avec votre compte Apple. Apple traite le paiement ; nous ne recevons donc jamais vos coordonnées bancaires ni vos informations de facturation. Apple nous fournit des statistiques de vente qui ne permettent pas de vous identifier.
+**Apple : achats.** Les abonnements s’achètent avec votre compte Apple. Apple traite le paiement ; nous ne recevons donc jamais vos coordonnées bancaires ni vos informations de facturation. Apple nous fournit des statistiques de vente qui ne permettent pas de vous identifier. Si vous demandez un remboursement à Apple, Apple peut nous demander des informations sur votre achat, par exemple s’il vous a bien été fourni. Nous transmettons ces informations à Apple via RevenueCat, uniquement pour permettre à Apple de statuer sur votre demande de remboursement.
 
 **Apple : reconnaissance vocale.** Voix en texte utilise la reconnaissance vocale intégrée à iOS. Selon votre appareil et votre langue, Apple peut traiter l’audio sur votre appareil ou sur ses serveurs. Nous ne recevons ni l’audio ni le texte. La [politique de confidentialité](https://www.apple.com/legal/privacy/) d’Apple s’applique.
 

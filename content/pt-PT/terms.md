@@ -43,6 +43,7 @@ Algumas funcionalidades da app requerem uma subscrição Premium. Oferecemos pla
 - Pode gerir ou cancelar a sua subscrição em qualquer altura nas definições da sua conta da App Store. Depois de cancelar, mantém o acesso até ao fim do período que já pagou.
 - Apagar a app não cancela a sua subscrição.
 - As compras são processadas pela Apple, e os reembolsos são tratados pela Apple de acordo com as regras dela. Pode pedir um reembolso em [reportaproblem.apple.com](https://reportaproblem.apple.com).
+- Quando pede um reembolso à Apple, a Apple pode pedir-nos informações sobre a sua compra e sobre a forma como utilizou a app. Ao utilizar a app e fazer compras na app, aceita que possamos partilhar estas informações com a Apple, apenas para que a Apple possa decidir sobre o seu pedido de reembolso.
 - Se o preço da sua subscrição mudar, receberá um aviso com antecedência e poderá cancelar antes de o novo preço se aplicar.
 - Se reinstalar a app ou mudar de dispositivo, use Restaurar compras na app para recuperar a sua subscrição.
 

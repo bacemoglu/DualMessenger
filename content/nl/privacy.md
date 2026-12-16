@@ -60,7 +60,7 @@ Je kunt elk van deze toestemmingen weigeren of later uitschakelen in de app Inst
 
 ## 4. Diensten van andere bedrijven
 
-**Apple: aankopen.** Abonnementen koop je met je Apple Account. Apple verwerkt de betaling, dus wij ontvangen nooit je kaart- of factuurgegevens. Apple geeft ons verkoopstatistieken die niet naar jou te herleiden zijn.
+**Apple: aankopen.** Abonnementen koop je met je Apple Account. Apple verwerkt de betaling, dus wij ontvangen nooit je kaart- of factuurgegevens. Apple geeft ons verkoopstatistieken die niet naar jou te herleiden zijn. Als je Apple om een restitutie vraagt, kan Apple ons om informatie over je aankoop vragen, bijvoorbeeld of die aan je is geleverd. Wij sturen deze informatie via RevenueCat naar Apple, uitsluitend zodat Apple over je restitutieverzoek kan beslissen.
 
 **Apple: spraakherkenning.** Transcriptie gebruikt de spraakherkenning die in iOS is ingebouwd. Afhankelijk van je apparaat en taal kan Apple de audio op je apparaat of op zijn servers verwerken. Wij ontvangen de audio en de tekst niet. Hiervoor geldt het [privacybeleid](https://www.apple.com/legal/privacy/) van Apple.
 

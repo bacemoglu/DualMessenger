@@ -60,7 +60,7 @@ Bunların herhangi birini reddedebilir ya da daha sonra iOS’in Ayarlar uygulam
 
 ## 4. Diğer şirketlerin hizmetleri
 
-**Apple: satın almalar.** Abonelikler Apple Hesabınızla satın alınır. Ödemeyi Apple işler; bu nedenle kart veya fatura bilgileriniz bize hiç ulaşmaz. Apple bize, kimliğinizi belli etmeyen satış istatistikleri verir.
+**Apple: satın almalar.** Abonelikler Apple Hesabınızla satın alınır. Ödemeyi Apple işler; bu nedenle kart veya fatura bilgileriniz bize hiç ulaşmaz. Apple bize, kimliğinizi belli etmeyen satış istatistikleri verir. Apple’dan iade talep ederseniz Apple bizden, satın alımınızın size teslim edilip edilmediği gibi bilgiler isteyebilir. Bu bilgileri RevenueCat aracılığıyla ve yalnızca Apple’ın iade talebiniz hakkında karar verebilmesi için Apple’a iletiriz.
 
 **Apple: konuşma tanıma.** Sesten Metne, iOS’te yerleşik olan konuşma tanımayı kullanır. Cihazınıza ve dilinize bağlı olarak Apple, sesi cihazınızda veya kendi sunucularında işleyebilir. Ses de metin de bize ulaşmaz. Apple’ın [gizlilik politikası](https://www.apple.com/legal/privacy/) geçerlidir.
 

@@ -43,6 +43,7 @@ Alcune funzioni dell’app richiedono un abbonamento Premium. Offriamo piani set
 - Puoi gestire o annullare l’abbonamento in qualsiasi momento dalle impostazioni del tuo account App Store. Dopo l’annullamento, mantieni l’accesso fino alla fine del periodo che hai già pagato.
 - Eliminare l’app non annulla l’abbonamento.
 - Gli acquisti sono elaborati da Apple, e i rimborsi sono gestiti da Apple secondo le sue regole. Puoi chiedere un rimborso su [reportaproblem.apple.com](https://reportaproblem.apple.com).
+- Quando chiedi un rimborso ad Apple, Apple può chiederci informazioni sul tuo acquisto e su come hai usato l’app. Usando l’app ed effettuando acquisti in-app, accetti che possiamo condividere queste informazioni con Apple, solo per consentire ad Apple di decidere sulla tua richiesta di rimborso.
 - Se il prezzo del tuo abbonamento cambia, ti verrà comunicato in anticipo e potrai annullare prima che si applichi il nuovo prezzo.
 - Se reinstalli l’app o cambi dispositivo, usa Ripristina acquisti nell’app per riavere il tuo abbonamento.
 
