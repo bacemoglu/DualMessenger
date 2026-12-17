@@ -28,6 +28,8 @@ Sebagian besar hal yang ditangani aplikasi tidak pernah keluar dari iPhone atau 
 
 **Pesan terjadwal.** Pesan yang Anda jadwalkan di Chat Langsung disimpan di perangkat Anda hingga waktu yang Anda pilih, dan pengingatnya dijadwalkan oleh perangkat itu sendiri. Pesan baru terkirim saat Anda sendiri mengirimkannya di chat.
 
+**Widget dan Aktivitas Langsung.** Widget dan Aktivitas Langsung menampilkan hal-hal yang sudah ada di aplikasi, seperti pengingat, catatan, dan pesan terjadwal Anda. Informasi ini tetap ada di perangkat Anda dan tidak dikirim ke kami.
+
 **Rekaman suara dan transkripsi.** Audio yang Anda rekam atau impor, beserta teks yang dibuat darinya, disimpan di perangkat Anda.
 
 **Suara Lucu.** Rekaman Anda diubah menjadi suara pilihan Anda di perangkat Anda. Rekaman tidak dikirim ke kami dan hanya keluar dari perangkat Anda jika Anda membagikannya.
@@ -35,6 +37,8 @@ Sebagian besar hal yang ditangani aplikasi tidak pernah keluar dari iPhone atau 
 **Terjemahkan.** Teks yang Anda tempel atau tulis di Terjemahkan diterjemahkan di perangkat Anda oleh fitur terjemahan bawaan iOS. Saat pertama kali memakai suatu bahasa, iOS mungkin meminta Anda mengunduhnya. Teks tidak dikirim ke kami maupun ke Apple.
 
 **Stiker.** Saat Anda mengubah foto menjadi stiker, latar belakangnya dihapus di perangkat Anda. Stiker Anda disimpan di aplikasi dan baru dikirim ke WhatsApp saat Anda menambahkan paket stiker ke sana.
+
+**Pembuat Status.** Status yang Anda buat di Pembuat Status diproses di perangkat Anda. Status hanya keluar dari perangkat Anda jika Anda menyimpannya ke perpustakaan foto atau membagikannya.
 
 **Bot obrolan AI.** Bot ini menggunakan model bahasa yang disimpan di perangkat Anda. Pertanyaan Anda dan jawabannya diproses di perangkat dan tidak dikirim kepada kami atau siapa pun.
 

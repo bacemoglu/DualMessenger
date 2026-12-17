@@ -28,6 +28,8 @@ Phần lớn những gì ứng dụng xử lý không bao giờ rời khỏi iPh
 
 **Tin nhắn đã lên lịch.** Tin nhắn bạn lên lịch trong Trò chuyện trực tiếp được lưu trên thiết bị của bạn cho đến thời điểm bạn đã chọn, và lời nhắc của nó do chính thiết bị lên lịch. Tin nhắn chỉ được gửi khi chính bạn gửi nó trong cuộc trò chuyện.
 
+**Tiện ích và Hoạt động trực tiếp.** Tiện ích và Hoạt động trực tiếp hiển thị những nội dung đã có sẵn trong ứng dụng, chẳng hạn như lời nhắc, ghi chú và tin nhắn đã lên lịch của bạn. Thông tin này ở lại trên thiết bị của bạn và không được gửi cho chúng tôi.
+
 **Bản ghi âm và bản chép lời.** Âm thanh bạn ghi hoặc nhập vào, cùng văn bản được tạo từ đó, đều được lưu trên thiết bị của bạn.
 
 **Giọng vui nhộn.** Bản ghi âm của bạn được biến thành giọng bạn chọn ngay trên thiết bị. Nó không được gửi cho chúng tôi và chỉ rời khỏi thiết bị khi bạn chia sẻ.
@@ -35,6 +37,8 @@ Phần lớn những gì ứng dụng xử lý không bao giờ rời khỏi iPh
 **Dịch.** Văn bản bạn dán hoặc viết trong Dịch được dịch ngay trên thiết bị bằng tính năng dịch có sẵn trong iOS. Lần đầu bạn dùng một ngôn ngữ, iOS có thể đề nghị tải ngôn ngữ đó về. Văn bản không được gửi cho chúng tôi hay cho Apple.
 
 **Nhãn dán.** Khi bạn biến một tấm ảnh thành nhãn dán, nền được xóa ngay trên thiết bị của bạn. Nhãn dán của bạn được lưu trong ứng dụng và chỉ đến WhatsApp khi bạn thêm một gói nhãn dán vào đó.
+
+**Tạo trạng thái.** Các trạng thái bạn làm trong Tạo trạng thái được tạo ngay trên thiết bị. Một trạng thái chỉ rời khỏi thiết bị khi bạn lưu nó vào thư viện ảnh hoặc chia sẻ.
 
 **Bot trò chuyện AI.** Bot dùng một mô hình ngôn ngữ được lưu trên thiết bị của bạn. Câu hỏi của bạn và câu trả lời của bot được xử lý trên thiết bị và không được gửi cho chúng tôi hay bất kỳ ai khác.
 

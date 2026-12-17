@@ -28,6 +28,8 @@ Het meeste van wat de app verwerkt, verlaat je iPhone of iPad nooit.
 
 **Ingeplande berichten.** Een bericht dat je in Directe chat inplant, wordt tot het gekozen tijdstip op je apparaat bewaard, en de herinnering wordt door het apparaat zelf ingepland. Het bericht wordt pas verstuurd als je het zelf in de chat verstuurt.
 
+**Widgets en Live Activities.** Widgets en Live Activities tonen dingen die al in de app staan, zoals je herinneringen, notities en ingeplande berichten. Deze informatie blijft op je apparaat en gaat niet naar ons.
+
 **Spraakopnames en transcripties.** Audio die je opneemt of importeert, en de tekst die daarvan wordt gemaakt, worden op je apparaat bewaard.
 
 **Grappige stemmen.** Je opname wordt op je apparaat omgezet in de stem die je kiest. Er gaat niets naar ons, en de opname verlaat je apparaat alleen als je die deelt.
@@ -35,6 +37,8 @@ Het meeste van wat de app verwerkt, verlaat je iPhone of iPad nooit.
 **Vertalen.** Tekst die je in Vertalen plakt of typt, wordt op je apparaat vertaald door de vertaalfunctie van iOS. De eerste keer dat je een taal gebruikt, kan iOS vragen om die te downloaden. De tekst gaat niet naar ons en ook niet naar Apple.
 
 **Stickers.** Als je van een foto een sticker maakt, wordt de achtergrond op je apparaat verwijderd. Je stickers worden in de app bewaard en gaan pas naar WhatsApp als je een stickerpakket toevoegt.
+
+**Statusmaker.** Statussen die je in Statusmaker maakt, ontstaan op je apparaat. Een status verlaat je apparaat alleen als je die in je fotobibliotheek bewaart of deelt.
 
 **AI-chatbot.** De bot gebruikt een taalmodel dat op je apparaat is opgeslagen. Je vragen en de antwoorden van de bot worden op het apparaat verwerkt en worden niet naar ons of naar iemand anders gestuurd.
 

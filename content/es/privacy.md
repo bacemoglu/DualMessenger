@@ -28,6 +28,8 @@ La mayor parte de lo que gestiona la app nunca sale de tu iPhone o iPad.
 
 **Mensajes programados.** Un mensaje que programas en Chat directo se guarda en tu dispositivo hasta la hora que elegiste, y su aviso lo programa el propio dispositivo. El mensaje solo se envía cuando lo envías tú desde el chat.
 
+**Widgets y Actividades en directo.** Los widgets y las Actividades en directo muestran cosas que ya están en la app, como tus recordatorios, notas y mensajes programados. Esta información se queda en tu dispositivo y no se nos envía.
+
 **Grabaciones de voz y transcripciones.** El audio que grabas o importas, y el texto que se crea a partir de él, se guardan en tu dispositivo.
 
 **Voces divertidas.** Tu grabación se transforma en la voz que eliges en tu dispositivo. No se nos envía, y solo sale de tu dispositivo si la compartes.
@@ -35,6 +37,8 @@ La mayor parte de lo que gestiona la app nunca sale de tu iPhone o iPad.
 **Traducir.** El texto que pegas o escribes en Traducir se traduce en tu dispositivo con la traducción integrada en iOS. La primera vez que usas un idioma, iOS puede pedirte que lo descargues. El texto no se envía ni a nosotros ni a Apple.
 
 **Stickers.** Cuando conviertes una foto en sticker, el fondo se elimina en tu dispositivo. Tus stickers se guardan en la app y solo llegan a WhatsApp cuando añades un paquete de stickers.
+
+**Creador de estados.** Los estados que haces en Creador de estados se crean en tu dispositivo. Un estado solo sale de tu dispositivo cuando lo guardas en tu fototeca o lo compartes.
 
 **Chat bot de IA.** El bot usa un modelo de lenguaje almacenado en tu dispositivo. Tus preguntas y sus respuestas se procesan en el dispositivo y no se envían ni a nosotros ni a nadie más.
 

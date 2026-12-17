@@ -28,6 +28,8 @@ Cea mai mare parte din ce procesează aplicația nu părăsește niciodată iPho
 
 **Mesaje programate.** Un mesaj pe care îl programezi în Chat direct este salvat pe dispozitivul tău până la ora aleasă, iar mementoul lui este programat chiar de dispozitiv. Mesajul este trimis numai când îl trimiți chiar tu în conversație.
 
+**Widgeturi și Activități live.** Widgeturile și Activitățile live afișează lucruri care sunt deja în aplicație, cum ar fi mementourile, notițele și mesajele tale programate. Aceste informații rămân pe dispozitivul tău și nu ne sunt trimise.
+
 **Înregistrări vocale și transcrieri.** Sunetul pe care îl înregistrezi sau îl imporți și textul creat din el sunt salvate pe dispozitivul tău.
 
 **Voci amuzante.** Înregistrarea ta este transformată în vocea aleasă pe dispozitivul tău. Nu ne este trimisă și părăsește dispozitivul doar dacă o partajezi.
@@ -35,6 +37,8 @@ Cea mai mare parte din ce procesează aplicația nu părăsește niciodată iPho
 **Traducere.** Textul pe care îl lipești sau îl scrii în Traducere este tradus pe dispozitivul tău de funcția de traducere integrată în iOS. Prima dată când folosești o limbă, iOS îți poate cere să o descarci. Textul nu este trimis nici nouă, nici către Apple.
 
 **Stickere.** Când transformi o fotografie într-un sticker, fundalul este eliminat pe dispozitivul tău. Stickerele tale sunt salvate în aplicație și ajung în WhatsApp doar când adaugi un pachet de stickere în el.
+
+**Creare stare.** Stările pe care le creezi în Creare stare sunt realizate pe dispozitivul tău. O stare părăsește dispozitivul doar când o salvezi în biblioteca foto sau o partajezi.
 
 **Chatbot AI.** Botul folosește un model de limbaj stocat pe dispozitivul tău. Întrebările tale și răspunsurile lui sunt procesate pe dispozitiv și nu sunt trimise nici nouă, nici altcuiva.
 
