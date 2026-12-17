@@ -41,9 +41,18 @@
     "lede": "O blocare pentru conversațiile tale și câteva instrumente de zi cu zi, în aceeași aplicație.",
     "items": [
       {
+        "img": "widgets",
+        "badge": "Nou",
+        "wide": true,
+        "title": "Widgeturi pentru ecranul principal",
+        "text": "Deschide oricare cont cu o atingere, scrie unui număr, vezi mementourile de azi și notițele tale. Scurtăturile către conturi și Chat direct încap și pe ecranul de blocare, și în centrul de control.",
+        "alt": "Ecranul principal cu widgeturi Dual Messenger+: Contul 1 și Contul 2, Scrie unui număr, mementourile de azi cu 2 din 3 finalizate și o notiță despre planurile de weekend"
+      },
+      {
         "img": "status",
         "badge": "Nou",
         "wide": true,
+        "flip": true,
         "title": "Creează o stare care iese în evidență",
         "text": "Pornește de la un șablon sau de la o stare goală. Alege un font și un fundal, chiar și una dintre fotografiile tale, și adaugă un sticker. Salveaz-o în Poze sau partajeaz-o în starea ta WhatsApp.",
         "alt": "Ecranul Stare nouă cu o stare verde pe care scrie Bună dimineața și O zi minunată, cu un sticker cu o pisică ce ține o ceașcă de cafea"
@@ -52,7 +61,6 @@
         "img": "direct",
         "badge": "Nou",
         "wide": true,
-        "flip": true,
         "title": "Scrie oricărui număr, acum sau mai târziu",
         "text": "Introdu un număr și un mesaj. Numărul nu se salvează în contactele tale. Deschide conversația acum sau alege o oră și primești un memento care o deschide cu mesajul pregătit.",
         "alt": "Ecranul Chat direct cu un număr de telefon, un mesaj și opțiunea Mai târziu setată la o dată și o oră"
@@ -61,6 +69,7 @@
         "img": "sticker",
         "badge": "Nou",
         "wide": true,
+        "flip": true,
         "title": "Transformă-ți fotografiile în stickere",
         "text": "Alege o fotografie, iar fundalul este eliminat pentru tine. Adaugă text dacă vrei și folosește-ți stickerele în WhatsApp. Ai și pachete gata făcute.",
         "alt": "Ecranul Sticker nou cu fotografia unui câine transformată într-un sticker pe care scrie Good boy!"
@@ -69,8 +78,7 @@
         "img": "funny",
         "badge": "Nou",
         "wide": true,
-        "flip": true,
-        "title": "Transformă-ți vocea în 10 voci amuzante",
+        "title": "Transformă-ți vocea în 20 de voci amuzante",
         "text": "Înregistrează până la 30 de secunde, apoi ascult-o ca robot, veveriță, fantomă și nu numai. Partajează-o pe cea care îți place ca fișier audio.",
         "alt": "Ecranul Voci amuzante cu o înregistrare și butoane de voci precum Veveriță, Monstru, Robot și Extraterestru"
       },
@@ -78,6 +86,7 @@
         "img": "translate",
         "badge": "Nou",
         "wide": true,
+        "flip": true,
         "title": "Citește în limba ta, răspunde în a lor",
         "text": "Lipește un mesaj ca să-l citești în limba ta, apoi scrie răspunsul și copiază-l în limba lor. Totul se traduce pe dispozitivul tău.",
         "alt": "Ecranul Traducere cu un mesaj și un răspuns, fiecare cu traducerea lui"

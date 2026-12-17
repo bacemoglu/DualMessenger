@@ -41,9 +41,18 @@
     "lede": "Khóa cho các cuộc trò chuyện và vài công cụ hằng ngày, có sẵn trong cùng một ứng dụng.",
     "items": [
       {
+        "img": "widgets",
+        "badge": "Mới",
+        "wide": true,
+        "title": "Tiện ích cho Màn hình chính",
+        "text": "Mở tài khoản bất kỳ chỉ với một lần chạm, nhắn tới một số, xem lời nhắc hôm nay và ghi chú của bạn. Lối tắt tới các tài khoản và Trò chuyện trực tiếp cũng có thể đặt trên Màn hình khóa và trong Trung tâm điều khiển.",
+        "alt": "Màn hình chính với các tiện ích Dual Messenger+: Tài khoản 1 và Tài khoản 2, Nhắn tới một số, lời nhắc hôm nay đã xong 2/3 và một ghi chú về kế hoạch cuối tuần"
+      },
+      {
         "img": "status",
         "badge": "Mới",
         "wide": true,
+        "flip": true,
         "title": "Tạo trạng thái thật nổi bật",
         "text": "Bắt đầu từ một mẫu hoặc trạng thái trống. Chọn phông chữ và nền, kể cả một tấm ảnh của bạn, rồi thêm nhãn dán. Lưu vào Ảnh hoặc chia sẻ lên trạng thái WhatsApp của bạn.",
         "alt": "Màn hình Trạng thái mới với một trạng thái màu xanh lá ghi Chào buổi sáng và Chúc một ngày tốt lành, kèm nhãn dán chú mèo cầm tách cà phê"
@@ -52,7 +61,6 @@
         "img": "direct",
         "badge": "Mới",
         "wide": true,
-        "flip": true,
         "title": "Nhắn tới bất kỳ số nào, ngay hoặc sau",
         "text": "Nhập số điện thoại và tin nhắn. Số này không được lưu vào danh bạ. Mở cuộc trò chuyện ngay, hoặc chọn thời gian và nhận lời nhắc mở cuộc trò chuyện với tin nhắn đã sẵn sàng.",
         "alt": "Màn hình Trò chuyện trực tiếp với một số điện thoại, một tin nhắn và tùy chọn Hẹn giờ đã đặt ngày giờ"
@@ -61,6 +69,7 @@
         "img": "sticker",
         "badge": "Mới",
         "wide": true,
+        "flip": true,
         "title": "Biến ảnh của bạn thành nhãn dán",
         "text": "Chọn một tấm ảnh và nền sẽ được xóa giúp bạn. Thêm chữ nếu muốn và dùng nhãn dán của bạn trong WhatsApp. Ứng dụng cũng có sẵn các gói nhãn dán.",
         "alt": "Màn hình Nhãn dán mới với ảnh một chú chó được biến thành nhãn dán có dòng chữ Good boy!"
@@ -69,8 +78,7 @@
         "img": "funny",
         "badge": "Mới",
         "wide": true,
-        "flip": true,
-        "title": "Biến giọng bạn thành 10 giọng vui nhộn",
+        "title": "Biến giọng bạn thành 20 giọng vui nhộn",
         "text": "Ghi âm tối đa 30 giây, rồi nghe lại thành giọng rô-bốt, sóc chuột, bóng ma và nhiều giọng khác. Chia sẻ giọng bạn thích dưới dạng tệp âm thanh.",
         "alt": "Màn hình Giọng vui nhộn với một bản ghi âm và các nút giọng như Sóc chuột, Quái vật, Rô-bốt và Người ngoài hành tinh"
       },
@@ -78,6 +86,7 @@
         "img": "translate",
         "badge": "Mới",
         "wide": true,
+        "flip": true,
         "title": "Đọc bằng ngôn ngữ của bạn, trả lời bằng ngôn ngữ của họ",
         "text": "Dán tin nhắn để đọc bằng ngôn ngữ của bạn, rồi viết câu trả lời và sao chép bằng ngôn ngữ của họ. Mọi thứ đều được dịch ngay trên thiết bị của bạn.",
         "alt": "Màn hình Dịch với một tin nhắn và một câu trả lời, mỗi cái kèm bản dịch"
