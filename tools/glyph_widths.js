@@ -1,4 +1,4 @@
-// Writes tools/inter-display-700-em.json: the advance width, in em, of each Latin and Cyrillic character in the
+// Writes tools/inter-display-700-em.json: the advance width, in em, of each Latin, Vietnamese, Romanian and Cyrillic character in the
 // headline font (Inter Display Bold, the site's own font files), without letter spacing. build.py uses it to size the
 // home page headline on phones so that each of its two lines fits the column.
 // Run against a local build (python3 -m http.server --directory dist 8790):
@@ -12,6 +12,8 @@ const path = require('path');
   for (let c = 0x20; c < 0x7f; c++) chars += String.fromCharCode(c);
   for (let c = 0xa0; c < 0x180; c++) chars += String.fromCharCode(c);
   for (let c = 0x400; c < 0x460; c++) chars += String.fromCharCode(c);
+  chars += 'ƠơƯưȘșȚț';
+  for (let c = 0x1ea0; c < 0x1efa; c++) chars += String.fromCharCode(c);
   chars += '‘’“”–—…‹›«»„';
   const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome' });
   const p = await b.newPage();
@@ -23,7 +25,7 @@ const path = require('path');
     probe.style.cssText = `position:absolute;visibility:hidden;white-space:pre;font-weight:700;font-size:1000px;letter-spacing:0;font-family:${family}`;
     document.body.appendChild(probe);
     probe.textContent = chars; await document.fonts.ready;
-    await Promise.all([document.fonts.load(`700 1000px ${family}`, 'Aa'), document.fonts.load(`700 1000px ${family}`, 'Жж')]);
+    await Promise.all([document.fonts.load(`700 1000px ${family}`, 'Aa'), document.fonts.load(`700 1000px ${family}`, 'Жж'), document.fonts.load(`700 1000px ${family}`, 'ơưșạ')]);
     const out = {};
     for (const ch of chars) { probe.textContent = ch; out[ch] = +(probe.getBoundingClientRect().width / 1000).toFixed(4); }
     probe.remove();

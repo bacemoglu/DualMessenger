@@ -71,7 +71,7 @@
   var m = {{ hint_map | tojson }}, here = {{ t.lang | tojson }};
   function key(c) {
     c = String(c).toLowerCase(); var p = c.split('-')[0];
-    if (p === 'zh') return (c.indexOf('hant') > -1 || /-(tw|hk|mo)$/.test(c)) ? null : 'zh-Hans';
+    if (p === 'zh') return (c.indexOf('hant') > -1 || /-(tw|hk|mo)$/.test(c)) ? 'zh-Hant' : 'zh-Hans';
     if (p === 'pt') return 'pt-PT';
     if (p === 'iw') return 'he';
     if (p === 'in') return 'id';

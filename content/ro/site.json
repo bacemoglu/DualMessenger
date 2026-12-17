@@ -1,0 +1,224 @@
+{
+  "lang": "ro",
+  "dir": "ltr",
+  "app": "Dual Messenger+",
+  "meta": {
+    "home_title": "Dual Messenger+ – Două conturi WhatsApp pe iPhone și iPad",
+    "home_description": "Folosește al doilea cont WhatsApp pe iPhone-ul sau iPad-ul pe care îl ai deja. Blocare a aplicației cu Face ID, mesaje vocale transformate în text, voci amuzante, un bot AI care rulează pe dispozitiv, notițe și mementouri.",
+    "privacy_title": "Politica de confidențialitate",
+    "privacy_description": "Cum gestionează Dual Messenger+ datele tale: fără cont, fără reclame, fără instrumente de urmărire, iar ce creezi rămâne pe dispozitivul tău.",
+    "terms_title": "Termeni de utilizare",
+    "terms_description": "Termenii de utilizare a aplicației și a site-ului Dual Messenger+, inclusiv abonamentele.",
+    "notfound_title": "Pagina nu a fost găsită",
+    "notfound_text": "Această pagină nu există sau a fost mutată.",
+    "notfound_link": "Mergi la pagina principală"
+  },
+  "nav": {
+    "label": "Principal",
+    "features": "Funcții",
+    "how": "Cum funcționează",
+    "privacy": "Confidențialitate",
+    "terms": "Termeni",
+    "contact": "Contact",
+    "get_app": "Descarcă",
+    "skip": "Salt la conținut"
+  },
+  "hero": {
+    "proof_num": "12 milioane+",
+    "proof_sub": "de descărcări",
+    "title_1": "Două conturi WhatsApp,",
+    "title_2": "un singur iPhone",
+    "title_2_ipad": "un singur iPad",
+    "title_2_duo": "un singur iPhone Duo",
+    "lede": "Adaugă al doilea cont în câteva secunde și ține separat conversațiile de serviciu și cele personale.",
+    "cta": "Descarcă din App Store",
+    "how": "Vezi cum funcționează",
+    "fine": "Se descarcă gratuit. Pentru iPhone, iPad și iPhone Duo.",
+    "alt": "Ecranul de start al Dual Messenger+ cu butonul Conectează-te"
+  },
+  "features": {
+    "title": "Mai mult decât un al doilea cont",
+    "lede": "O blocare pentru conversațiile tale și câteva instrumente de zi cu zi, în aceeași aplicație.",
+    "items": [
+      {
+        "img": "status",
+        "badge": "Nou",
+        "wide": true,
+        "title": "Creează o stare care iese în evidență",
+        "text": "Pornește de la un șablon sau de la o stare goală. Alege un font și un fundal, chiar și una dintre fotografiile tale, și adaugă un sticker. Salveaz-o în Poze sau partajeaz-o în starea ta WhatsApp.",
+        "alt": "Ecranul Stare nouă cu o stare verde pe care scrie Bună dimineața și O zi minunată, cu un sticker cu o pisică ce ține o ceașcă de cafea"
+      },
+      {
+        "img": "direct",
+        "badge": "Nou",
+        "wide": true,
+        "flip": true,
+        "title": "Scrie oricărui număr, acum sau mai târziu",
+        "text": "Introdu un număr și un mesaj. Numărul nu se salvează în contactele tale. Deschide conversația acum sau alege o oră și primești un memento care o deschide cu mesajul pregătit.",
+        "alt": "Ecranul Chat direct cu un număr de telefon, un mesaj și opțiunea Mai târziu setată la o dată și o oră"
+      },
+      {
+        "img": "sticker",
+        "badge": "Nou",
+        "wide": true,
+        "title": "Transformă-ți fotografiile în stickere",
+        "text": "Alege o fotografie, iar fundalul este eliminat pentru tine. Adaugă text dacă vrei și folosește-ți stickerele în WhatsApp. Ai și pachete gata făcute.",
+        "alt": "Ecranul Sticker nou cu fotografia unui câine transformată într-un sticker pe care scrie Good boy!"
+      },
+      {
+        "img": "funny",
+        "badge": "Nou",
+        "wide": true,
+        "flip": true,
+        "title": "Transformă-ți vocea în 10 voci amuzante",
+        "text": "Înregistrează până la 30 de secunde, apoi ascult-o ca robot, veveriță, fantomă și nu numai. Partajează-o pe cea care îți place ca fișier audio.",
+        "alt": "Ecranul Voci amuzante cu o înregistrare și butoane de voci precum Veveriță, Monstru, Robot și Extraterestru"
+      },
+      {
+        "img": "translate",
+        "badge": "Nou",
+        "wide": true,
+        "title": "Citește în limba ta, răspunde în a lor",
+        "text": "Lipește un mesaj ca să-l citești în limba ta, apoi scrie răspunsul și copiază-l în limba lor. Totul se traduce pe dispozitivul tău.",
+        "alt": "Ecranul Traducere cu un mesaj și un răspuns, fiecare cu traducerea lui"
+      },
+      {
+        "img": "lock",
+        "title": "Blocheaz-o cu Face ID sau cu codul de acces",
+        "text": "Doar tu poți deschide aplicația și conversațiile. Alege dacă se blochează imediat sau după câteva minute.",
+        "alt": "Ecran de blocare pe care scrie Dual Messenger+ este blocat, cu butonul Folosește Face ID",
+        "alt_duo": "Ecran de blocare pe care scrie Introdu codul de acces, cu o tastatură numerică"
+      },
+      {
+        "img": "notes",
+        "title": "Notițe și mementouri lângă conversațiile tale",
+        "text": "Notează lucruri, găsește-le prin căutare și primește o notificare când un memento devine scadent.",
+        "alt": "Ecranul Notițe cu o listă de notițe, precum o listă de cumpărături, notițe de la o ședință și idei de cadouri"
+      },
+      {
+        "img": "voice",
+        "title": "Mesaje vocale, transformate în text",
+        "text": "Transcrie mesaje vocale și fișiere audio în limba ta, apoi copiază textul oriunde.",
+        "alt": "Ecranul Voce în text cu trei notițe vocale și transcrierile lor"
+      },
+      {
+        "img": "bot",
+        "title": "Un bot AI care rulează pe dispozitivul tău",
+        "text": "Pune întrebări rapide, chiar și offline. Conversațiile tale cu botul nu părăsesc niciodată dispozitivul.",
+        "alt": "Ecranul Chatbot cu o conversație despre planificarea zilei"
+      }
+    ],
+    "also_title": "Tot în aplicație",
+    "also": [
+      {
+        "title": "Fonturi decorative",
+        "text": "Scrie textul, alege unul dintre cele 8 stiluri și copiază-l într-un mesaj."
+      },
+      {
+        "title": "Trimiterea locației",
+        "text": "Vezi pe hartă unde te afli și trimite locul ca link."
+      },
+      {
+        "title": "Multitasking pe iPad",
+        "text": "Ține Dual Messenger+ deschis alături de calendar, browser sau orice altă aplicație."
+      }
+    ]
+  },
+  "how": {
+    "title": "Configurare în trei pași",
+    "lede": "Ai nevoie, doar pentru o clipă, de telefonul pe care se află al doilea cont WhatsApp.",
+    "steps": [
+      {
+        "title": "Deschide Dual Messenger+",
+        "text": "Apasă pe Conectează-te. Pe ecran apare un cod QR."
+      },
+      {
+        "title": "Deschide WhatsApp pe celălalt telefon",
+        "text": "Mergi la Setări, apoi la Dispozitive asociate și apasă pe Asociază un dispozitiv."
+      },
+      {
+        "title": "Scanează codul",
+        "text": "Îndreaptă acel telefon spre codul QR. Conversațiile tale se deschid în Dual Messenger+."
+      }
+    ],
+    "note": "WhatsApp menține conectat un dispozitiv asociat atât timp cât folosești WhatsApp pe telefon cel puțin o dată la 14 zile."
+  },
+  "privacy": {
+    "title": "Conversațiile tale rămân între tine și WhatsApp",
+    "lede": "Dual Messenger+ nu are servere care să-ți vadă mesajele. Nu trebuie să creezi niciun cont, iar aplicația nu are reclame sau instrumente de urmărire.",
+    "facts": [
+      {
+        "title": "Salvate pe dispozitivul tău",
+        "text": "Notițele, mementourile, înregistrările și conversațiile cu botul sunt salvate pe iPhone-ul sau iPad-ul tău."
+      },
+      {
+        "title": "Fără înregistrare",
+        "text": "Nu ne dai niciun nume, nicio adresă de e-mail și niciun număr de telefon."
+      },
+      {
+        "title": "Face ID rămâne pe dispozitivul tău",
+        "text": "Face ID și Touch ID sunt gestionate de dispozitivul tău. Aplicația nu primește niciodată date biometrice."
+      }
+    ],
+    "cta": "Citește politica de confidențialitate"
+  },
+  "faq": {
+    "title": "Întrebări",
+    "items": [
+      {
+        "q": "Mai am nevoie de al doilea telefon?",
+        "a": "Da, dar nu trebuie să-l porți cu tine. Al doilea cont rămâne pe acel telefon. Îl folosești o dată ca să scanezi codul QR, apoi deschizi WhatsApp pe el cel puțin o dată la 14 zile ca să rămâi conectat."
+      },
+      {
+        "q": "Dual Messenger+ este făcută de WhatsApp?",
+        "a": "Nu. Dual Messenger+ este o aplicație independentă. Nu este afiliată, aprobată sau sponsorizată de WhatsApp sau Meta."
+      },
+      {
+        "q": "Este gratuită?",
+        "a": "Aplicația se descarcă gratuit. Funcțiile Premium necesită un abonament, pe care îl poți cumpăra săptămânal, lunar sau anual. Prețurile sunt afișate în aplicație înainte să cumperi și poți anula oricând din setările contului tău App Store."
+      },
+      {
+        "q": "Pe ce dispozitive funcționează?",
+        "a": "iPhone, iPad și iPhone Duo cu iOS 16 sau o versiune ulterioară. Pentru două conturi în aplicație ai nevoie de iOS 17 sau o versiune ulterioară. Traducerea necesită iOS 18 sau o versiune ulterioară."
+      },
+      {
+        "q": "Cum mă deconectez?",
+        "a": "În WhatsApp de pe telefon, mergi la Setări, apoi la Dispozitive asociate, apasă pe dispozitiv și alege Deconectare. Poți elimina un cont și direct din Dual Messenger+."
+      },
+      {
+        "q": "În ce limbi este disponibilă aplicația?",
+        "a": "15 limbi: arabă, chineză (simplificată), ebraică, engleză, franceză, germană, hindi, indoneziană, italiană, japoneză, neerlandeză, portugheză, rusă, spaniolă și turcă."
+      }
+    ]
+  },
+  "closing": {
+    "title": "Serviciu și personal, la o atingere distanță",
+    "text": "Descarcă Dual Messenger+ pentru iPhone și iPad.",
+    "cta": "Descarcă din App Store",
+    "contact_title": "Contact",
+    "contact_text": "Ai o întrebare, o idee sau o problemă cu aplicația? Scrie-ne."
+  },
+  "footer": {
+    "label": "Subsol",
+    "privacy": "Politica de confidențialitate",
+    "terms": "Termeni de utilizare",
+    "contact": "Contact",
+    "store": "App Store",
+    "disclaimer": "Dual Messenger+ este o aplicație independentă. Nu este afiliată, aprobată sau sponsorizată de WhatsApp sau Meta. WhatsApp este o marcă comercială a proprietarului său.",
+    "apple": "Apple, iPhone, iPad, Face ID și Touch ID sunt mărci comerciale ale Apple Inc., înregistrate în S.U.A. și în alte țări și regiuni. App Store este o marcă de servicii a Apple Inc.",
+    "copyright": "© 2026 Dual Messenger+"
+  },
+  "legal": {
+    "updated_label": "Ultima actualizare",
+    "updated": "9 noiembrie 2026",
+    "updated_privacy": "16 decembrie 2026",
+    "updated_terms": "16 decembrie 2026",
+    "toc_title": "Pe această pagină",
+    "translation_note": "Aceasta este o traducere a originalului în limba engleză. Dacă cele două versiuni diferă, se aplică versiunea în limba engleză.",
+    "english_link": "Citește versiunea în engleză"
+  },
+  "language": {
+    "label": "Limbă",
+    "hint": "Citește această pagină în română"
+  }
+}

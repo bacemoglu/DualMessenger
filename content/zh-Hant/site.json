@@ -1,0 +1,224 @@
+{
+  "lang": "zh-Hant",
+  "dir": "ltr",
+  "app": "Dual Messenger+",
+  "meta": {
+    "home_title": "Dual Messenger+ – iPhone 和 iPad 上的兩個 WhatsApp 帳號",
+    "home_description": "在隨身攜帶的 iPhone 或 iPad 上使用你的第二個 WhatsApp 帳號。還有 Face ID App 鎖定、語音訊息轉文字、趣味變聲、在裝置上執行的 AI 機器人、筆記和提醒。",
+    "privacy_title": "隱私政策",
+    "privacy_description": "Dual Messenger+ 如何處理你的資料：無需帳號，沒有廣告，沒有追蹤器，你建立的內容都留在你的裝置上。",
+    "terms_title": "使用條款",
+    "terms_description": "Dual Messenger+ App 和網站的使用條款，包括訂閱相關內容。",
+    "notfound_title": "找不到頁面",
+    "notfound_text": "此頁面不存在或已移至他處。",
+    "notfound_link": "前往首頁"
+  },
+  "nav": {
+    "label": "主要導覽",
+    "features": "功能",
+    "how": "使用方法",
+    "privacy": "隱私",
+    "terms": "條款",
+    "contact": "聯絡我們",
+    "get_app": "下載",
+    "skip": "跳至主要內容"
+  },
+  "hero": {
+    "proof_num": "1200萬+",
+    "proof_sub": "次下載",
+    "title_1": "兩個 WhatsApp 帳號，",
+    "title_2": "一部 iPhone",
+    "title_2_ipad": "一台 iPad",
+    "title_2_duo": "一部 iPhone Duo",
+    "lede": "幾秒鐘新增第二個帳號，工作和私人聊天分開管理。",
+    "cta": "在 App Store 下載",
+    "how": "了解使用方法",
+    "fine": "免費下載。適用於 iPhone、iPad 和 iPhone Duo。",
+    "alt": "帶有「登入」按鈕的 Dual Messenger+ 起始畫面"
+  },
+  "features": {
+    "title": "不只是第二個帳號",
+    "lede": "為聊天加一把鎖，再加上幾個日常小工具，全都在同一個 App 裡。",
+    "items": [
+      {
+        "img": "status",
+        "badge": "新功能",
+        "wide": true,
+        "title": "打⁠造⁠吸⁠睛⁠的專⁠屬⁠動⁠態",
+        "text": "從範本或空白動態開始。選擇字型和背景，背景也可以用你自己的照片，再加上貼圖。完成後可以儲存到「照片」，或分享到你的 WhatsApp 動態。",
+        "alt": "「新動態」畫面，綠色動態上寫著「早安」和「祝你有美好的一天」，還有一張小貓捧著咖啡杯的貼圖"
+      },
+      {
+        "img": "direct",
+        "badge": "新功能",
+        "wide": true,
+        "flip": true,
+        "title": "立即或稍後，傳訊息給任何號碼",
+        "text": "輸入號碼和訊息，號碼不會存入聯絡人。可以立即開啟聊天，也可以選擇一個時間，到時提醒會幫你開啟聊天，訊息已準備好傳送。",
+        "alt": "「直接聊天」畫面，顯示電話號碼、訊息，以及已設定日期和時間的「稍後」選項"
+      },
+      {
+        "img": "sticker",
+        "badge": "新功能",
+        "wide": true,
+        "title": "把照片變成貼圖",
+        "text": "選一張照片，背景會自動移除。可以新增文字，然後在 WhatsApp 中使用你的貼圖。也有現成的貼圖包可用。",
+        "alt": "「新貼圖」畫面，一張小狗照片被做成了帶文字的貼圖"
+      },
+      {
+        "img": "funny",
+        "badge": "新功能",
+        "wide": true,
+        "flip": true,
+        "title": "把你的聲音變成 10 種趣味聲音",
+        "text": "錄製最長 30 秒的聲音，然後用機器人、花栗鼠、幽靈等聲音來聽。喜歡哪一種，就把它作為音訊檔案分享出去。",
+        "alt": "「趣味變聲」畫面，顯示一段錄音和花栗鼠、怪獸、機器人、外星人等聲音按鈕"
+      },
+      {
+        "img": "translate",
+        "badge": "新功能",
+        "wide": true,
+        "title": "用你的語言閱讀，用對方的語言回覆",
+        "text": "貼上一則訊息，用你的語言閱讀；寫好回覆後，以對方的語言複製。所有翻譯都在你的裝置上完成。",
+        "alt": "「翻譯」畫面，顯示一則訊息和一則回覆，各自附有譯文"
+      },
+      {
+        "img": "lock",
+        "title": "用 Face ID 或密碼鎖定 App",
+        "text": "只有你能開啟 App 和你的聊天。可以選擇立即鎖定，或幾分鐘後再鎖定。",
+        "alt": "顯示「Dual Messenger+ 已鎖定」和「使用 Face ID」按鈕的鎖定畫面",
+        "alt_duo": "顯示「輸入您的密碼」和數字鍵盤的鎖定畫面"
+      },
+      {
+        "img": "notes",
+        "title": "筆記和提醒，就在聊天旁邊",
+        "text": "隨手記下要點，用搜尋快速找到，提醒到點時還會收到通知。",
+        "alt": "「筆記」畫面，顯示購物清單、會議紀錄、禮物點子等筆記"
+      },
+      {
+        "img": "voice",
+        "title": "語音訊息一鍵轉為文字",
+        "text": "用你的語言轉錄語音訊息和音訊檔案，文字可複製到任何地方。",
+        "alt": "「語音轉文字」畫面，顯示三則語音備忘錄及其轉錄文字"
+      },
+      {
+        "img": "bot",
+        "title": "在你裝置上執行的 AI 機器人",
+        "text": "離線也能快速提問。你和機器人的對話不會離開你的裝置。",
+        "alt": "「聊天機器人」畫面，顯示一段關於安排一天行程的對話"
+      }
+    ],
+    "also_title": "App 裡還有",
+    "also": [
+      {
+        "title": "花式字型",
+        "text": "輸入文字，從 8 種樣式中選一種，然後複製到訊息裡。"
+      },
+      {
+        "title": "位置分享",
+        "text": "在地圖上檢視你的位置，並以連結的形式傳送。"
+      },
+      {
+        "title": "iPad 多工處理",
+        "text": "讓 Dual Messenger+ 與行事曆、瀏覽器或任何其他 App 並排使用。"
+      }
+    ]
+  },
+  "how": {
+    "title": "三步完成設定",
+    "lede": "你需要用一下裝有第二個 WhatsApp 帳號的那部手機，只要一小會兒。",
+    "steps": [
+      {
+        "title": "開啟 Dual Messenger+",
+        "text": "點一下「登入」，螢幕上會出現一個 QR Code。"
+      },
+      {
+        "title": "在另一部手機上開啟 WhatsApp",
+        "text": "前往「設定」，然後進入「已連結的裝置」，再點一下「連結裝置」。"
+      },
+      {
+        "title": "掃描 QR Code",
+        "text": "用那部手機對準 QR Code，你的聊天就會在 Dual Messenger+ 中開啟。"
+      }
+    ],
+    "note": "只要你至少每 14 天在手機上使用一次 WhatsApp，WhatsApp 就會讓已連結的裝置保持登入狀態。"
+  },
+  "privacy": {
+    "title": "你的聊天只在你和 WhatsApp 之間",
+    "lede": "Dual Messenger+ 沒有任何能看到你訊息的伺服器。無需建立帳號，App 裡也沒有廣告和追蹤器。",
+    "facts": [
+      {
+        "title": "儲存在你的裝置上",
+        "text": "筆記、提醒、錄音和與機器人的對話都儲存在你的 iPhone 或 iPad 上。"
+      },
+      {
+        "title": "無需註冊",
+        "text": "你不用向我們提供姓名、電子郵件地址或電話號碼。"
+      },
+      {
+        "title": "Face ID 留在你的裝置上",
+        "text": "Face ID 和 Touch ID 由你的裝置處理。App 絕不會收到生物辨識資料。"
+      }
+    ],
+    "cta": "閱讀隱私政策"
+  },
+  "faq": {
+    "title": "常見問題",
+    "items": [
+      {
+        "q": "我還需要第二部手機嗎？",
+        "a": "需要，但不必隨身攜帶。你的第二個帳號仍然留在那部手機上。你用它掃描一次 QR Code，之後至少每 14 天在那部手機上開啟一次 WhatsApp，就能保持登入。"
+      },
+      {
+        "q": "Dual Messenger+ 是 WhatsApp 出品的嗎？",
+        "a": "不是。Dual Messenger+ 是一款獨立 App，與 WhatsApp 或 Meta 無任何關聯，也未獲得其認可或贊助。"
+      },
+      {
+        "q": "是免費的嗎？",
+        "a": "App 可以免費下載。Premium 功能需要訂閱，可按週、按月或按年購買。購買前 App 內會顯示價格，你可以隨時在 App Store 帳號設定中取消。"
+      },
+      {
+        "q": "支援哪些裝置？",
+        "a": "支援執行 iOS 16 或以上版本的 iPhone、iPad 和 iPhone Duo。在 App 內使用兩個帳號需要 iOS 17 或以上版本。「翻譯」功能需要 iOS 18 或以上版本。"
+      },
+      {
+        "q": "如何登出？",
+        "a": "在手機上的 WhatsApp 中前往「設定」，進入「已連結的裝置」，點一下相應裝置，然後選擇「登出」。你也可以在 Dual Messenger+ 中移除帳號。"
+      },
+      {
+        "q": "App 支援哪些語言？",
+        "a": "15 種語言：簡體中文、英文、阿拉伯文、荷蘭文、法文、德文、希伯來文、印地文、印尼文、義大利文、日文、葡萄牙文、俄文、西班牙文和土耳其文。"
+      }
+    ]
+  },
+  "closing": {
+    "title": "工作和私人帳號，點一下就到",
+    "text": "下載適用於 iPhone 和 iPad 的 Dual Messenger+。",
+    "cta": "在 App Store 下載",
+    "contact_title": "聯絡我們",
+    "contact_text": "對 App 有疑問、想法或遇到了問題？歡迎寫信給我們。"
+  },
+  "footer": {
+    "label": "頁尾",
+    "privacy": "隱私政策",
+    "terms": "使用條款",
+    "contact": "聯絡我們",
+    "store": "App Store",
+    "disclaimer": "Dual Messenger+ 是一款獨立 App，與 WhatsApp 或 Meta 無任何關聯，也未獲得其認可或贊助。WhatsApp 是其所有者的商標。",
+    "apple": "Apple、iPhone、iPad、Face ID 和 Touch ID 是 Apple Inc. 在美國及其他國家和地區註冊的商標。App Store 是 Apple Inc. 的服務標記。",
+    "copyright": "© 2026 Dual Messenger+"
+  },
+  "legal": {
+    "updated_label": "最後更新",
+    "updated": "2026年11月9日",
+    "updated_privacy": "2026年12月16日",
+    "updated_terms": "2026年12月16日",
+    "toc_title": "本頁內容",
+    "translation_note": "本頁面是英文原文的譯文。如兩個版本有出入，以英文版本為準。",
+    "english_link": "閱讀英文版本"
+  },
+  "language": {
+    "label": "語言",
+    "hint": "閱讀本頁面的繁體中文版"
+  }
+}

@@ -1,0 +1,224 @@
+{
+  "lang": "vi",
+  "dir": "ltr",
+  "app": "Dual Messenger+",
+  "meta": {
+    "home_title": "Dual Messenger+ – Hai tài khoản WhatsApp trên iPhone và iPad",
+    "home_description": "Dùng tài khoản WhatsApp thứ hai ngay trên chiếc iPhone hoặc iPad bạn đang có. Khóa ứng dụng bằng Face ID, chuyển tin nhắn thoại thành văn bản, giọng vui nhộn, bot AI chạy trên thiết bị, ghi chú và lời nhắc.",
+    "privacy_title": "Chính sách quyền riêng tư",
+    "privacy_description": "Cách Dual Messenger+ xử lý dữ liệu của bạn: không cần tài khoản, không quảng cáo, không trình theo dõi, và những gì bạn tạo đều ở lại trên thiết bị của bạn.",
+    "terms_title": "Điều khoản sử dụng",
+    "terms_description": "Các điều khoản khi sử dụng ứng dụng và trang web Dual Messenger+, bao gồm cả gói đăng ký.",
+    "notfound_title": "Không tìm thấy trang",
+    "notfound_text": "Trang này không tồn tại hoặc đã được chuyển đi.",
+    "notfound_link": "Về trang chủ"
+  },
+  "nav": {
+    "label": "Chính",
+    "features": "Tính năng",
+    "how": "Cách hoạt động",
+    "privacy": "Quyền riêng tư",
+    "terms": "Điều khoản",
+    "contact": "Liên hệ",
+    "get_app": "Tải ứng dụng",
+    "skip": "Chuyển đến nội dung"
+  },
+  "hero": {
+    "proof_num": "12 triệu+",
+    "proof_sub": "lượt tải",
+    "title_1": "Hai tài khoản WhatsApp,",
+    "title_2": "trên một iPhone",
+    "title_2_ipad": "trên một iPad",
+    "title_2_duo": "trên một iPhone Duo",
+    "lede": "Thêm tài khoản thứ hai chỉ trong vài giây và tách riêng cuộc trò chuyện công việc với cá nhân.",
+    "cta": "Tải về trên App Store",
+    "how": "Xem cách hoạt động",
+    "fine": "Tải về miễn phí. Dành cho iPhone, iPad và iPhone Duo.",
+    "alt": "Màn hình bắt đầu của Dual Messenger+ với nút Đăng nhập"
+  },
+  "features": {
+    "title": "Không chỉ là tài khoản thứ hai",
+    "lede": "Khóa cho các cuộc trò chuyện và vài công cụ hằng ngày, có sẵn trong cùng một ứng dụng.",
+    "items": [
+      {
+        "img": "status",
+        "badge": "Mới",
+        "wide": true,
+        "title": "Tạo trạng thái thật nổi bật",
+        "text": "Bắt đầu từ một mẫu hoặc trạng thái trống. Chọn phông chữ và nền, kể cả một tấm ảnh của bạn, rồi thêm nhãn dán. Lưu vào Ảnh hoặc chia sẻ lên trạng thái WhatsApp của bạn.",
+        "alt": "Màn hình Trạng thái mới với một trạng thái màu xanh lá ghi Chào buổi sáng và Chúc một ngày tốt lành, kèm nhãn dán chú mèo cầm tách cà phê"
+      },
+      {
+        "img": "direct",
+        "badge": "Mới",
+        "wide": true,
+        "flip": true,
+        "title": "Nhắn tới bất kỳ số nào, ngay hoặc sau",
+        "text": "Nhập số điện thoại và tin nhắn. Số này không được lưu vào danh bạ. Mở cuộc trò chuyện ngay, hoặc chọn thời gian và nhận lời nhắc mở cuộc trò chuyện với tin nhắn đã sẵn sàng.",
+        "alt": "Màn hình Trò chuyện trực tiếp với một số điện thoại, một tin nhắn và tùy chọn Hẹn giờ đã đặt ngày giờ"
+      },
+      {
+        "img": "sticker",
+        "badge": "Mới",
+        "wide": true,
+        "title": "Biến ảnh của bạn thành nhãn dán",
+        "text": "Chọn một tấm ảnh và nền sẽ được xóa giúp bạn. Thêm chữ nếu muốn và dùng nhãn dán của bạn trong WhatsApp. Ứng dụng cũng có sẵn các gói nhãn dán.",
+        "alt": "Màn hình Nhãn dán mới với ảnh một chú chó được biến thành nhãn dán có dòng chữ Good boy!"
+      },
+      {
+        "img": "funny",
+        "badge": "Mới",
+        "wide": true,
+        "flip": true,
+        "title": "Biến giọng bạn thành 10 giọng vui nhộn",
+        "text": "Ghi âm tối đa 30 giây, rồi nghe lại thành giọng rô-bốt, sóc chuột, bóng ma và nhiều giọng khác. Chia sẻ giọng bạn thích dưới dạng tệp âm thanh.",
+        "alt": "Màn hình Giọng vui nhộn với một bản ghi âm và các nút giọng như Sóc chuột, Quái vật, Rô-bốt và Người ngoài hành tinh"
+      },
+      {
+        "img": "translate",
+        "badge": "Mới",
+        "wide": true,
+        "title": "Đọc bằng ngôn ngữ của bạn, trả lời bằng ngôn ngữ của họ",
+        "text": "Dán tin nhắn để đọc bằng ngôn ngữ của bạn, rồi viết câu trả lời và sao chép bằng ngôn ngữ của họ. Mọi thứ đều được dịch ngay trên thiết bị của bạn.",
+        "alt": "Màn hình Dịch với một tin nhắn và một câu trả lời, mỗi cái kèm bản dịch"
+      },
+      {
+        "img": "lock",
+        "title": "Khóa bằng Face ID hoặc mật mã",
+        "text": "Chỉ bạn mới mở được ứng dụng và các cuộc trò chuyện. Chọn khóa ngay lập tức hoặc sau vài phút.",
+        "alt": "Màn hình khóa ghi Dual Messenger+ đã khóa, với nút Dùng Face ID",
+        "alt_duo": "Màn hình khóa ghi Nhập mật mã của bạn, với bàn phím số"
+      },
+      {
+        "img": "notes",
+        "title": "Ghi chú và lời nhắc ngay cạnh cuộc trò chuyện",
+        "text": "Ghi lại mọi thứ, tìm lại bằng ô tìm kiếm và nhận thông báo khi đến hạn lời nhắc.",
+        "alt": "Màn hình Ghi chú với danh sách ghi chú như danh sách đi chợ, ghi chú cuộc họp và ý tưởng quà tặng"
+      },
+      {
+        "img": "voice",
+        "title": "Tin nhắn thoại, chuyển thành văn bản",
+        "text": "Chuyển tin nhắn thoại và tệp âm thanh thành văn bản bằng ngôn ngữ của bạn, rồi sao chép văn bản tới bất cứ đâu.",
+        "alt": "Màn hình Giọng nói thành văn bản với ba ghi chú thoại và bản chép lời của chúng"
+      },
+      {
+        "img": "bot",
+        "title": "Bot AI chạy ngay trên thiết bị",
+        "text": "Đặt câu hỏi nhanh, kể cả khi ngoại tuyến. Cuộc trò chuyện của bạn với bot không bao giờ rời khỏi thiết bị.",
+        "alt": "Màn hình Chatbot với cuộc trò chuyện về việc lên kế hoạch cho một ngày"
+      }
+    ],
+    "also_title": "Còn có trong ứng dụng",
+    "also": [
+      {
+        "title": "Phông chữ cách điệu",
+        "text": "Nhập văn bản, chọn một trong 8 kiểu và sao chép vào tin nhắn."
+      },
+      {
+        "title": "Chia sẻ vị trí",
+        "text": "Xem bạn đang ở đâu trên bản đồ và gửi vị trí dưới dạng liên kết."
+      },
+      {
+        "title": "Đa nhiệm trên iPad",
+        "text": "Mở Dual Messenger+ cạnh lịch, trình duyệt hoặc bất kỳ ứng dụng nào khác."
+      }
+    ]
+  },
+  "how": {
+    "title": "Thiết lập trong ba bước",
+    "lede": "Bạn chỉ cần chiếc điện thoại có tài khoản WhatsApp thứ hai trong giây lát.",
+    "steps": [
+      {
+        "title": "Mở Dual Messenger+",
+        "text": "Chạm vào Đăng nhập. Mã QR sẽ xuất hiện trên màn hình."
+      },
+      {
+        "title": "Mở WhatsApp trên điện thoại còn lại",
+        "text": "Vào Cài đặt, rồi Thiết bị đã liên kết, và chạm vào Liên kết thiết bị."
+      },
+      {
+        "title": "Quét mã",
+        "text": "Hướng điện thoại đó vào mã QR. Các cuộc trò chuyện của bạn sẽ mở trong Dual Messenger+."
+      }
+    ],
+    "note": "WhatsApp giữ thiết bị đã liên kết luôn đăng nhập, miễn là bạn dùng WhatsApp trên điện thoại ít nhất 14 ngày một lần."
+  },
+  "privacy": {
+    "title": "Cuộc trò chuyện chỉ giữa bạn và WhatsApp",
+    "lede": "Dual Messenger+ không có máy chủ nào thấy được tin nhắn của bạn. Không cần tạo tài khoản, và ứng dụng không có quảng cáo hay trình theo dõi.",
+    "facts": [
+      {
+        "title": "Lưu trên thiết bị của bạn",
+        "text": "Ghi chú, lời nhắc, bản ghi âm và cuộc trò chuyện với bot đều được lưu trên iPhone hoặc iPad của bạn."
+      },
+      {
+        "title": "Không cần đăng ký",
+        "text": "Bạn không cần cung cấp cho chúng tôi tên, địa chỉ email hay số điện thoại."
+      },
+      {
+        "title": "Face ID ở lại trên thiết bị",
+        "text": "Face ID và Touch ID do thiết bị của bạn xử lý. Ứng dụng không bao giờ nhận dữ liệu sinh trắc học."
+      }
+    ],
+    "cta": "Đọc chính sách quyền riêng tư"
+  },
+  "faq": {
+    "title": "Câu hỏi",
+    "items": [
+      {
+        "q": "Tôi có còn cần điện thoại thứ hai không?",
+        "a": "Có, nhưng bạn không cần mang theo. Tài khoản thứ hai của bạn vẫn ở trên điện thoại đó. Bạn dùng nó một lần để quét mã QR, sau đó mở WhatsApp trên điện thoại đó ít nhất 14 ngày một lần để luôn được đăng nhập."
+      },
+      {
+        "q": "Dual Messenger+ có phải do WhatsApp làm không?",
+        "a": "Không. Dual Messenger+ là ứng dụng độc lập. Ứng dụng không liên kết với, không được xác nhận hay tài trợ bởi WhatsApp hoặc Meta."
+      },
+      {
+        "q": "Ứng dụng có miễn phí không?",
+        "a": "Ứng dụng tải về miễn phí. Các tính năng Premium cần gói đăng ký, bạn có thể mua theo tuần, theo tháng hoặc theo năm. Giá được hiển thị trong ứng dụng trước khi bạn mua, và bạn có thể hủy bất cứ lúc nào trong cài đặt tài khoản App Store."
+      },
+      {
+        "q": "Ứng dụng chạy trên những thiết bị nào?",
+        "a": "iPhone, iPad và iPhone Duo chạy iOS 16 trở lên. Dùng hai tài khoản trong ứng dụng cần iOS 17 trở lên. Tính năng Dịch cần iOS 18 trở lên."
+      },
+      {
+        "q": "Làm sao để đăng xuất?",
+        "a": "Trong WhatsApp trên điện thoại, vào Cài đặt, rồi Thiết bị đã liên kết, chạm vào thiết bị và chọn Đăng xuất. Bạn cũng có thể xóa tài khoản ngay trong Dual Messenger+."
+      },
+      {
+        "q": "Ứng dụng có những ngôn ngữ nào?",
+        "a": "15 ngôn ngữ: tiếng Anh, tiếng Ả Rập, tiếng Trung (Giản thể), tiếng Hà Lan, tiếng Pháp, tiếng Đức, tiếng Do Thái, tiếng Hindi, tiếng Indonesia, tiếng Ý, tiếng Nhật, tiếng Bồ Đào Nha, tiếng Nga, tiếng Tây Ban Nha và tiếng Thổ Nhĩ Kỳ."
+      }
+    ]
+  },
+  "closing": {
+    "title": "Công việc và cá nhân, chỉ cách một chạm",
+    "text": "Tải Dual Messenger+ cho iPhone và iPad.",
+    "cta": "Tải về trên App Store",
+    "contact_title": "Liên hệ",
+    "contact_text": "Bạn có câu hỏi, ý tưởng hay gặp sự cố với ứng dụng? Hãy viết cho chúng tôi."
+  },
+  "footer": {
+    "label": "Chân trang",
+    "privacy": "Chính sách quyền riêng tư",
+    "terms": "Điều khoản sử dụng",
+    "contact": "Liên hệ",
+    "store": "App Store",
+    "disclaimer": "Dual Messenger+ là ứng dụng độc lập. Ứng dụng không liên kết với, không được xác nhận hay tài trợ bởi WhatsApp hoặc Meta. WhatsApp là nhãn hiệu của chủ sở hữu.",
+    "apple": "Apple, iPhone, iPad, Face ID và Touch ID là nhãn hiệu của Apple Inc., đã đăng ký tại Hoa Kỳ và các quốc gia, khu vực khác. App Store là nhãn hiệu dịch vụ của Apple Inc.",
+    "copyright": "© 2026 Dual Messenger+"
+  },
+  "legal": {
+    "updated_label": "Cập nhật lần cuối",
+    "updated": "9 tháng 11 năm 2026",
+    "updated_privacy": "16 tháng 12 năm 2026",
+    "updated_terms": "16 tháng 12 năm 2026",
+    "toc_title": "Trên trang này",
+    "translation_note": "Đây là bản dịch từ bản gốc tiếng Anh. Nếu hai bản có khác biệt, bản tiếng Anh được áp dụng.",
+    "english_link": "Đọc bản tiếng Anh"
+  },
+  "language": {
+    "label": "Ngôn ngữ",
+    "hint": "Đọc trang này bằng tiếng Việt"
+  }
+}

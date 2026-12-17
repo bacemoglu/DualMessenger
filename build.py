@@ -27,15 +27,18 @@ LANGS = [
     ('it', 'it', 'it', 'Italiano'),
     ('nl', 'nl', 'nl', 'Nederlands'),
     ('pt-PT', 'pt', 'pt-PT', 'Português'),
+    ('ro', 'ro', 'ro', 'Română'),
     ('tr', 'tr', 'tr', 'Türkçe'),
+    ('vi', 'vi', 'vi', 'Tiếng Việt'),
     ('ru', 'ru', 'ru', 'Русский'),
     ('he', 'he', 'he', 'עברית'),
     ('ar', 'ar', 'ar', 'العربية'),
     ('hi', 'hi', 'hi', 'हिन्दी'),
     ('ja', 'ja', 'ja', '日本語'),
     ('zh-Hans', 'zh', 'zh-Hans', '简体中文'),
+    ('zh-Hant', 'zh-hant', 'zh-Hant', '繁體中文'),
 ]
-SYSTEM_FONT_LANGS = {'ar', 'he', 'hi', 'ja', 'zh-Hans'}   # scripts Inter does not cover
+SYSTEM_FONT_LANGS = {'ar', 'he', 'hi', 'ja', 'zh-Hans', 'zh-Hant'}   # scripts Inter does not cover
 RTL_MARK_LANGS = {'ar', 'he'}
 LRM = '‎'
 KINDS = ('home', 'privacy', 'terms')
@@ -132,7 +135,7 @@ def em_width(s):
     return w
 
 
-FIT_MARGIN = {'ja': 0.9, 'zh-Hans': 0.9, 'ar': 1.0, 'he': 0.6, 'hi': 0.8}
+FIT_MARGIN = {'ja': 0.9, 'zh-Hans': 0.9, 'zh-Hant': 0.9, 'ar': 1.0, 'he': 0.6, 'hi': 0.8}
 
 # Inter Display Bold advance widths in em (tools/glyph_widths.js measures them from the site's own font files)
 INTER_EM = json.load(open(os.path.join(ROOT, 'tools', 'inter-display-700-em.json'), encoding='utf-8'))
@@ -165,12 +168,13 @@ def headline_fit_duo(code, t):
 
 
 def badge(slug):
-    return (slug or 'en').upper()
+    return {'zh-hant': 'ZH'}.get(slug, (slug or 'en').upper())   # both kinds of Chinese show ZH
 
 
 def preload_fonts(code):
     if code in SYSTEM_FONT_LANGS: return []
     if code == 'ru': return ['inter-display-700-cyr.woff2', 'inter-400-cyr.woff2', 'inter-400.woff2']
+    if code in ('vi', 'ro'): return ['inter-display-700.woff2', 'inter-400.woff2', 'inter-display-700-ext.woff2', 'inter-400-ext.woff2']
     return ['inter-display-700.woff2', 'inter-400.woff2']
 
 
