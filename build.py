@@ -25,6 +25,7 @@ LANGS = [
     ('fr', 'fr', 'fr', 'Français'),
     ('id', 'id', 'id', 'Bahasa Indonesia'),
     ('it', 'it', 'it', 'Italiano'),
+    ('ms', 'ms', 'ms', 'Bahasa Melayu'),
     ('nl', 'nl', 'nl', 'Nederlands'),
     ('pt-PT', 'pt', 'pt-PT', 'Português'),
     ('ro', 'ro', 'ro', 'Română'),

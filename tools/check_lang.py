@@ -7,7 +7,7 @@ EXPECT = {  # code: (lang attribute, dir)
     'tr': ('tr', 'ltr'), 'de': ('de', 'ltr'), 'nl': ('nl', 'ltr'), 'fr': ('fr', 'ltr'), 'es': ('es', 'ltr'), 'it': ('it', 'ltr'),
     'pt-PT': ('pt-PT', 'ltr'), 'ru': ('ru', 'ltr'), 'id': ('id', 'ltr'), 'ja': ('ja', 'ltr'), 'zh-Hans': ('zh-Hans', 'ltr'),
     'ar': ('ar', 'rtl'), 'he': ('he', 'rtl'), 'hi': ('hi', 'ltr'),
-    'ro': ('ro', 'ltr'), 'vi': ('vi', 'ltr'), 'zh-Hant': ('zh-Hant', 'ltr'),
+    'ro': ('ro', 'ltr'), 'vi': ('vi', 'ltr'), 'zh-Hant': ('zh-Hant', 'ltr'), 'ms': ('ms', 'ltr'),
 }
 KEEP = ['Dual Messenger+', 'WhatsApp', 'RevenueCat', 'App Store', 'Face ID', 'Touch ID', 'iPhone', 'iPad', 'Premium']
 BRAZILIAN = r'\b(arquivos?|telas?|celular(es)?|usuári[oa]s?|salvar|salve|exclu(ir|a|ído)|aplicativos?|contato|senhas?|configurações|compartilh\w+|assinaturas?|figurinhas?|você|vocês|digite|escanear|baixar|cadastr\w+)\b'

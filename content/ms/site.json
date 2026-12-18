@@ -1,0 +1,233 @@
+{
+  "lang": "ms",
+  "dir": "ltr",
+  "app": "Dual Messenger+",
+  "meta": {
+    "home_title": "Dual Messenger+ – Dua akaun WhatsApp pada iPhone dan iPad",
+    "home_description": "Gunakan akaun WhatsApp kedua anda pada iPhone atau iPad yang sudah ada pada anda. Kunci aplikasi dengan Face ID, mesej suara kepada teks, suara lucu, bot AI pada peranti, nota dan peringatan.",
+    "privacy_title": "Dasar Privasi",
+    "privacy_description": "Cara Dual Messenger+ mengendalikan data anda: tiada akaun, tiada iklan, tiada penjejak, dan apa yang anda cipta kekal pada peranti anda.",
+    "terms_title": "Terma Penggunaan",
+    "terms_description": "Terma untuk menggunakan aplikasi dan laman web Dual Messenger+, termasuk langganan.",
+    "notfound_title": "Halaman tidak ditemui",
+    "notfound_text": "Halaman ini tidak wujud atau telah dipindahkan.",
+    "notfound_link": "Pergi ke halaman utama"
+  },
+  "nav": {
+    "label": "Utama",
+    "features": "Ciri-ciri",
+    "how": "Cara ia berfungsi",
+    "privacy": "Privasi",
+    "terms": "Terma",
+    "contact": "Hubungi",
+    "get_app": "Muat turun",
+    "skip": "Langkau ke kandungan"
+  },
+  "hero": {
+    "proof_num": "12 juta+",
+    "proof_sub": "muat turun",
+    "title_1": "Dua akaun WhatsApp,",
+    "title_2": "satu iPhone",
+    "title_2_ipad": "satu iPad",
+    "title_2_duo": "satu iPhone Duo",
+    "lede": "Tambah akaun kedua anda dalam beberapa saat dan asingkan sembang kerja dan peribadi.",
+    "cta": "Muat turun di App Store",
+    "how": "Lihat cara ia berfungsi",
+    "fine": "Percuma untuk dimuat turun. Untuk iPhone, iPad dan iPhone Duo.",
+    "alt": "Skrin mula Dual Messenger+ dengan butang Log Masuk"
+  },
+  "features": {
+    "title": "Lebih daripada akaun kedua",
+    "lede": "Kunci untuk sembang anda dan beberapa alat harian, terbina dalam aplikasi yang sama.",
+    "items": [
+      {
+        "img": "widgets",
+        "badge": "Baharu",
+        "wide": true,
+        "title": "Widget untuk Skrin Utama anda",
+        "text": "Buka mana-mana akaun dengan satu ketikan, tulis kepada nombor, semak peringatan hari ini dan lihat nota anda. Pintasan ke akaun anda dan Sembang Terus juga boleh diletakkan pada Skrin Kunci dan dalam Pusat Kawalan.",
+        "alt": "Skrin Utama dengan widget Dual Messenger+: Akaun 1 dan Akaun 2, Tulis kepada Nombor, peringatan hari ini dengan 2 daripada 3 selesai, dan nota tentang rancangan hujung minggu"
+      },
+      {
+        "img": "status",
+        "badge": "Baharu",
+        "wide": true,
+        "flip": true,
+        "title": "Buat status yang menyerlah",
+        "text": "Mulakan daripada templat atau status kosong. Pilih fon dan latar belakang, malah salah satu foto anda, dan tambah pelekat. Simpan ke Foto atau kongsi ke status WhatsApp anda.",
+        "alt": "Skrin Status Baharu dengan status hijau yang tertulis Selamat pagi dan Semoga hari anda indah, dengan pelekat kucing yang memegang secawan kopi"
+      },
+      {
+        "img": "direct",
+        "badge": "Baharu",
+        "wide": true,
+        "title": "Hantar mesej ke mana-mana nombor, sekarang atau kemudian",
+        "text": "Taip nombor dan mesej. Nombor itu tidak disimpan dalam kenalan anda. Buka sembang sekarang, atau pilih masa dan terima peringatan yang membukanya dengan mesej anda sudah sedia.",
+        "alt": "Skrin Sembang Terus dengan nombor telefon, mesej dan pilihan Kemudian yang ditetapkan pada tarikh dan masa"
+      },
+      {
+        "img": "sticker",
+        "badge": "Baharu",
+        "wide": true,
+        "flip": true,
+        "title": "Jadikan foto anda pelekat",
+        "text": "Pilih foto dan latar belakangnya akan dibuang untuk anda. Tambah teks jika mahu dan gunakan pelekat anda dalam WhatsApp. Pek siap sedia juga ada.",
+        "alt": "Skrin Pelekat Baharu dengan foto anjing yang dijadikan pelekat bertulis Budak baik!"
+      },
+      {
+        "img": "funny",
+        "badge": "Baharu",
+        "wide": true,
+        "title": "Ubah suara anda kepada 20 suara lucu",
+        "text": "Rakam sehingga 30 saat, kemudian dengar suara anda sebagai robot, tupai, hantu dan banyak lagi. Kongsi yang anda suka sebagai fail audio.",
+        "alt": "Skrin Suara Lucu dengan rakaman dan butang suara seperti Tupai, Raksasa, Robot dan Makhluk Asing"
+      },
+      {
+        "img": "translate",
+        "badge": "Baharu",
+        "wide": true,
+        "flip": true,
+        "title": "Baca dalam bahasa anda, balas dalam bahasa mereka",
+        "text": "Tampal mesej untuk membacanya dalam bahasa anda, kemudian tulis balasan anda dan salin dalam bahasa mereka. Semuanya diterjemah pada peranti anda.",
+        "alt": "Skrin Terjemah dengan mesej dalam bahasa Sepanyol yang diterjemah ke bahasa Inggeris, dan balasan yang diterjemah semula ke bahasa Sepanyol"
+      },
+      {
+        "img": "lock",
+        "title": "Kunci dengan Face ID atau kod laluan anda",
+        "text": "Hanya anda yang boleh membuka aplikasi dan sembang anda. Pilih sama ada ia dikunci serta-merta atau selepas beberapa minit.",
+        "alt": "Skrin kunci yang tertulis Dual Messenger+ Dikunci, dengan butang Guna Face ID",
+        "alt_duo": "Skrin kunci yang tertulis Masukkan kod laluan anda, dengan pad kekunci nombor"
+      },
+      {
+        "img": "notes",
+        "title": "Nota dan peringatan di sebelah sembang anda",
+        "text": "Catat apa sahaja, cari semula dengan carian, dan terima pemberitahuan apabila tiba masa peringatan.",
+        "alt": "Skrin Nota dengan senarai nota seperti senarai barang dapur, nota mesyuarat dan idea hadiah"
+      },
+      {
+        "img": "voice",
+        "title": "Mesej suara, ditukar kepada teks",
+        "text": "Transkripsikan mesej suara dan fail audio dalam bahasa anda, kemudian salin teksnya ke mana-mana sahaja.",
+        "alt": "Skrin Suara Kepada Teks dengan tiga nota suara dan transkripsinya"
+      },
+      {
+        "img": "bot",
+        "title": "Bot AI yang berjalan pada peranti anda",
+        "text": "Tanya soalan ringkas, walaupun di luar talian. Perbualan anda dengan bot tidak pernah meninggalkan peranti anda.",
+        "alt": "Skrin Bot Sembang dengan perbualan tentang merancang hari"
+      }
+    ],
+    "also_title": "Juga dalam aplikasi",
+    "also": [
+      {
+        "title": "Fon hiasan",
+        "text": "Taip teks anda, pilih satu daripada 8 gaya dan salin ke dalam mesej."
+      },
+      {
+        "title": "Perkongsian lokasi",
+        "text": "Lihat lokasi anda pada peta dan hantar sebagai pautan."
+      },
+      {
+        "title": "Berbilang tugas iPad",
+        "text": "Buka Dual Messenger+ bersebelahan dengan kalendar, pelayar atau mana-mana aplikasi lain."
+      }
+    ]
+  },
+  "how": {
+    "title": "Sediakan dalam tiga langkah",
+    "lede": "Anda memerlukan telefon yang mempunyai akaun WhatsApp kedua anda, sekejap sahaja.",
+    "steps": [
+      {
+        "title": "Buka Dual Messenger+",
+        "text": "Ketik Log Masuk. Kod QR akan muncul pada skrin."
+      },
+      {
+        "title": "Buka WhatsApp pada telefon anda yang satu lagi",
+        "text": "Pergi ke Tetapan, kemudian Peranti terpaut, dan ketik Pautkan peranti."
+      },
+      {
+        "title": "Imbas kod",
+        "text": "Halakan telefon itu ke kod QR. Sembang anda akan dibuka dalam Dual Messenger+."
+      }
+    ],
+    "note": "WhatsApp mengekalkan peranti terpaut dalam keadaan log masuk selagi anda menggunakan WhatsApp pada telefon anda sekurang-kurangnya sekali setiap 14 hari."
+  },
+  "privacy": {
+    "title": "Sembang anda kekal antara anda dan WhatsApp",
+    "lede": "Dual Messenger+ tidak mempunyai pelayan yang melihat mesej anda. Tiada akaun untuk dicipta, dan aplikasi ini tiada iklan atau penjejak.",
+    "facts": [
+      {
+        "title": "Disimpan pada peranti anda",
+        "text": "Nota, peringatan, rakaman dan perbualan bot disimpan pada iPhone atau iPad anda."
+      },
+      {
+        "title": "Tiada pendaftaran",
+        "text": "Anda tidak memberi kami nama, alamat e-mel atau nombor telefon."
+      },
+      {
+        "title": "Face ID kekal pada peranti anda",
+        "text": "Face ID dan Touch ID dikendalikan oleh peranti anda. Aplikasi ini tidak pernah menerima data biometrik."
+      }
+    ],
+    "cta": "Baca dasar privasi"
+  },
+  "faq": {
+    "title": "Soalan",
+    "items": [
+      {
+        "q": "Adakah saya masih memerlukan telefon kedua saya?",
+        "a": "Ya, tetapi anda tidak perlu membawanya. Akaun kedua anda kekal pada telefon itu. Anda menggunakannya sekali untuk mengimbas kod QR, kemudian buka WhatsApp padanya sekurang-kurangnya sekali setiap 14 hari supaya kekal log masuk."
+      },
+      {
+        "q": "Adakah Dual Messenger+ dibuat oleh WhatsApp?",
+        "a": "Tidak. Dual Messenger+ ialah aplikasi bebas. Ia tidak bergabung dengan, disokong atau ditaja oleh WhatsApp atau Meta."
+      },
+      {
+        "q": "Adakah ia percuma?",
+        "a": "Aplikasi ini percuma untuk dimuat turun. Ciri Premium memerlukan langganan, yang boleh anda beli secara mingguan, bulanan atau tahunan. Harga ditunjukkan dalam aplikasi sebelum anda membeli, dan anda boleh membatalkannya pada bila-bila masa dalam seting akaun App Store anda."
+      },
+      {
+        "q": "Peranti apakah yang disokong?",
+        "a": "iPhone, iPad dan iPhone Duo dengan iOS 16 atau lebih baharu. Penggunaan dua akaun di dalam aplikasi memerlukan iOS 17 atau lebih baharu. Terjemah memerlukan iOS 18 atau lebih baharu."
+      },
+      {
+        "q": "Bagaimanakah cara untuk log keluar?",
+        "a": "Dalam WhatsApp pada telefon anda, pergi ke Tetapan, kemudian Peranti terpaut, ketik peranti itu dan pilih Log keluar. Anda juga boleh membuang akaun di dalam Dual Messenger+."
+      },
+      {
+        "q": "Dalam bahasa apakah aplikasi ini tersedia?",
+        "a": "18 bahasa: Inggeris, Arab, Belanda, Cina (Ringkas), Cina (Tradisional), Hindi, Ibrani, Indonesia, Itali, Jepun, Jerman, Perancis, Portugis, Romania, Rusia, Sepanyol, Turki dan Vietnam."
+      }
+    ]
+  },
+  "closing": {
+    "title": "Kerja dan peribadi, hanya satu ketikan",
+    "text": "Muat turun Dual Messenger+ untuk iPhone dan iPad.",
+    "cta": "Muat turun di App Store",
+    "contact_title": "Hubungi",
+    "contact_text": "Ada soalan, idea atau masalah dengan aplikasi? Tulis kepada kami."
+  },
+  "footer": {
+    "label": "Kaki halaman",
+    "privacy": "Dasar Privasi",
+    "terms": "Terma Penggunaan",
+    "contact": "Hubungi",
+    "store": "App Store",
+    "disclaimer": "Dual Messenger+ ialah aplikasi bebas. Ia tidak bergabung dengan, disokong atau ditaja oleh WhatsApp atau Meta. WhatsApp ialah tanda dagangan pemiliknya.",
+    "apple": "Apple, iPhone, iPad, Face ID dan Touch ID ialah tanda dagangan Apple Inc., yang didaftarkan di A.S. dan di negara serta rantau lain. App Store ialah tanda perkhidmatan Apple Inc.",
+    "copyright": "© 2026 Dual Messenger+"
+  },
+  "legal": {
+    "updated_label": "Kemas kini terakhir",
+    "updated": "9 November 2026",
+    "updated_privacy": "18 Disember 2026",
+    "updated_terms": "16 Disember 2026",
+    "toc_title": "Di halaman ini",
+    "translation_note": "Ini ialah terjemahan daripada versi asal dalam bahasa Inggeris. Jika kedua-dua versi berbeza, versi bahasa Inggeris terpakai.",
+    "english_link": "Baca versi bahasa Inggeris"
+  },
+  "language": {
+    "label": "Bahasa",
+    "hint": "Baca halaman ini dalam Bahasa Melayu"
+  }
+}
