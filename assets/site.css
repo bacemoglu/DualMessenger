@@ -231,20 +231,27 @@ h3 { font: 600 1.25rem var(--font-body); line-height: var(--lh-h3); letter-spaci
 /* closing: a green card in the spirit of the App Store share card, the app icon tilted out of its far corner; contact below.
    Right-to-left pages mirror the card: icon in the left corner, tilted the other way. */
 .cta-card { position: relative; overflow: hidden; isolation: isolate; border-radius: 28px; color: var(--ink);
-  padding: clamp(32px, 5.5vw, 72px); padding-bottom: min(70vw, 330px);
-  background: radial-gradient(90% 120% at 0% 100%, rgba(255, 255, 255, 0.16), rgba(255, 255, 255, 0) 60%),
-              linear-gradient(150deg, #53914D 0%, #5A9E53 40%, #74C06C 100%); }
-[dir="rtl"] .cta-card { background: radial-gradient(90% 120% at 100% 100%, rgba(255, 255, 255, 0.16), rgba(255, 255, 255, 0) 60%),
-              linear-gradient(210deg, #53914D 0%, #5A9E53 40%, #74C06C 100%); }
+  padding: 96px clamp(22px, 6.2%, 72px) 90%;
+  background: linear-gradient(180deg, rgba(110, 230, 140, 0) 0%, rgba(110, 230, 140, 0.2) 55%, rgba(110, 230, 140, 0.28) 100%),
+              linear-gradient(90deg, #3F8C54 0%, #38864E 24%, #3B9253 48%, #42A55E 76%, #48B467 100%); }
+[dir="rtl"] .cta-card { background: linear-gradient(180deg, rgba(110, 230, 140, 0) 0%, rgba(110, 230, 140, 0.2) 55%, rgba(110, 230, 140, 0.28) 100%),
+              linear-gradient(270deg, #3F8C54 0%, #38864E 24%, #3B9253 48%, #42A55E 76%, #48B467 100%); }
 .cta-copy { position: relative; z-index: 1; max-width: 34rem; }
 .cta-card h2 { font-size: clamp(2.125rem, 4.6vw, 3.5rem); }
-.cta-card p { margin-top: 14px; color: var(--ink); font-size: 1.1875rem; font-weight: 500; text-wrap: balance; }
+.cta-card p { margin-top: 12px; color: var(--ink); font-size: 1.125rem; font-weight: 500; line-height: 1.45; text-wrap: balance; }
 :lang(ja) .cta-card p, :lang(zh) .cta-card p { word-break: auto-phrase; }
 .cta-card .btn { margin-top: 28px; }
-.cta-icon { position: absolute; z-index: 0; inset-inline-end: -14%; bottom: -15%; width: min(78vw, 430px); height: auto;
-  border-radius: 22.37%; transform: rotate(-20deg);
-  box-shadow: 0 28px 60px rgba(9, 40, 20, 0.34), 0 0 0 1px rgba(255, 255, 255, 0.35); }
-[dir="rtl"] .cta-icon { transform: rotate(20deg); }
+/* the icon: tilted 15 degrees, light along its top edge, a soft pale glow behind it instead of a shadow */
+.cta-icon { position: absolute; z-index: 0; inset-inline-end: -19%; bottom: 0; width: 96%; aspect-ratio: 1; margin-bottom: -13%;
+  border-radius: 23.5%; transform: rotate(-15deg); }
+.cta-icon::before { content: ""; position: absolute; z-index: -1; inset: -42%; pointer-events: none;
+  background: radial-gradient(closest-side, rgba(176, 226, 186, 0.62) 50%, rgba(170, 224, 181, 0.46) 58%, rgba(160, 222, 173, 0.27) 68%,
+              rgba(150, 220, 165, 0.12) 80%, rgba(140, 218, 157, 0.03) 92%, rgba(140, 218, 157, 0) 100%); }
+.cta-icon img { display: block; width: 100%; height: 100%; border-radius: inherit; background: #18B868; }
+.cta-icon::after { content: ""; position: absolute; inset: 0; border-radius: inherit;
+  box-shadow: inset 0 1.5px 0.5px rgba(205, 255, 226, 0.72), inset 0 3px 4px rgba(120, 255, 186, 0.5), inset 0 9px 14px rgba(110, 245, 170, 0.32),
+              inset 5px 0 12px -4px rgba(110, 245, 170, 0.26); }
+[dir="rtl"] .cta-icon { transform: rotate(15deg); }
 .contact { max-width: 36rem; margin-top: clamp(36px, 5vw, 56px); }
 .contact h2 { font-size: 1.5rem; letter-spacing: var(--track-h3); }
 .contact p { margin-top: 12px; color: var(--moss); font-size: 1rem; }
@@ -302,6 +309,11 @@ h3 { font: 600 1.25rem var(--font-body); line-height: var(--lh-h3); letter-spaci
 }
 
 /* ---------- wider screens ---------- */
+@media (min-width: 600px) {
+  .cta-card { display: flex; align-items: center; min-height: 380px; padding: clamp(32px, 5.5vw, 72px); }
+  .cta-copy { max-width: 54%; }
+  .cta-icon { width: 56%; inset-inline-end: -13%; margin-bottom: -12%; }
+}
 @media (min-width: 640px) {
   .toc ul { columns: 2; column-gap: 40px; }
 }
@@ -329,8 +341,9 @@ h3 { font: 600 1.25rem var(--font-body); line-height: var(--lh-h3); letter-spaci
   .hero-grid { grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr); gap: 48px; }
   .hero-art .phone { --w: 300px; }
   .faq { grid-template-columns: 1fr 1fr; }
-  .cta-card { display: flex; align-items: center; min-height: 400px; padding-bottom: clamp(32px, 5.5vw, 72px); }
-  .cta-icon { width: clamp(300px, 36vw, 470px); inset-inline-end: -3%; bottom: -34%; }
+  .cta-card { min-height: 420px; }
+  .cta-copy { max-width: min(34rem, 54%); }
+  .cta-icon { width: clamp(330px, 42vw, 540px); inset-inline-end: -5%; margin-bottom: -15%; }
 }
 @media (min-width: 1040px) {
   .feature-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 64px 36px; }
