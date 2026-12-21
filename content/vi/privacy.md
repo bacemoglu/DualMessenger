@@ -40,7 +40,7 @@ Phần lớn những gì ứng dụng xử lý không bao giờ rời khỏi iPh
 
 **Tạo trạng thái.** Các trạng thái bạn làm trong Tạo trạng thái được tạo ngay trên thiết bị. Một trạng thái chỉ rời khỏi thiết bị khi bạn lưu nó vào thư viện ảnh hoặc chia sẻ.
 
-**Bot trò chuyện AI.** Bot dùng một mô hình ngôn ngữ được lưu trên thiết bị của bạn. Câu hỏi của bạn và câu trả lời của bot được xử lý trên thiết bị và không được gửi cho chúng tôi hay bất kỳ ai khác.
+**Bot trò chuyện AI.** Bot dùng mô hình của Apple chạy ngay trên thiết bị của bạn và là một phần của Apple Intelligence. Câu hỏi của bạn và câu trả lời của bot được xử lý trên thiết bị và không được gửi cho chúng tôi hay bất kỳ ai khác.
 
 **Khóa ứng dụng.** Face ID và Touch ID do iOS xử lý. Ứng dụng chỉ biết việc xác thực có thành công hay không và không bao giờ nhận dữ liệu khuôn mặt hay vân tay của bạn. Nếu bạn đặt mật mã trong ứng dụng, mật mã đó được lưu trên thiết bị của bạn.
 

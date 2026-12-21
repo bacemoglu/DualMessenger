@@ -71,7 +71,7 @@
         "wide": true,
         "flip": true,
         "title": "Turn your photos into stickers",
-        "text": "Pick a photo and the background is removed for you. Add text if you like and use your stickers in WhatsApp. Ready-made packs are there too.",
+        "text": "Pick a photo and the background is removed for you. Add text if you like and use your stickers in WhatsApp. There are also 20 ready-made packs with 400 stickers.",
         "alt": "New Sticker screen with a photo of a dog turned into a sticker that says Good boy!"
       },
       {
@@ -113,15 +113,15 @@
       {
         "img": "bot",
         "title": "An AI bot that runs on your device",
-        "text": "Ask quick questions, even offline. Your conversations with the bot never leave your device.",
-        "alt": "Chat Bot screen with a conversation about planning the day"
+        "text": "Ask quick questions, even offline. Your conversations with the bot never leave your device. Works on devices with Apple Intelligence.",
+        "alt": "Chat Bot screen with ideas such as writing a birthday message or a good morning message"
       }
     ],
     "also_title": "Also in the app",
     "also": [
       {
         "title": "Fancy fonts",
-        "text": "Type your text, pick one of 8 styles and copy it into a message."
+        "text": "Type your text, pick one of 18 styles and copy it into a message."
       },
       {
         "title": "Location sharing",
@@ -196,7 +196,7 @@
       },
       {
         "q": "Which languages does the app speak?",
-        "a": "18 languages: English, Arabic, Chinese (Simplified), Chinese (Traditional), Dutch, French, German, Hebrew, Hindi, Indonesian, Italian, Japanese, Portuguese, Romanian, Russian, Spanish, Turkish and Vietnamese."
+        "a": "19 languages: English, Arabic, Chinese (Simplified), Chinese (Traditional), Dutch, French, German, Hebrew, Hindi, Indonesian, Italian, Japanese, Malay, Portuguese, Romanian, Russian, Spanish, Turkish and Vietnamese."
       }
     ]
   },
@@ -220,7 +220,7 @@
   "legal": {
     "updated_label": "Last updated",
     "updated": "November 9, 2026",
-    "updated_privacy": "December 18, 2026",
+    "updated_privacy": "December 21, 2026",
     "updated_terms": "December 16, 2026",
     "toc_title": "On this page",
     "translation_note": "This is a translation of the English original. If the two versions differ, the English version applies.",

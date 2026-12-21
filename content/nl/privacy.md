@@ -40,7 +40,7 @@ Het meeste van wat de app verwerkt, verlaat je iPhone of iPad nooit.
 
 **Statusmaker.** Statussen die je in Statusmaker maakt, ontstaan op je apparaat. Een status verlaat je apparaat alleen als je die in je fotobibliotheek bewaart of deelt.
 
-**AI-chatbot.** De bot gebruikt een taalmodel dat op je apparaat is opgeslagen. Je vragen en de antwoorden van de bot worden op het apparaat verwerkt en worden niet naar ons of naar iemand anders gestuurd.
+**AI-chatbot.** De bot gebruikt het model van Apple dat op je apparaat draait en deel uitmaakt van Apple Intelligence. Je vragen en de antwoorden van de bot worden op het apparaat verwerkt en worden niet naar ons of naar iemand anders gestuurd.
 
 **App-vergrendeling.** Face ID en Touch ID worden afgehandeld door iOS. De app krijgt alleen te weten of de controle is geslaagd en ontvangt nooit gegevens over je gezicht of vingerafdruk. Als je in de app een toegangscode instelt, wordt die op je apparaat opgeslagen.
 

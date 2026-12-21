@@ -40,7 +40,7 @@ Kebanyakan perkara yang dikendalikan oleh aplikasi ini tidak pernah meninggalkan
 
 **Pembuat Status.** Status yang anda buat dalam Pembuat Status dicipta pada peranti anda. Status meninggalkan peranti anda hanya apabila anda menyimpannya ke pustaka foto anda atau berkongsinya.
 
-**Bot sembang AI.** Bot ini menggunakan model bahasa yang disimpan pada peranti anda. Soalan anda dan jawapannya diproses pada peranti dan tidak dihantar kepada kami atau kepada sesiapa pun.
+**Bot sembang AI.** Bot ini menggunakan model Apple yang berjalan pada peranti anda dan merupakan sebahagian daripada Apple Intelligence. Soalan anda dan jawapannya diproses pada peranti dan tidak dihantar kepada kami atau kepada sesiapa pun.
 
 **Kunci aplikasi.** Face ID dan Touch ID dikendalikan oleh iOS. Aplikasi ini hanya mengetahui sama ada semakan berjaya dan tidak pernah menerima data wajah atau cap jari anda. Jika anda menetapkan kod laluan dalam aplikasi, kod itu disimpan pada peranti anda.
 

@@ -71,7 +71,7 @@
         "wide": true,
         "flip": true,
         "title": "Maak stickers van je foto’s",
-        "text": "Kies een foto en de achtergrond wordt voor je verwijderd. Voeg als je wilt tekst toe en gebruik je stickers in WhatsApp. Kant-en-klare pakketten zijn er ook.",
+        "text": "Kies een foto en de achtergrond wordt voor je verwijderd. Voeg als je wilt tekst toe en gebruik je stickers in WhatsApp. Er zijn ook 20 kant-en-klare pakketten met 400 stickers.",
         "alt": "Het scherm Nieuwe sticker met een foto van een hond die een sticker met tekst is geworden"
       },
       {
@@ -113,15 +113,15 @@
       {
         "img": "bot",
         "title": "Een AI-bot die op je toestel draait",
-        "text": "Stel snelle vragen, ook offline. Je gesprekken met de bot verlaten je toestel nooit.",
-        "alt": "Het scherm Chatbot met een gesprek over het plannen van de dag"
+        "text": "Stel snelle vragen, ook offline. Je gesprekken met de bot verlaten je toestel nooit. Werkt op toestellen met Apple Intelligence.",
+        "alt": "Het scherm Chatbot met ideeën zoals een verjaardagsbericht of een goedemorgenbericht schrijven"
       }
     ],
     "also_title": "Ook in de app",
     "also": [
       {
         "title": "Speciale lettertypen",
-        "text": "Typ je tekst, kies een van de 8 stijlen en kopieer hem naar een bericht."
+        "text": "Typ je tekst, kies een van de 18 stijlen en kopieer hem naar een bericht."
       },
       {
         "title": "Locatie delen",
@@ -196,7 +196,7 @@
       },
       {
         "q": "Welke talen spreekt de app?",
-        "a": "18 talen: Nederlands, Engels, Arabisch, Chinees (vereenvoudigd), Chinees (traditioneel), Duits, Frans, Hebreeuws, Hindi, Indonesisch, Italiaans, Japans, Portugees, Roemeens, Russisch, Spaans, Turks en Vietnamees."
+        "a": "19 talen: Nederlands, Engels, Arabisch, Chinees (vereenvoudigd), Chinees (traditioneel), Duits, Frans, Hebreeuws, Hindi, Indonesisch, Italiaans, Japans, Maleis, Portugees, Roemeens, Russisch, Spaans, Turks en Vietnamees."
       }
     ]
   },
@@ -220,7 +220,7 @@
   "legal": {
     "updated_label": "Laatst bijgewerkt",
     "updated": "9 november 2026",
-    "updated_privacy": "18 december 2026",
+    "updated_privacy": "21 december 2026",
     "updated_terms": "16 december 2026",
     "toc_title": "Op deze pagina",
     "translation_note": "Dit is een vertaling van het Engelse origineel. Als de twee versies van elkaar verschillen, geldt de Engelse versie.",

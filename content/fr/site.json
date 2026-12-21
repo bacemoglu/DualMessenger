@@ -71,7 +71,7 @@
         "wide": true,
         "flip": true,
         "title": "Transformez vos photos en stickers",
-        "text": "Choisissez une photo et l’arrière-plan est retiré pour vous. Ajoutez du texte si vous le souhaitez et utilisez vos stickers sur WhatsApp. Des packs prêts à l’emploi sont également proposés.",
+        "text": "Choisissez une photo et l’arrière-plan est retiré pour vous. Ajoutez du texte si vous le souhaitez et utilisez vos stickers sur WhatsApp. 20 packs prêts à l’emploi, soit 400 stickers, sont également proposés.",
         "alt": "Écran Nouvel autocollant avec la photo d’un chien transformée en sticker avec un texte"
       },
       {
@@ -113,15 +113,15 @@
       {
         "img": "bot",
         "title": "Un bot IA qui fonctionne sur votre appareil",
-        "text": "Posez des questions rapides, même hors ligne. Vos échanges avec le bot ne quittent jamais votre appareil.",
-        "alt": "Écran Bot de discussion avec une conversation sur l’organisation de la journée"
+        "text": "Posez des questions rapides, même hors ligne. Vos échanges avec le bot ne quittent jamais votre appareil. Fonctionne sur les appareils compatibles avec Apple Intelligence.",
+        "alt": "Écran Bot de discussion avec des idées comme écrire un message d’anniversaire ou un message de bonjour"
       }
     ],
     "also_title": "Également dans l’app",
     "also": [
       {
         "title": "Polices fantaisie",
-        "text": "Saisissez votre texte, choisissez l’un des 8 styles et copiez-le dans un message."
+        "text": "Saisissez votre texte, choisissez l’un des 18 styles et copiez-le dans un message."
       },
       {
         "title": "Partage de position",
@@ -196,7 +196,7 @@
       },
       {
         "q": "Dans quelles langues l’app est-elle disponible ?",
-        "a": "18 langues : français, allemand, anglais, arabe, chinois (simplifié), chinois (traditionnel), espagnol, hébreu, hindi, indonésien, italien, japonais, néerlandais, portugais, roumain, russe, turc et vietnamien."
+        "a": "19 langues : français, allemand, anglais, arabe, chinois (simplifié), chinois (traditionnel), espagnol, hébreu, hindi, indonésien, italien, japonais, malais, néerlandais, portugais, roumain, russe, turc et vietnamien."
       }
     ]
   },
@@ -220,7 +220,7 @@
   "legal": {
     "updated_label": "Dernière mise à jour",
     "updated": "9 novembre 2026",
-    "updated_privacy": "18 décembre 2026",
+    "updated_privacy": "21 décembre 2026",
     "updated_terms": "16 décembre 2026",
     "toc_title": "Sur cette page",
     "translation_note": "Ce texte est une traduction de l’original anglais. En cas de divergence entre les deux versions, la version anglaise prévaut.",

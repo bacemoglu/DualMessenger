@@ -40,7 +40,7 @@ L’essentiel de ce que l’app traite ne quitte jamais votre iPhone ou iPad.
 
 **Créateur de statut.** Les statuts que vous créez dans Créateur de statut sont réalisés sur votre appareil. Un statut ne quitte votre appareil que si vous l’enregistrez dans votre photothèque ou le partagez.
 
-**Bot de discussion IA.** Le bot utilise un modèle de langage stocké sur votre appareil. Vos questions et ses réponses sont traitées sur l’appareil et ne sont envoyées ni à nous ni à qui que ce soit.
+**Bot de discussion IA.** Le bot utilise le modèle d’Apple qui fonctionne sur votre appareil et fait partie d’Apple Intelligence. Vos questions et ses réponses sont traitées sur l’appareil et ne sont envoyées ni à nous ni à qui que ce soit.
 
 **Verrouillage de l’app.** Face ID et Touch ID sont gérés par iOS. L’app sait uniquement si la vérification a réussi et ne reçoit jamais les données de votre visage ou de vos empreintes. Si vous définissez un code dans l’app, il est stocké sur votre appareil.
 

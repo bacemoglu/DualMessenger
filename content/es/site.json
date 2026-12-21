@@ -71,7 +71,7 @@
         "wide": true,
         "flip": true,
         "title": "Convierte tus fotos en stickers",
-        "text": "Elige una foto y el fondo se elimina solo. Añade texto si quieres y usa tus stickers en WhatsApp. También hay paquetes ya preparados.",
+        "text": "Elige una foto y el fondo se elimina solo. Añade texto si quieres y usa tus stickers en WhatsApp. También hay 20 paquetes ya preparados con 400 stickers.",
         "alt": "Pantalla Nueva pegatina con la foto de un perro convertida en un sticker con texto"
       },
       {
@@ -113,15 +113,15 @@
       {
         "img": "bot",
         "title": "Un bot de IA que funciona en tu dispositivo",
-        "text": "Haz preguntas rápidas, incluso sin internet. Tus conversaciones con el bot nunca salen de tu dispositivo.",
-        "alt": "Pantalla Chat Bot con una conversación sobre cómo organizar el día"
+        "text": "Haz preguntas rápidas, incluso sin internet. Tus conversaciones con el bot nunca salen de tu dispositivo. Funciona en dispositivos con Apple Intelligence.",
+        "alt": "Pantalla Chat Bot con ideas como escribir un mensaje de cumpleaños o de buenos días"
       }
     ],
     "also_title": "También en la app",
     "also": [
       {
         "title": "Fuentes decorativas",
-        "text": "Escribe tu texto, elige uno de los 8 estilos y cópialo en un mensaje."
+        "text": "Escribe tu texto, elige uno de los 18 estilos y cópialo en un mensaje."
       },
       {
         "title": "Compartir ubicación",
@@ -196,7 +196,7 @@
       },
       {
         "q": "¿En qué idiomas está la app?",
-        "a": "18 idiomas: español, alemán, árabe, chino (simplificado), chino (tradicional), francés, hebreo, hindi, indonesio, inglés, italiano, japonés, neerlandés, portugués, rumano, ruso, turco y vietnamita."
+        "a": "19 idiomas: español, alemán, árabe, chino (simplificado), chino (tradicional), francés, hebreo, hindi, indonesio, inglés, italiano, japonés, malayo, neerlandés, portugués, rumano, ruso, turco y vietnamita."
       }
     ]
   },
@@ -220,7 +220,7 @@
   "legal": {
     "updated_label": "Última actualización",
     "updated": "9 de noviembre de 2026",
-    "updated_privacy": "18 de diciembre de 2026",
+    "updated_privacy": "21 de diciembre de 2026",
     "updated_terms": "16 de diciembre de 2026",
     "toc_title": "En esta página",
     "translation_note": "Este texto es una traducción del original en inglés. Si hay diferencias entre las dos versiones, prevalece la versión en inglés.",

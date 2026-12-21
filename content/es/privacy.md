@@ -40,7 +40,7 @@ La mayor parte de lo que gestiona la app nunca sale de tu iPhone o iPad.
 
 **Creador de estados.** Los estados que haces en Creador de estados se crean en tu dispositivo. Un estado solo sale de tu dispositivo cuando lo guardas en tu fototeca o lo compartes.
 
-**Chat bot de IA.** El bot usa un modelo de lenguaje almacenado en tu dispositivo. Tus preguntas y sus respuestas se procesan en el dispositivo y no se envían ni a nosotros ni a nadie más.
+**Chat bot de IA.** El bot usa el modelo de Apple que funciona en tu dispositivo y forma parte de Apple Intelligence. Tus preguntas y sus respuestas se procesan en el dispositivo y no se envían ni a nosotros ni a nadie más.
 
 **Bloqueo de la app.** De Face ID y Touch ID se encarga iOS. La app solo sabe si la comprobación se ha superado y nunca recibe los datos de tu cara ni de tu huella. Si estableces un código en la app, se guarda en tu dispositivo.
 

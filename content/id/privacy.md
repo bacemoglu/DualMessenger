@@ -40,7 +40,7 @@ Sebagian besar hal yang ditangani aplikasi tidak pernah keluar dari iPhone atau 
 
 **Pembuat Status.** Status yang Anda buat di Pembuat Status diproses di perangkat Anda. Status hanya keluar dari perangkat Anda jika Anda menyimpannya ke perpustakaan foto atau membagikannya.
 
-**Bot obrolan AI.** Bot ini menggunakan model bahasa yang disimpan di perangkat Anda. Pertanyaan Anda dan jawabannya diproses di perangkat dan tidak dikirim kepada kami atau siapa pun.
+**Bot obrolan AI.** Bot ini menggunakan model Apple yang berjalan di perangkat Anda dan merupakan bagian dari Apple Intelligence. Pertanyaan Anda dan jawabannya diproses di perangkat dan tidak dikirim kepada kami atau siapa pun.
 
 **Kunci aplikasi.** Face ID dan Touch ID ditangani oleh iOS. Aplikasi hanya mengetahui apakah pemeriksaan berhasil dan tidak pernah menerima data wajah atau sidik jari Anda. Jika Anda mengatur kode sandi di aplikasi, kode itu disimpan di perangkat Anda.
 

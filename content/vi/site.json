@@ -71,7 +71,7 @@
         "wide": true,
         "flip": true,
         "title": "Biến ảnh của bạn thành nhãn dán",
-        "text": "Chọn một tấm ảnh và nền sẽ được xóa giúp bạn. Thêm chữ nếu muốn và dùng nhãn dán của bạn trong WhatsApp. Ứng dụng cũng có sẵn các gói nhãn dán.",
+        "text": "Chọn một tấm ảnh và nền sẽ được xóa giúp bạn. Thêm chữ nếu muốn và dùng nhãn dán của bạn trong WhatsApp. Ứng dụng cũng có sẵn 20 gói với 400 nhãn dán.",
         "alt": "Màn hình Nhãn dán mới với ảnh một chú chó được biến thành nhãn dán có dòng chữ Good boy!"
       },
       {
@@ -113,15 +113,15 @@
       {
         "img": "bot",
         "title": "Bot AI chạy ngay trên thiết bị",
-        "text": "Đặt câu hỏi nhanh, kể cả khi ngoại tuyến. Cuộc trò chuyện của bạn với bot không bao giờ rời khỏi thiết bị.",
-        "alt": "Màn hình Chatbot với cuộc trò chuyện về việc lên kế hoạch cho một ngày"
+        "text": "Đặt câu hỏi nhanh, kể cả khi ngoại tuyến. Cuộc trò chuyện của bạn với bot không bao giờ rời khỏi thiết bị. Hoạt động trên các thiết bị có Apple Intelligence.",
+        "alt": "Màn hình Chatbot với các gợi ý như viết lời chúc sinh nhật hoặc lời chào buổi sáng"
       }
     ],
     "also_title": "Còn có trong ứng dụng",
     "also": [
       {
         "title": "Phông chữ cách điệu",
-        "text": "Nhập văn bản, chọn một trong 8 kiểu và sao chép vào tin nhắn."
+        "text": "Nhập văn bản, chọn một trong 18 kiểu và sao chép vào tin nhắn."
       },
       {
         "title": "Chia sẻ vị trí",
@@ -196,7 +196,7 @@
       },
       {
         "q": "Ứng dụng có những ngôn ngữ nào?",
-        "a": "18 ngôn ngữ: tiếng Việt, tiếng Anh, tiếng Ả Rập, tiếng Trung (Giản thể), tiếng Trung (Phồn thể), tiếng Hà Lan, tiếng Pháp, tiếng Đức, tiếng Do Thái, tiếng Hindi, tiếng Indonesia, tiếng Ý, tiếng Nhật, tiếng Bồ Đào Nha, tiếng Romania, tiếng Nga, tiếng Tây Ban Nha và tiếng Thổ Nhĩ Kỳ."
+        "a": "19 ngôn ngữ: tiếng Việt, tiếng Anh, tiếng Ả Rập, tiếng Trung (Giản thể), tiếng Trung (Phồn thể), tiếng Hà Lan, tiếng Pháp, tiếng Đức, tiếng Do Thái, tiếng Hindi, tiếng Indonesia, tiếng Ý, tiếng Nhật, tiếng Mã Lai, tiếng Bồ Đào Nha, tiếng Romania, tiếng Nga, tiếng Tây Ban Nha và tiếng Thổ Nhĩ Kỳ."
       }
     ]
   },
@@ -220,7 +220,7 @@
   "legal": {
     "updated_label": "Cập nhật lần cuối",
     "updated": "9 tháng 11 năm 2026",
-    "updated_privacy": "18 tháng 12 năm 2026",
+    "updated_privacy": "21 tháng 12 năm 2026",
     "updated_terms": "16 tháng 12 năm 2026",
     "toc_title": "Trên trang này",
     "translation_note": "Đây là bản dịch từ bản gốc tiếng Anh. Nếu hai bản có khác biệt, bản tiếng Anh được áp dụng.",

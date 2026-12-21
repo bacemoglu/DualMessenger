@@ -71,7 +71,7 @@
         "wide": true,
         "flip": true,
         "title": "Transformă-ți fotografiile în stickere",
-        "text": "Alege o fotografie, iar fundalul este eliminat pentru tine. Adaugă text dacă vrei și folosește-ți stickerele în WhatsApp. Ai și pachete gata făcute.",
+        "text": "Alege o fotografie, iar fundalul este eliminat pentru tine. Adaugă text dacă vrei și folosește-ți stickerele în WhatsApp. Ai și 20 de pachete gata făcute, cu 400 de stickere.",
         "alt": "Ecranul Sticker nou cu fotografia unui câine transformată într-un sticker pe care scrie Good boy!"
       },
       {
@@ -113,15 +113,15 @@
       {
         "img": "bot",
         "title": "Un bot AI care rulează pe dispozitivul tău",
-        "text": "Pune întrebări rapide, chiar și offline. Conversațiile tale cu botul nu părăsesc niciodată dispozitivul.",
-        "alt": "Ecranul Chatbot cu o conversație despre planificarea zilei"
+        "text": "Pune întrebări rapide, chiar și offline. Conversațiile tale cu botul nu părăsesc niciodată dispozitivul. Funcționează pe dispozitivele cu Apple Intelligence.",
+        "alt": "Ecranul Chatbot cu idei precum scrierea unui mesaj de ziua de naștere sau de bună dimineața"
       }
     ],
     "also_title": "Tot în aplicație",
     "also": [
       {
         "title": "Fonturi decorative",
-        "text": "Scrie textul, alege unul dintre cele 8 stiluri și copiază-l într-un mesaj."
+        "text": "Scrie textul, alege unul dintre cele 18 stiluri și copiază-l într-un mesaj."
       },
       {
         "title": "Trimiterea locației",
@@ -196,7 +196,7 @@
       },
       {
         "q": "În ce limbi este disponibilă aplicația?",
-        "a": "18 limbi: română, arabă, chineză (simplificată), chineză (tradițională), ebraică, engleză, franceză, germană, hindi, indoneziană, italiană, japoneză, neerlandeză, portugheză, rusă, spaniolă, turcă și vietnameză."
+        "a": "19 limbi: română, arabă, chineză (simplificată), chineză (tradițională), ebraică, engleză, franceză, germană, hindi, indoneziană, italiană, japoneză, malaeză, neerlandeză, portugheză, rusă, spaniolă, turcă și vietnameză."
       }
     ]
   },
@@ -220,7 +220,7 @@
   "legal": {
     "updated_label": "Ultima actualizare",
     "updated": "9 noiembrie 2026",
-    "updated_privacy": "18 decembrie 2026",
+    "updated_privacy": "21 decembrie 2026",
     "updated_terms": "16 decembrie 2026",
     "toc_title": "Pe această pagină",
     "translation_note": "Aceasta este o traducere a originalului în limba engleză. Dacă cele două versiuni diferă, se aplică versiunea în limba engleză.",

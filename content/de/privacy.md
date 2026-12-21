@@ -40,7 +40,7 @@ Das meiste, womit die App arbeitet, verlässt dein iPhone oder iPad nie.
 
 **Status-Ersteller.** Status, die du im Status-Ersteller erstellst, entstehen auf deinem Gerät. Ein Status verlässt dein Gerät nur, wenn du ihn in deiner Fotomediathek sicherst oder teilst.
 
-**KI-Chat-Bot.** Der Bot nutzt ein Sprachmodell, das auf deinem Gerät gespeichert ist. Deine Fragen und seine Antworten werden auf dem Gerät verarbeitet und weder an uns noch an andere gesendet.
+**KI-Chat-Bot.** Der Bot nutzt Apples Modell, das direkt auf deinem Gerät läuft und Teil von Apple Intelligence ist. Deine Fragen und seine Antworten werden auf dem Gerät verarbeitet und weder an uns noch an andere gesendet.
 
 **App-Sperre.** Face ID und Touch ID übernimmt iOS. Die App erfährt nur, ob die Prüfung erfolgreich war, und erhält niemals deine Gesichts- oder Fingerabdruckdaten. Wenn du in der App einen Code festlegst, wird er auf deinem Gerät gespeichert.
 

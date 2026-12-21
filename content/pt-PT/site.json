@@ -71,7 +71,7 @@
         "wide": true,
         "flip": true,
         "title": "Transforme as suas fotos em stickers",
-        "text": "Escolha uma fotografia e o fundo é removido automaticamente. Adicione texto, se quiser, e use os seus stickers no WhatsApp. Também há pacotes já prontos.",
+        "text": "Escolha uma fotografia e o fundo é removido automaticamente. Adicione texto, se quiser, e use os seus stickers no WhatsApp. Também há 20 pacotes já prontos com 400 stickers.",
         "alt": "Ecrã Novo autocolante com a fotografia de um cão transformada num sticker com texto"
       },
       {
@@ -113,15 +113,15 @@
       {
         "img": "bot",
         "title": "Um bot de IA que funciona no seu dispositivo",
-        "text": "Faça perguntas rápidas, mesmo sem internet. As suas conversas com o bot nunca saem do seu dispositivo.",
-        "alt": "Ecrã Chat Bot com uma conversa sobre como organizar o dia"
+        "text": "Faça perguntas rápidas, mesmo sem internet. As suas conversas com o bot nunca saem do seu dispositivo. Funciona em dispositivos com Apple Intelligence.",
+        "alt": "Ecrã Chat Bot com ideias como escrever uma mensagem de aniversário ou de bom dia"
       }
     ],
     "also_title": "Também na app",
     "also": [
       {
         "title": "Letras decorativas",
-        "text": "Escreva o texto, escolha um dos 8 estilos e copie-o para uma mensagem."
+        "text": "Escreva o texto, escolha um dos 18 estilos e copie-o para uma mensagem."
       },
       {
         "title": "Partilha de localização",
@@ -196,7 +196,7 @@
       },
       {
         "q": "Em que idiomas está disponível a app?",
-        "a": "18 idiomas: português, alemão, árabe, chinês (simplificado), chinês (tradicional), espanhol, francês, hebraico, hindi, indonésio, inglês, italiano, japonês, neerlandês, romeno, russo, turco e vietnamita."
+        "a": "19 idiomas: português, alemão, árabe, chinês (simplificado), chinês (tradicional), espanhol, francês, hebraico, hindi, indonésio, inglês, italiano, japonês, malaio, neerlandês, romeno, russo, turco e vietnamita."
       }
     ]
   },
@@ -220,7 +220,7 @@
   "legal": {
     "updated_label": "Última atualização",
     "updated": "9 de novembro de 2026",
-    "updated_privacy": "18 de dezembro de 2026",
+    "updated_privacy": "21 de dezembro de 2026",
     "updated_terms": "16 de dezembro de 2026",
     "toc_title": "Nesta página",
     "translation_note": "Este texto é uma tradução do original em inglês. Se houver diferenças entre as duas versões, prevalece a versão em inglês.",

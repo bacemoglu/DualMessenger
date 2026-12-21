@@ -40,7 +40,7 @@ Uygulamanın işlediği verilerin çoğu iPhone veya iPad’inizden hiç çıkma
 
 **Durum Hazırlayıcı.** Durum Hazırlayıcı’da hazırladığınız durumlar cihazınızda oluşturulur. Bir durum, yalnızca onu fotoğraf arşivinize kaydettiğinizde ya da paylaştığınızda cihazınızdan çıkar.
 
-**Yapay zekâ sohbet botu.** Bot, cihazınızda saklanan bir dil modeli kullanır. Sorularınız ve botun yanıtları cihazda işlenir; bize ya da başka birine gönderilmez.
+**Yapay zekâ sohbet botu.** Bot, Apple’ın cihazınızda çalışan ve Apple Intelligence’ın parçası olan modelini kullanır. Sorularınız ve botun yanıtları cihazda işlenir; bize ya da başka birine gönderilmez.
 
 **Uygulama kilidi.** Face ID ve Touch ID işlemlerini iOS yürütür. Uygulama yalnızca doğrulamanın başarılı olup olmadığını öğrenir; yüz veya parmak izi verileriniz uygulamaya hiçbir zaman ulaşmaz. Uygulamada bir şifre belirlerseniz bu şifre cihazınızda saklanır.
 

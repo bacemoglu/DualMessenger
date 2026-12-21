@@ -40,7 +40,7 @@ Cea mai mare parte din ce procesează aplicația nu părăsește niciodată iPho
 
 **Creare stare.** Stările pe care le creezi în Creare stare sunt realizate pe dispozitivul tău. O stare părăsește dispozitivul doar când o salvezi în biblioteca foto sau o partajezi.
 
-**Chatbot AI.** Botul folosește un model de limbaj stocat pe dispozitivul tău. Întrebările tale și răspunsurile lui sunt procesate pe dispozitiv și nu sunt trimise nici nouă, nici altcuiva.
+**Chatbot AI.** Botul folosește modelul Apple care rulează pe dispozitivul tău și face parte din Apple Intelligence. Întrebările tale și răspunsurile lui sunt procesate pe dispozitiv și nu sunt trimise nici nouă, nici altcuiva.
 
 **Blocarea aplicației.** Face ID și Touch ID sunt gestionate de iOS. Aplicația află doar dacă verificarea a reușit și nu primește niciodată datele feței sau ale amprentei tale. Dacă setezi un cod de acces în aplicație, acesta este stocat pe dispozitivul tău.
 

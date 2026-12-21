@@ -71,7 +71,7 @@
         "wide": true,
         "flip": true,
         "title": "Mach aus deinen Fotos eigene Sticker",
-        "text": "Wähle ein Foto und der Hintergrund wird für dich entfernt. Füge bei Bedarf Text hinzu und nutze deine Sticker in WhatsApp. Fertige Sticker-Pakete gibt es auch.",
+        "text": "Wähle ein Foto und der Hintergrund wird für dich entfernt. Füge bei Bedarf Text hinzu und nutze deine Sticker in WhatsApp. Dazu gibt es 20 fertige Sticker-Pakete mit 400 Stickern.",
         "alt": "Bildschirm „Neuer Aufkleber“ mit einem Hundefoto, das zu einem Sticker mit Text geworden ist"
       },
       {
@@ -113,15 +113,15 @@
       {
         "img": "bot",
         "title": "Ein KI-Bot, der auf deinem Gerät läuft",
-        "text": "Stelle schnelle Fragen, auch offline. Deine Unterhaltungen mit dem Bot verlassen dein Gerät nie.",
-        "alt": "Bildschirm „Chat-Bot“ mit einer Unterhaltung über die Tagesplanung"
+        "text": "Stelle schnelle Fragen, auch offline. Deine Unterhaltungen mit dem Bot verlassen dein Gerät nie. Funktioniert auf Geräten mit Apple Intelligence.",
+        "alt": "Bildschirm „Chat-Bot“ mit Ideen wie einer Geburtstagsnachricht oder einer Guten-Morgen-Nachricht"
       }
     ],
     "also_title": "Außerdem in der App",
     "also": [
       {
         "title": "Ausgefallene Schriften",
-        "text": "Gib deinen Text ein, wähle einen von 8 Stilen und kopiere ihn in eine Nachricht."
+        "text": "Gib deinen Text ein, wähle einen von 18 Stilen und kopiere ihn in eine Nachricht."
       },
       {
         "title": "Standort teilen",
@@ -196,7 +196,7 @@
       },
       {
         "q": "Welche Sprachen spricht die App?",
-        "a": "18 Sprachen: Deutsch, Arabisch, Chinesisch (vereinfacht), Chinesisch (traditionell), Englisch, Französisch, Hebräisch, Hindi, Indonesisch, Italienisch, Japanisch, Niederländisch, Portugiesisch, Rumänisch, Russisch, Spanisch, Türkisch und Vietnamesisch."
+        "a": "19 Sprachen: Deutsch, Arabisch, Chinesisch (vereinfacht), Chinesisch (traditionell), Englisch, Französisch, Hebräisch, Hindi, Indonesisch, Italienisch, Japanisch, Malaiisch, Niederländisch, Portugiesisch, Rumänisch, Russisch, Spanisch, Türkisch und Vietnamesisch."
       }
     ]
   },
@@ -220,7 +220,7 @@
   "legal": {
     "updated_label": "Zuletzt aktualisiert",
     "updated": "9. November 2026",
-    "updated_privacy": "18. Dezember 2026",
+    "updated_privacy": "21. Dezember 2026",
     "updated_terms": "16. Dezember 2026",
     "toc_title": "Auf dieser Seite",
     "translation_note": "Dies ist eine Übersetzung des englischen Originals. Weichen die beiden Fassungen voneinander ab, gilt die englische Fassung.",

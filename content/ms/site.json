@@ -71,7 +71,7 @@
         "wide": true,
         "flip": true,
         "title": "Jadikan foto anda pelekat",
-        "text": "Pilih foto dan latar belakangnya akan dibuang untuk anda. Tambah teks jika mahu dan gunakan pelekat anda dalam WhatsApp. Pek siap sedia juga ada.",
+        "text": "Pilih foto dan latar belakangnya akan dibuang untuk anda. Tambah teks jika mahu dan gunakan pelekat anda dalam WhatsApp. Ada juga 20 pek siap sedia dengan 400 pelekat.",
         "alt": "Skrin Pelekat Baharu dengan foto anjing yang dijadikan pelekat bertulis Budak baik!"
       },
       {
@@ -113,15 +113,15 @@
       {
         "img": "bot",
         "title": "Bot AI yang berjalan pada peranti anda",
-        "text": "Tanya soalan ringkas, walaupun di luar talian. Perbualan anda dengan bot tidak pernah meninggalkan peranti anda.",
-        "alt": "Skrin Bot Sembang dengan perbualan tentang merancang hari"
+        "text": "Tanya soalan ringkas, walaupun di luar talian. Perbualan anda dengan bot tidak pernah meninggalkan peranti anda. Berfungsi pada peranti dengan Apple Intelligence.",
+        "alt": "Skrin Bot Sembang dengan idea seperti menulis mesej hari jadi atau ucapan selamat pagi"
       }
     ],
     "also_title": "Juga dalam aplikasi",
     "also": [
       {
         "title": "Fon hiasan",
-        "text": "Taip teks anda, pilih satu daripada 8 gaya dan salin ke dalam mesej."
+        "text": "Taip teks anda, pilih satu daripada 18 gaya dan salin ke dalam mesej."
       },
       {
         "title": "Perkongsian lokasi",
@@ -196,7 +196,7 @@
       },
       {
         "q": "Dalam bahasa apakah aplikasi ini tersedia?",
-        "a": "18 bahasa: Inggeris, Arab, Belanda, Cina (Ringkas), Cina (Tradisional), Hindi, Ibrani, Indonesia, Itali, Jepun, Jerman, Perancis, Portugis, Romania, Rusia, Sepanyol, Turki dan Vietnam."
+        "a": "19 bahasa: Melayu, Inggeris, Arab, Belanda, Cina (Ringkas), Cina (Tradisional), Hindi, Ibrani, Indonesia, Itali, Jepun, Jerman, Perancis, Portugis, Romania, Rusia, Sepanyol, Turki dan Vietnam."
       }
     ]
   },
@@ -220,7 +220,7 @@
   "legal": {
     "updated_label": "Kemas kini terakhir",
     "updated": "9 November 2026",
-    "updated_privacy": "18 Disember 2026",
+    "updated_privacy": "21 Disember 2026",
     "updated_terms": "16 Disember 2026",
     "toc_title": "Di halaman ini",
     "translation_note": "Ini ialah terjemahan daripada versi asal dalam bahasa Inggeris. Jika kedua-dua versi berbeza, versi bahasa Inggeris terpakai.",

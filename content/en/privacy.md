@@ -40,7 +40,7 @@ Most of what the app handles never leaves your iPhone or iPad.
 
 **Status Maker.** Statuses that you make in Status Maker are created on your device. A status leaves your device only when you save it to your photo library or share it.
 
-**AI chat bot.** The bot uses a language model that is stored on your device. Your questions and its answers are processed on the device and are not sent to us or to anyone else.
+**AI chat bot.** The bot uses Apple’s on-device model, which is part of Apple Intelligence. Your questions and its answers are processed on the device and are not sent to us or to anyone else.
 
 **App lock.** Face ID and Touch ID are handled by iOS. The app only learns whether the check succeeded and never receives your face or fingerprint data. If you set a passcode in the app, it is stored on your device.
 
