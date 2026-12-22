@@ -413,6 +413,24 @@ html.duo .hero h1[style*="--fit-duo"] { --fit: var(--fit-duo) !important; }
 @media (min-width: 900px) {
   .hero-art .tablet.duo { --w: min(420px, 38vw); } /* fits the picture column when held sideways */
 }
+/* ---------- the pictures of the features stand right and left in turn on every device: right on the mint cards, left on the
+   peach ones, and on in turn through the last four. Wider screens place the coloured cards above; this is the rest.
+   Counted over all cards, so it relies on every card being shown on iPhone, iPhone Duo and iPad (as now). ---------- */
+@media (max-width: 719px) {
+  .feature:nth-child(odd) { grid-template-columns: minmax(0, 1fr) auto; }
+  .feature:nth-child(odd) > :is(.phone, .tablet) { grid-column: 2; grid-row: 1; }
+  .feature:nth-child(odd) > div:not(.phone):not(.tablet) { grid-column: 1; grid-row: 1; }
+}
+@media (min-width: 720px) and (max-width: 1039px) {
+  /* iPad held upright: the last four are rows as well, in line with the cards above */
+  html.ipad .feature:not(.feature-new) { grid-column: 1 / -1; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: center; align-content: center; gap: 40px; padding-inline: 48px; }
+  html.ipad .feature:not(.feature-new) .tablet { justify-self: center; grid-row: 1; }
+  html.ipad .feature:not(.feature-new) > div:not(.phone):not(.tablet) { grid-row: 1; max-width: 26rem; }
+  html.ipad .feature:not(.feature-new):nth-child(odd) .tablet { grid-column: 2; }
+  html.ipad .feature:not(.feature-new):nth-child(odd) > div:not(.phone):not(.tablet) { grid-column: 1; }
+  html.ipad .feature:not(.feature-new):nth-child(even) .tablet { grid-column: 1; }
+  html.ipad .feature:not(.feature-new):nth-child(even) > div:not(.phone):not(.tablet) { grid-column: 2; }
+}
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
