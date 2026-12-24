@@ -336,5 +336,26 @@
   }
 })();
 </script>
+<script>
+/* Counts the visit for our own statistics (privacy policy, section 5): page language, kind of device, the site the visitor came
+   from, and a tap on an App Store link. No cookie, and nothing is stored on the device: r is a random code that lives only as long
+   as this page and ties the tap to the visit. A reload, the back button and a change of language are not new visits. */
+(function () {
+  var n = navigator, a = n.userAgent, sent = 0, tapped = 0, from = '', how = '';
+  if (!n.sendBeacon || n.webdriver || !window.crypto) return;
+  try { from = new URL(document.referrer).host; } catch (e) {}
+  try { how = performance.getEntriesByType('navigation')[0].type; } catch (e) {}
+  var r = Array.from(crypto.getRandomValues(new Uint8Array(10)), function (x) { return (x + 256).toString(16).slice(1); }).join('');
+  var touchMac = n.maxTouchPoints > 1 && /Macintosh|iPad/.test(a) && !/iPhone/.test(a);
+  var device = /iPhone|iPod/.test(a) ? 0 : touchMac ? (Math.min(screen.width, screen.height) < 744 ? 0 : 3) : /Android/.test(a) ? 1 : 2;
+  var again = from === location.host || how === 'reload' || how === 'back_forward';
+  function send(what) { n.sendBeacon('https://ziyaret.dualmessengerplus.workers.dev/z', [what, r, 'ms', device, again ? '' : from].join('|')); }
+  function visit() { if (!sent && !again && document.visibilityState === 'visible') { sent = 1; send('z'); } }
+  visit(); document.addEventListener('visibilitychange', visit);
+  document.addEventListener('click', function (e) {
+    if (!tapped && e.target.closest && e.target.closest('a[href*="/id1131873369"]')) { tapped = 1; send(sent ? 'a' : 'b'); }
+  }, true);
+})();
+</script>
 </body>
 </html>
