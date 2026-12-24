@@ -108,7 +108,9 @@ h3 { font: 600 1.25rem var(--font-body); line-height: var(--lh-h3); letter-spaci
   font: 600 1rem/1.2 var(--font-body); letter-spacing: var(--track-ui); text-align: center; text-decoration: none;
 }
 .btn:hover { background: #17382A; }
-.btn-small { min-height: 44px; padding: 6px 18px; border-radius: 12px; font-size: 0.9375rem; }
+/* the header's button: green like the app icon beside it, so the black App Store badge is the only dark button at the top */
+.btn-small { min-height: 44px; padding: 6px 18px; border-radius: 12px; font-size: 0.9375rem; background: var(--leaf); }
+.btn-small:hover { background: #14602F; }
 .btn-light { background: #fff; color: var(--ink); }
 .btn-light:hover { background: #E4F3EA; }
 /* Apple's own "Download on the App Store" badge, artwork untouched. Apple wants it at least 40px high, with room of
