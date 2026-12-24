@@ -111,6 +111,10 @@ h3 { font: 600 1.25rem var(--font-body); line-height: var(--lh-h3); letter-spaci
 .btn-small { min-height: 44px; padding: 6px 18px; border-radius: 12px; font-size: 0.9375rem; }
 .btn-light { background: #fff; color: var(--ink); }
 .btn-light:hover { background: #E4F3EA; }
+/* Apple's own "Download on the App Store" badge, artwork untouched. Apple wants it at least 40px high, with room of
+   a quarter of its height left free around it. --badge is the height of its black box. */
+.store-badge { --badge: 56px; display: block; border-radius: calc(var(--badge) * 0.17); }
+.store-badge img { width: auto; max-width: none; height: calc(var(--badge) * var(--units, 40) / 40); }
 .text-link {
   display: inline-flex; align-items: center; min-height: 44px;
   color: var(--ink); font-weight: 600;
@@ -340,6 +344,7 @@ h3 { font: 600 1.25rem var(--font-body); line-height: var(--lh-h3); letter-spaci
 @media (min-width: 900px) {
   .hero-grid { grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr); gap: 48px; }
   .hero-art .phone { --w: 300px; }
+  .store-badge { --badge: 60px; }
   .faq { grid-template-columns: 1fr 1fr; }
   .cta-card { min-height: 420px; }
   .cta-copy { max-width: min(34rem, 54%); }
