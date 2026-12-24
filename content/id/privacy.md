@@ -76,7 +76,11 @@ Kami tidak menjual data Anda, dan kami tidak membagikannya kepada pengiklan atau
 
 ## 5. Situs web ini
 
-Situs web ini tidak menggunakan cookie, analitik, atau iklan. Seperti situs web lainnya, situs ini disajikan oleh penyedia hosting, yang memproses data teknis seperti alamat IP dan jenis browser Anda untuk menyajikan halaman dan menjaga keamanan layanan. Kami tidak menggunakan data ini untuk mengidentifikasi Anda.
+Situs web ini tidak menggunakan cookie atau iklan. Untuk mengetahui berapa banyak orang yang berkunjung dan dari negara mana saja, kami menghitung kunjungan dengan penghitung kecil milik kami sendiri. Pada setiap kunjungan, penghitung ini mencatat waktu, negara, bahasa halaman, jenis perangkat (seperti iPhone atau komputer), situs web asal Anda, dan apakah Anda mengetuk tombol App Store.
+
+Penghitung ini berjalan di Cloudflare. Cloudflare menentukan negara dari alamat IP Anda atas nama kami, dapat melakukannya di Amerika Serikat, dan menjelaskan praktiknya dalam [kebijakan privasinya](https://www.cloudflare.com/privacypolicy/). Kami tidak menyimpan alamat IP Anda, dan kami tidak dapat mengetahui siapa Anda atau apakah Anda pernah berkunjung sebelumnya.
+
+Seperti situs web lainnya, situs ini disajikan oleh penyedia hosting, yang memproses data teknis seperti alamat IP dan jenis browser Anda untuk menyajikan halaman dan menjaga keamanan layanan. Kami tidak menggunakan data ini untuk mengidentifikasi Anda.
 
 ## 6. Saat Anda menghubungi kami
 
@@ -92,7 +96,7 @@ Karena aplikasi tidak mengumpulkan data pribadi, biasanya tidak ada yang bisa ka
 
 Bergantung pada tempat tinggal Anda, misalnya di Uni Eropa, Inggris Raya, atau Turki, Anda mungkin berhak mengakses, memperbaiki, atau menghapus data pribadi, menolak penggunaannya, dan mengajukan keluhan kepada otoritas perlindungan data setempat. Untuk menggunakan hak-hak ini, kirim email ke [info@dualmessengerplus.com](mailto:info@dualmessengerplus.com). Kami akan membalas dalam 30 hari.
 
-Jika undang-undang perlindungan data mensyaratkan dasar hukum, kami mengandalkan kontrak kami dengan Anda untuk menyediakan aplikasi dan langganan Anda, serta kepentingan sah kami dalam menjawab pesan Anda.
+Jika undang-undang perlindungan data mensyaratkan dasar hukum, kami mengandalkan kontrak kami dengan Anda untuk menyediakan aplikasi dan langganan Anda, serta kepentingan sah kami dalam menjawab pesan Anda dan mengetahui berapa banyak orang yang mengunjungi situs web ini.
 
 ## 9. Perubahan pada kebijakan ini
 

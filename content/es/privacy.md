@@ -76,7 +76,11 @@ No vendemos tus datos ni los compartimos con anunciantes o intermediarios de dat
 
 ## 5. Este sitio web
 
-Este sitio web no usa cookies, analítica ni publicidad. Como cualquier sitio web, lo sirve un proveedor de alojamiento, que trata datos técnicos como tu dirección IP y el tipo de navegador para entregar las páginas y mantener el servicio seguro. No usamos estos datos para identificarte.
+Este sitio web no usa cookies ni publicidad. Para saber cuántas personas lo visitan y desde qué países, contamos las visitas con un pequeño contador propio. En cada visita, el contador anota la hora, el país, el idioma de la página, el tipo de dispositivo (como un iPhone o un ordenador), el sitio web del que vienes y si tocas el botón del App Store.
+
+El contador funciona en Cloudflare. Cloudflare determina el país a partir de tu dirección IP por encargo nuestro, puede hacerlo en Estados Unidos y describe sus prácticas en su [política de privacidad](https://www.cloudflare.com/privacypolicy/). No guardamos tu dirección IP y no podemos saber quién eres ni si ya habías visitado el sitio.
+
+Como cualquier sitio web, este también lo sirve un proveedor de alojamiento, que trata datos técnicos como tu dirección IP y el tipo de navegador para entregar las páginas y mantener el servicio seguro. No usamos estos datos para identificarte.
 
 ## 6. Cuando nos escribes
 
@@ -92,7 +96,7 @@ Como la app no recopila datos personales, normalmente no hay nada que podamos en
 
 Según dónde vivas, por ejemplo en la Unión Europea, el Reino Unido o Turquía, puedes tener derecho a acceder a tus datos personales, a rectificarlos o suprimirlos, a oponerte a su uso y a presentar una reclamación ante tu autoridad local de protección de datos. Para ejercer estos derechos, escribe a [info@dualmessengerplus.com](mailto:info@dualmessengerplus.com). Te responderemos en un plazo de 30 días.
 
-Cuando la normativa de protección de datos exige una base jurídica, nos basamos en nuestro contrato contigo para ofrecerte la app y tu suscripción, y en nuestro interés legítimo en responder a tus mensajes.
+Cuando la normativa de protección de datos exige una base jurídica, nos basamos en nuestro contrato contigo para ofrecerte la app y tu suscripción, y en nuestro interés legítimo en responder a tus mensajes y en saber cuántas personas visitan este sitio web.
 
 ## 9. Cambios en esta política
 

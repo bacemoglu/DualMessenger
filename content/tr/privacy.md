@@ -76,7 +76,11 @@ Verilerinizi satmayız; reklamverenlerle veya veri simsarlarıyla da paylaşmay�
 
 ## 5. Bu web sitesi
 
-Bu web sitesi çerez, analiz veya reklam kullanmaz. Her web sitesi gibi bu site de bir barındırma sağlayıcısı tarafından sunulur; bu sağlayıcı, sayfaları iletmek ve hizmeti güvende tutmak için IP adresiniz ve tarayıcı türünüz gibi teknik verileri işler. Bu verileri kimliğinizi belirlemek için kullanmayız.
+Bu web sitesi çerez ve reklam kullanmaz. Siteyi kaç kişinin, hangi ülkelerden ziyaret ettiğini bilmek için ziyaretleri kendimize ait küçük bir sayaçla sayarız. Sayaç her ziyarette zamanı, ülkeyi, sayfanın dilini, cihaz türünü (iPhone veya bilgisayar gibi), hangi web sitesinden geldiğinizi ve App Store düğmesine dokunup dokunmadığınızı not eder.
+
+Sayaç Cloudflare üzerinde çalışır. Cloudflare, ülkeyi bizim adımıza IP adresinizden belirler, bunu Amerika Birleşik Devletleri’nde yapabilir ve uygulamalarını kendi [gizlilik politikasında](https://www.cloudflare.com/privacypolicy/) açıklar. IP adresinizi saklamayız; kim olduğunuzu ya da siteye daha önce gelip gelmediğinizi bilemeyiz.
+
+Her web sitesi gibi bu site de bir barındırma sağlayıcısı tarafından sunulur; bu sağlayıcı, sayfaları iletmek ve hizmeti güvende tutmak için IP adresiniz ve tarayıcı türünüz gibi teknik verileri işler. Bu verileri kimliğinizi belirlemek için kullanmayız.
 
 ## 6. Bizimle iletişime geçtiğinizde
 
@@ -92,7 +96,7 @@ Uygulama kişisel veri toplamadığı için genellikle size verebileceğimiz, d�
 
 Yaşadığınız yere bağlı olarak, örneğin Avrupa Birliği’nde, Birleşik Krallık’ta veya Türkiye’de, kişisel verilere erişme, bunları düzeltme veya silme, kullanılmalarına itiraz etme ve yerel veri koruma kurumunuza şikâyette bulunma hakkınız olabilir. Bu hakları kullanmak için [info@dualmessengerplus.com](mailto:info@dualmessengerplus.com) adresine yazın. 30 gün içinde yanıt veririz.
 
-Veri koruma mevzuatının hukuki dayanak gerektirdiği durumlarda, uygulamayı ve aboneliğinizi sağlamak için sizinle aramızdaki sözleşmeye ve mesajlarınızı yanıtlamaktaki meşru menfaatimize dayanırız.
+Veri koruma mevzuatının hukuki dayanak gerektirdiği durumlarda, uygulamayı ve aboneliğinizi sağlamak için sizinle aramızdaki sözleşmeye ve mesajlarınızı yanıtlama ile bu web sitesini kaç kişinin ziyaret ettiğini bilme konusundaki meşru menfaatimize dayanırız.
 
 ## 9. Bu politikadaki değişiklikler
 

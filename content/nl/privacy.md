@@ -76,7 +76,11 @@ We verkopen je gegevens niet en delen ze niet met adverteerders of datahandelare
 
 ## 5. Deze website
 
-Deze website gebruikt geen cookies, analysetools of advertenties. Zoals elke website wordt deze site geleverd door een hostingprovider, die technische gegevens zoals je IP-adres en browsertype verwerkt om de pagina’s te leveren en de dienst veilig te houden. We gebruiken deze gegevens niet om je te identificeren.
+Deze website gebruikt geen cookies en geen advertenties. Om te weten hoeveel mensen de website bezoeken en uit welke landen ze komen, tellen we de bezoeken met een kleine eigen teller. Bij elk bezoek noteert de teller het tijdstip, het land, de taal van de pagina, het type apparaat (zoals iPhone of computer), de website waar je vandaan komt en of je op de App Store-knop tikt.
+
+De teller draait bij Cloudflare. Cloudflare bepaalt het land namens ons aan de hand van je IP-adres, kan dat in de Verenigde Staten doen en beschrijft zijn werkwijze in zijn [privacybeleid](https://www.cloudflare.com/privacypolicy/). We bewaren je IP-adres niet. We kunnen niet zien wie je bent, en ook niet of je hier al eerder was.
+
+Zoals elke website wordt ook deze geleverd door een hostingprovider, die technische gegevens zoals je IP-adres en browsertype verwerkt om de pagina’s te leveren en de dienst veilig te houden. We gebruiken deze gegevens niet om je te identificeren.
 
 ## 6. Als je contact met ons opneemt
 
@@ -92,7 +96,7 @@ Omdat de app geen persoonsgegevens verzamelt, is er meestal niets wat wij kunnen
 
 Afhankelijk van waar je woont, bijvoorbeeld in de Europese Unie, het Verenigd Koninkrijk of Türkiye, heb je mogelijk het recht om persoonsgegevens in te zien, te corrigeren of te verwijderen, om bezwaar te maken tegen het gebruik ervan en om een klacht in te dienen bij de gegevensbeschermingsautoriteit in je land. Wil je deze rechten uitoefenen, mail dan naar [info@dualmessengerplus.com](mailto:info@dualmessengerplus.com). We antwoorden binnen 30 dagen.
 
-Waar de wetgeving voor gegevensbescherming een rechtsgrond vereist, baseren we ons op onze overeenkomst met jou om de app en je abonnement te leveren, en op ons gerechtvaardigd belang bij het beantwoorden van je berichten.
+Waar de wetgeving voor gegevensbescherming een rechtsgrond vereist, baseren we ons op onze overeenkomst met jou om de app en je abonnement te leveren, en op ons gerechtvaardigd belang om je berichten te beantwoorden en te weten hoeveel mensen deze website bezoeken.
 
 ## 9. Wijzigingen in dit beleid
 

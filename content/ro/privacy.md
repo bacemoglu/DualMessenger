@@ -76,7 +76,11 @@ Nu vindem datele tale și nu le partajăm cu agenți de publicitate sau brokeri 
 
 ## 5. Acest site
 
-Acest site nu folosește cookie-uri, instrumente de analiză sau publicitate. Ca orice site, este livrat de un furnizor de găzduire, care procesează date tehnice precum adresa ta IP și tipul browserului pentru a livra paginile și a menține serviciul în siguranță. Nu folosim aceste date ca să te identificăm.
+Acest site nu folosește cookie-uri sau publicitate. Ca să știm câți oameni îl vizitează și din ce țări, numărăm vizitele cu un mic contor propriu. La fiecare vizită, contorul notează ora, țara, limba paginii, tipul dispozitivului (de exemplu, iPhone sau computer), site-ul de pe care ai venit și dacă apeși butonul App Store.
+
+Contorul rulează pe Cloudflare. Cloudflare stabilește țara pe baza adresei tale IP în numele nostru, poate face acest lucru în Statele Unite și își descrie practicile în [politica sa de confidențialitate](https://www.cloudflare.com/privacypolicy/). Nu stocăm adresa ta IP și nu putem ști cine ești sau dacă ai mai vizitat site-ul.
+
+Ca orice site, și acesta este livrat de un furnizor de găzduire, care procesează date tehnice precum adresa ta IP și tipul browserului pentru a livra paginile și a menține serviciul în siguranță. Nu folosim aceste date ca să te identificăm.
 
 ## 6. Când ne contactezi
 
@@ -92,7 +96,7 @@ Deoarece aplicația nu colectează date personale, de obicei nu avem nimic de fu
 
 În funcție de locul în care locuiești, de exemplu în Uniunea Europeană, în Regatul Unit sau în Turcia, poți avea dreptul de a accesa, de a corecta sau de a șterge datele personale, de a te opune utilizării lor și de a depune o plângere la autoritatea locală pentru protecția datelor. Pentru a-ți exercita aceste drepturi, scrie-ne la [info@dualmessengerplus.com](mailto:info@dualmessengerplus.com). Îți vom răspunde în 30 de zile.
 
-Acolo unde legislația privind protecția datelor cere un temei juridic, ne bazăm pe contractul încheiat cu tine pentru furnizarea aplicației și a abonamentului și pe interesul nostru legitim de a răspunde mesajelor tale.
+Acolo unde legislația privind protecția datelor cere un temei juridic, ne bazăm pe contractul încheiat cu tine pentru furnizarea aplicației și a abonamentului și pe interesul nostru legitim de a răspunde mesajelor tale și de a ști câți oameni vizitează acest site.
 
 ## 9. Modificări ale acestei politici
 

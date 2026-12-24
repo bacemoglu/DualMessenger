@@ -16,6 +16,7 @@ SITE = 'https://www.dualmessengerplus.com/'
 APP_ID = '1131873369'
 STORE = 'https://apps.apple.com/app/id' + APP_ID
 EMAIL = 'info@dualmessengerplus.com'
+COUNTER = 'https://ziyaret.dualmessengerplus.workers.dev/z'   # our own visit counter, home pages only (privacy policy, section 5)
 
 # code (content folder), slug (URL folder), hreflang, name in the language itself: in menu order
 LANGS = [
@@ -45,7 +46,7 @@ LRM = '‎'
 KINDS = ('home', 'privacy', 'terms')
 
 env = Environment(loader=FileSystemLoader(os.path.join(ROOT, 'templates')), autoescape=True, undefined=StrictUndefined)
-env.globals.update(email=EMAIL, app_id=APP_ID, site=SITE)
+env.globals.update(email=EMAIL, app_id=APP_ID, site=SITE, counter=COUNTER)
 # The stylesheet link carries a hash of site.css, so a browser or the CDN never pairs a new page with an older
 # stylesheet it still has cached (right after an update that shows as unstyled iPad pictures).
 import hashlib
@@ -257,7 +258,7 @@ def build_dist():
             menu = [dict(name=n, hreflang=h, href=rel(here, page_path(s, kind)), current=(c == code), home_key='') for c, s, h, n in langs]
             alternates = [dict(hreflang=h, url=SITE + page_path(s, kind)) for c, s, h, n in langs] + [dict(hreflang='x-default', url=SITE + page_path('', kind))]
             hint_map = {c: [T[c]['language']['hint'], rel(here, page_path(s, kind))] for c, s, h, n in langs if c != code}
-            common = dict(t=t, u=u, ids=ids, langs=menu, alternates=alternates if len(langs) > 1 else [], hint_map=hint_map,
+            common = dict(t=t, u=u, ids=ids, slug=slug or 'en', langs=menu, alternates=alternates if len(langs) > 1 else [], hint_map=hint_map,
                           badge=badge(slug), preload=preload_fonts(code), canonical=SITE + here, robots='',
                           og_image=SITE + (og_file if os.path.isfile(os.path.join(ROOT, 'static', 'img', code, 'og.png')) else 'assets/img/og.png'))
             if kind == 'home':

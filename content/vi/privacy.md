@@ -76,7 +76,11 @@ Chúng tôi không bán dữ liệu của bạn và không chia sẻ dữ liệu
 
 ## 5. Trang web này
 
-Trang web này không dùng cookie, công cụ phân tích hay quảng cáo. Như mọi trang web khác, trang được cung cấp qua một nhà cung cấp dịch vụ lưu trữ, bên này xử lý dữ liệu kỹ thuật như địa chỉ IP và loại trình duyệt của bạn để hiển thị trang và giữ an toàn cho dịch vụ. Chúng tôi không dùng dữ liệu này để nhận dạng bạn.
+Trang web này không dùng cookie hay quảng cáo. Để biết có bao nhiêu người ghé thăm và từ những quốc gia nào, chúng tôi đếm lượt truy cập bằng một bộ đếm nhỏ của riêng mình. Ở mỗi lượt truy cập, bộ đếm ghi lại thời gian, quốc gia, ngôn ngữ của trang, loại thiết bị (như iPhone hoặc máy tính), trang web đã dẫn bạn tới đây và việc bạn có chạm vào nút App Store hay không.
+
+Bộ đếm chạy trên Cloudflare. Cloudflare thay mặt chúng tôi xác định quốc gia từ địa chỉ IP của bạn, có thể xử lý tại Hoa Kỳ, và mô tả cách làm của mình trong [chính sách quyền riêng tư](https://www.cloudflare.com/privacypolicy/). Chúng tôi không lưu địa chỉ IP của bạn, và không thể biết bạn là ai hay trước đây bạn đã từng ghé thăm hay chưa.
+
+Như mọi trang web khác, trang này được cung cấp qua một nhà cung cấp dịch vụ lưu trữ, bên này xử lý dữ liệu kỹ thuật như địa chỉ IP và loại trình duyệt của bạn để hiển thị trang và giữ an toàn cho dịch vụ. Chúng tôi không dùng dữ liệu này để nhận dạng bạn.
 
 ## 6. Khi bạn liên hệ với chúng tôi
 
@@ -92,7 +96,7 @@ Vì ứng dụng không thu thập dữ liệu cá nhân, thường không có g
 
 Tùy nơi bạn sống, ví dụ ở Liên minh châu Âu, Vương quốc Anh hoặc Thổ Nhĩ Kỳ, bạn có thể có quyền truy cập, chỉnh sửa hoặc xóa dữ liệu cá nhân, phản đối việc sử dụng dữ liệu đó, và khiếu nại với cơ quan bảo vệ dữ liệu tại nơi bạn sống. Để thực hiện các quyền này, hãy viết thư tới [info@dualmessengerplus.com](mailto:info@dualmessengerplus.com). Chúng tôi sẽ trả lời trong vòng 30 ngày.
 
-Khi luật bảo vệ dữ liệu yêu cầu cơ sở pháp lý, chúng tôi dựa vào hợp đồng với bạn để cung cấp ứng dụng và gói đăng ký, và vào lợi ích chính đáng của chúng tôi trong việc trả lời tin nhắn của bạn.
+Khi luật bảo vệ dữ liệu yêu cầu cơ sở pháp lý, chúng tôi dựa vào hợp đồng với bạn để cung cấp ứng dụng và gói đăng ký, và vào lợi ích chính đáng của chúng tôi trong việc trả lời tin nhắn của bạn và biết có bao nhiêu người ghé thăm trang web này.
 
 ## 9. Thay đổi chính sách này
 

@@ -76,7 +76,11 @@ Nous ne vendons pas vos données, et nous ne les partageons ni avec des annonceu
 
 ## 5. Ce site web
 
-Ce site web n’utilise ni cookies, ni outils d’analyse, ni publicité. Comme tout site web, il est diffusé par un hébergeur, qui traite des données techniques telles que votre adresse IP et le type de votre navigateur pour afficher les pages et assurer la sécurité du service. Nous n’utilisons pas ces données pour vous identifier.
+Ce site web n’utilise ni cookies ni publicité. Pour savoir combien de personnes le visitent et depuis quels pays, nous comptons les visites avec notre propre petit compteur. À chaque visite, le compteur note l’heure, le pays, la langue de la page, le type d’appareil (iPhone ou ordinateur, par exemple), le site web d’où vous venez et si vous touchez le bouton de l’App Store.
+
+Le compteur fonctionne chez Cloudflare. Cloudflare détermine le pays à partir de votre adresse IP pour notre compte, peut le faire aux États-Unis, et décrit ses pratiques dans sa [politique de confidentialité](https://www.cloudflare.com/privacypolicy/). Nous ne conservons pas votre adresse IP et nous ne pouvons savoir ni qui vous êtes ni si vous avez déjà visité ce site.
+
+Comme tout site web, celui-ci est diffusé par un hébergeur, qui traite des données techniques telles que votre adresse IP et le type de votre navigateur pour afficher les pages et assurer la sécurité du service. Nous n’utilisons pas ces données pour vous identifier.
 
 ## 6. Lorsque vous nous contactez
 
@@ -92,7 +96,7 @@ Comme l’app ne collecte pas de données personnelles, nous n’avons général
 
 Selon l’endroit où vous vivez, par exemple dans l’Union européenne, au Royaume-Uni ou en Turquie, vous pouvez avoir le droit d’accéder à vos données personnelles, de les faire rectifier ou supprimer, de vous opposer à leur utilisation et d’introduire une réclamation auprès de votre autorité locale de protection des données. Pour exercer ces droits, écrivez à [info@dualmessengerplus.com](mailto:info@dualmessengerplus.com). Nous vous répondrons dans un délai de 30 jours.
 
-Lorsque le droit de la protection des données exige une base légale, nous nous fondons sur le contrat conclu avec vous pour fournir l’app et votre abonnement, et sur notre intérêt légitime à répondre à vos messages.
+Lorsque le droit de la protection des données exige une base légale, nous nous fondons sur le contrat conclu avec vous pour fournir l’app et votre abonnement, et sur notre intérêt légitime à répondre à vos messages et à savoir combien de personnes visitent ce site web.
 
 ## 9. Modifications de cette politique
 

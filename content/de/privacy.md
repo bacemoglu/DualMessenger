@@ -76,7 +76,11 @@ Wir verkaufen deine Daten nicht und geben sie weder an Werbetreibende noch an Da
 
 ## 5. Diese Website
 
-Diese Website verwendet keine Cookies, keine Analyse-Tools und keine Werbung. Wie jede Website wird sie von einem Hosting-Anbieter ausgeliefert, der technische Daten wie deine IP-Adresse und deinen Browsertyp verarbeitet, um die Seiten auszuliefern und den Dienst sicher zu halten. Wir verwenden diese Daten nicht, um dich zu identifizieren.
+Diese Website verwendet keine Cookies und keine Werbung. Um zu wissen, wie viele Menschen sie besuchen und aus welchen Ländern, zählen wir die Besuche mit einem kleinen eigenen Zähler. Bei jedem Besuch notiert er den Zeitpunkt, das Land, die Sprache der Seite, die Art des Geräts (etwa iPhone oder Computer), die Website, von der du kommst, und ob du auf den Button zum App Store tippst.
+
+Der Zähler läuft bei Cloudflare. Cloudflare ermittelt das Land in unserem Auftrag anhand deiner IP-Adresse, möglicherweise in den USA, und beschreibt seine Vorgehensweise in seiner [Datenschutzrichtlinie](https://www.cloudflare.com/privacypolicy/). Wir speichern deine IP-Adresse nicht und können nicht erkennen, wer du bist oder ob du schon einmal hier warst.
+
+Wie jede Website wird auch diese von einem Hosting-Anbieter ausgeliefert, der technische Daten wie deine IP-Adresse und deinen Browsertyp verarbeitet, um die Seiten auszuliefern und den Dienst sicher zu halten. Wir verwenden diese Daten nicht, um dich zu identifizieren.
 
 ## 6. Wenn du uns kontaktierst
 
@@ -92,7 +96,7 @@ Da die App keine personenbezogenen Daten erhebt, gibt es für uns in der Regel n
 
 Je nachdem, wo du lebst, zum Beispiel in der Europäischen Union, im Vereinigten Königreich oder in der Türkei, hast du möglicherweise das Recht, Auskunft über personenbezogene Daten zu erhalten, sie berichtigen oder löschen zu lassen, ihrer Verwendung zu widersprechen und dich bei deiner örtlichen Datenschutzbehörde zu beschweren. Um diese Rechte wahrzunehmen, schreibe uns an [info@dualmessengerplus.com](mailto:info@dualmessengerplus.com). Wir antworten innerhalb von 30 Tagen.
 
-Soweit das Datenschutzrecht eine Rechtsgrundlage verlangt, stützen wir uns auf unseren Vertrag mit dir über die Bereitstellung der App und deines Abos sowie auf unser berechtigtes Interesse daran, deine Nachrichten zu beantworten.
+Soweit das Datenschutzrecht eine Rechtsgrundlage verlangt, stützen wir uns auf unseren Vertrag mit dir über die Bereitstellung der App und deines Abos sowie auf unser berechtigtes Interesse daran, deine Nachrichten zu beantworten und zu wissen, wie viele Menschen diese Website besuchen.
 
 ## 9. Änderungen dieser Datenschutzerklärung
 

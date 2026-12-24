@@ -76,7 +76,11 @@ We do not sell your data, and we do not share it with advertisers or data broker
 
 ## 5. This website
 
-This website does not use cookies, analytics or advertising. Like any website, it is delivered by a hosting provider, which processes technical data such as your IP address and browser type to deliver the pages and keep the service secure. We do not use this data to identify you.
+This website uses no cookies and no advertising. To know how many people visit it and from which countries, we count visits with a small counter of our own. For each visit, the counter notes the time, the country, the language of the page, the type of device (such as iPhone or computer), the website you came from and whether you tap the App Store button.
+
+The counter runs on Cloudflare. Cloudflare determines the country from your IP address on our behalf, may do so in the United States, and describes its practices in its [privacy policy](https://www.cloudflare.com/privacypolicy/). We do not store your IP address, and we cannot tell who you are or whether you have visited before.
+
+Like any website, this one is delivered by a hosting provider, which processes technical data such as your IP address and browser type to deliver the pages and keep the service secure. We do not use this data to identify you.
 
 ## 6. When you contact us
 
@@ -92,7 +96,7 @@ Because the app does not collect personal data, there is usually nothing for us 
 
 Depending on where you live, for example in the European Union, the United Kingdom or Türkiye, you may have the right to access, correct or delete personal data, to object to its use, and to complain to your local data protection authority. To use these rights, write to [info@dualmessengerplus.com](mailto:info@dualmessengerplus.com). We will reply within 30 days.
 
-Where data protection law requires a legal basis, we rely on our contract with you to provide the app and your subscription, and on our legitimate interest in answering your messages.
+Where data protection law requires a legal basis, we rely on our contract with you to provide the app and your subscription, and on our legitimate interest in answering your messages and in knowing how many people visit this website.
 
 ## 9. Changes to this policy
 

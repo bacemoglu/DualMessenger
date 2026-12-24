@@ -21,6 +21,8 @@ This writes two folders (both ignored by git):
   English (`content/en`) is the original, the other 14 folders are translations.
 - `templates/`: page templates. `static/`: stylesheet, fonts and images.
 - `build.py`: the language list, the site address, the App Store id and the contact address.
+- The visit counter: a short script at the end of `templates/page.j2`, on the home pages only. It reports to our own small
+  Cloudflare Worker (`COUNTER` in `build.py`). Section 5 of every `privacy.md` says what it notes; keep the two in step.
 - `tools/`: checks and helpers.
   - `check_lang.py CODE ...` compares a translation's structure with the English original.
   - `linkcheck.py` checks links and language tags in `dist/`.

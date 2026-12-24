@@ -76,7 +76,11 @@ Kami tidak menjual data anda, dan kami tidak berkongsinya dengan pengiklan atau 
 
 ## 5. Laman web ini
 
-Laman web ini tidak menggunakan kuki, analitik atau pengiklanan. Seperti mana-mana laman web, laman ini disampaikan oleh penyedia pengehosan, yang memproses data teknikal seperti alamat IP dan jenis pelayar anda untuk menyampaikan halaman dan memastikan perkhidmatan selamat. Kami tidak menggunakan data ini untuk mengenal pasti anda.
+Laman web ini tidak menggunakan kuki atau pengiklanan. Untuk mengetahui berapa ramai orang yang melawatnya dan dari negara mana, kami mengira lawatan dengan pembilang kecil kami sendiri. Pada setiap lawatan, pembilang ini mencatat masa, negara, bahasa halaman, jenis peranti (seperti iPhone atau komputer), laman web asal anda dan sama ada anda mengetik butang App Store.
+
+Pembilang ini berjalan di Cloudflare. Cloudflare menentukan negara daripada alamat IP anda bagi pihak kami, mungkin melakukannya di Amerika Syarikat, dan menerangkan amalannya dalam [dasar privasinya](https://www.cloudflare.com/privacypolicy/). Kami tidak menyimpan alamat IP anda, dan kami tidak dapat mengetahui siapa anda atau sama ada anda pernah melawat sebelum ini.
+
+Seperti mana-mana laman web, laman ini disampaikan oleh penyedia pengehosan, yang memproses data teknikal seperti alamat IP dan jenis pelayar anda untuk menyampaikan halaman dan memastikan perkhidmatan selamat. Kami tidak menggunakan data ini untuk mengenal pasti anda.
 
 ## 6. Apabila anda menghubungi kami
 
@@ -92,7 +96,7 @@ Oleh sebab aplikasi ini tidak mengumpul data peribadi, biasanya tiada apa-apa un
 
 Bergantung pada tempat tinggal anda, contohnya di Kesatuan Eropah, United Kingdom atau Türkiye, anda mungkin mempunyai hak untuk mengakses, membetulkan atau memadam data peribadi, membantah penggunaannya, dan membuat aduan kepada pihak berkuasa perlindungan data tempatan anda. Untuk menggunakan hak ini, tulis kepada [info@dualmessengerplus.com](mailto:info@dualmessengerplus.com). Kami akan membalas dalam tempoh 30 hari.
 
-Jika undang-undang perlindungan data memerlukan asas undang-undang, kami bergantung pada kontrak kami dengan anda untuk menyediakan aplikasi dan langganan anda, dan pada kepentingan sah kami untuk menjawab mesej anda.
+Jika undang-undang perlindungan data memerlukan asas undang-undang, kami bergantung pada kontrak kami dengan anda untuk menyediakan aplikasi dan langganan anda, dan pada kepentingan sah kami untuk menjawab mesej anda dan mengetahui berapa ramai orang yang melawat laman web ini.
 
 ## 9. Perubahan pada dasar ini
 
