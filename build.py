@@ -200,6 +200,21 @@ def copy_assets(dest, langs):
     shutil.copytree(os.path.join(ROOT, 'static', 'fonts'), os.path.join(dest, 'fonts'))
 
 
+# Apple's own App Store badges, one per language, exactly as downloaded from Apple (App Store marketing guidelines):
+# static/img/<code>/app-store-badge.svg, never redrawn or edited. The black box is 40 units high in all of them; the
+# Hebrew and the Hindi file carry empty room around it (top, right, bottom, left), which a negative margin takes back,
+# so the badge is equally large in every language.
+BADGE_ROOM = {'he': (1, 1, 1, 1), 'hi': (0, 1, 1, 0)}
+
+
+def store_badge(code):
+    svg = read('static', 'img', code, 'app-store-badge.svg')
+    w, h = (float(x) for x in re.search(r'viewBox="0 0 ([\d.]+) ([\d.]+)"', svg).groups())
+    room = BADGE_ROOM.get(code)
+    style = '--units: %g; margin: %s' % (h, ' '.join('calc(var(--badge) * %g)' % (-r / 40) if r else '0' for r in room)) if room else ''
+    return dict(w=round(w), h=round(h), style=style)
+
+
 def ipad_imgs(code):
     """Names of the iPad screens (static/img/<code>/ipad-<name>.webp) a language has; iPad visitors see these."""
     d = os.path.join(ROOT, 'static', 'img', code)
@@ -233,7 +248,7 @@ def build_dist():
             home = rel(here, page_path(slug, 'home'))
             anchors = '' if kind == 'home' else home
             og_file = 'assets/img/%s/og.png' % code
-            u = dict(root=rel(here, '') if here else '', assets=rel(here, 'assets/'), img=rel(here, 'assets/img/%s/' % code), home=home, ipad=ipad_imgs(code), duo=duo_imgs(code),
+            u = dict(root=rel(here, '') if here else '', assets=rel(here, 'assets/'), img=rel(here, 'assets/img/%s/' % code), home=home, ipad=ipad_imgs(code), duo=duo_imgs(code), badge=store_badge(code),
                      features=anchors + '#features', how=anchors + '#how-it-works', contact=anchors + '#contact',
                      privacy=rel(here, page_path(slug, 'privacy')), terms=rel(here, page_path(slug, 'terms')),
                      languages='#languages', store=STORE,
@@ -299,7 +314,7 @@ def build_preview(title='Dual Messenger+'):
         t = T[code]; pre = (slug + '-') if slug else ''
         ids = dict(home=home_key(slug), privacy=pre + 'privacy', terms=pre + 'terms', features=pre + 'features', how=pre + 'how-it-works',
                    contact=pre + 'contact', questions=pre + 'questions', languages=pre + 'languages')
-        u = dict(root='', assets='assets/', img='assets/img/%s/' % code, home='#' + ids['home'], ipad=[], duo=[], features='#' + ids['features'],
+        u = dict(root='', assets='assets/', img='assets/img/%s/' % code, home='#' + ids['home'], ipad=[], duo=[], badge=store_badge(code), features='#' + ids['features'],
                  how='#' + ids['how'], contact='#' + ids['contact'], privacy='#' + ids['privacy'], terms='#' + ids['terms'],
                  languages='#' + ids['languages'], store=STORE,
                  english_privacy='#privacy' if code != 'en' else '', english_terms='#terms' if code != 'en' else '')

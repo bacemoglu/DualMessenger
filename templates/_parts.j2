@@ -68,7 +68,7 @@
       <h1{% if fit %} style="--fit: {{ fit }}{% if fit_duo and u.duo and fit_duo != fit %}; --fit-duo: {{ fit_duo }}{% endif %}"{% endif %}>{{ t.hero.title_1 }}<br>{% set alt_ipad = u.ipad and t.hero.title_2_ipad is defined %}{% set alt_duo = u.duo and t.hero.title_2_duo is defined %}{% if alt_ipad or alt_duo %}<span class="only-phone">{{ t.hero.title_2 }}</span>{% if alt_ipad %}<span class="only-ipad">{{ t.hero.title_2_ipad }}</span>{% endif %}{% if alt_duo %}<span class="only-duo">{{ t.hero.title_2_duo }}</span>{% endif %}{% else %}{{ t.hero.title_2 }}{% endif %}</h1>
       <p class="lede">{{ t.hero.lede }}</p>
       <div class="hero-actions">
-        <a class="btn" href="{{ u.store }}">{{ t.hero.cta }}</a>
+        <a class="store-badge" href="{{ u.store }}"><img src="{{ u.img }}app-store-badge.svg" alt="{{ t.hero.cta }}" width="{{ u.badge.w }}" height="{{ u.badge.h }}"{% if u.badge.style %} style="{{ u.badge.style }}"{% endif %}></a>
         <a class="text-link" href="{{ u.how }}">{{ t.hero.how }}</a>
       </div>
       {#- "iPhone Duo" never splits over two lines in the centred note #}
