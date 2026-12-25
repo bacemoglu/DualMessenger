@@ -4,9 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script>/* Device pictures. iPad: its Safari presents itself as a Mac; the touch screen and a screen of at least 744 points tell it apart.
-   Unfolded iPhone Duo: a screen of 600-743 points, which no other iPhone or iPad has, and a window at least 600 wide;
+   Unfolded iPhone Duo: the only iPhone screen less than 1.6 times as long as it is wide (Safari goes on reporting the outer one,
+   466 x 678, when the phone is open), and a window at least 600 wide and 440 high, which the closed phone never has;
    checked again on every resize, so folding or unfolding swaps the pictures. ?device=ipad or ?device=duo shows them anywhere. */
-(function(){var n=navigator,a=n.userAgent,q=location.search,h=document.documentElement,m=n.maxTouchPoints>1&&/Macintosh|iPad/.test(a)&&!/iPhone/.test(a);function s(){return Math.min(screen.width,screen.height)}if(/[?&]device=ipad\b/.test(q)||(m&&s()>=744))h.classList.add('ipad');function d(){h.classList.toggle('duo',/[?&]device=duo\b/.test(q)||((m||/iPhone/.test(a))&&s()>=600&&s()<744&&innerWidth>=600))}d();addEventListener('resize',d);})();</script>
+(function(){var n=navigator,a=n.userAgent,q=location.search,h=document.documentElement,m=n.maxTouchPoints>1&&/Macintosh|iPad/.test(a)&&!/iPhone/.test(a);function s(){return Math.min(screen.width,screen.height)}if(/[?&]device=ipad\b/.test(q)||(m&&s()>=744))h.classList.add('ipad');function d(){h.classList.toggle('duo',/[?&]device=duo\b/.test(q)||((m||/iPhone/.test(a))&&s()>360&&s()<744&&Math.max(screen.width,screen.height)<s()*1.6&&innerWidth>=600&&innerHeight>=440))}d();addEventListener('resize',d);})();</script>
 <title>Dual Messenger+ – iPhoneとiPadでWhatsAppを2アカウント</title>
 <meta name="description" content="いつも持ち歩いているiPhoneやiPadで、2つ目のWhatsAppアカウントを使えます。Face IDによるアプリロック、ボイスメッセージのテキスト変換、おもしろボイス、端末の中で動くAIボット、メモとリマインダーも。">
 <link rel="canonical" href="https://www.dualmessengerplus.com/ja/">
@@ -344,8 +345,10 @@
   try { from = new URL(document.referrer).host; } catch (e) {}
   try { how = performance.getEntriesByType('navigation')[0].type; } catch (e) {}
   var r = Array.from(crypto.getRandomValues(new Uint8Array(10)), function (x) { return (x + 256).toString(16).slice(1); }).join('');
-  var touchMac = n.maxTouchPoints > 1 && /Macintosh|iPad/.test(a) && !/iPhone/.test(a);
-  var device = /iPhone|iPod/.test(a) ? 0 : touchMac ? (Math.min(screen.width, screen.height) < 744 ? 0 : 3) : /Android/.test(a) ? 1 : 2;
+  var touchMac = n.maxTouchPoints > 1 && /Macintosh|iPad/.test(a) && !/iPhone/.test(a), w = Math.min(screen.width, screen.height);
+  /* iPhone Duo: the only iPhone whose screen is less than 1.6 times as long as it is wide. Safari reports 466 x 678 closed and open. */
+  var duo = w > 360 && w < 744 && Math.max(screen.width, screen.height) < w * 1.6;
+  var device = /iPhone|iPod/.test(a) || touchMac && w < 744 ? (duo ? 4 : 0) : touchMac ? 3 : /Android/.test(a) ? 1 : 2;
   var again = from === location.host || how === 'reload' || how === 'back_forward';
   function send(what) { n.sendBeacon('https://ziyaret.dualmessengerplus.workers.dev/z', [what, r, 'ja', device, again ? '' : from].join('|')); }
   function visit() { if (!sent && !again && document.visibilityState === 'visible') { sent = 1; send('z'); } }
